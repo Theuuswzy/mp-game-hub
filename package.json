@@ -1,0 +1,14 @@
+{
+  "name": "mp-game-hub",
+  "version": "2.0.0",
+  "description": "MP GAME HUB — Plataforma de descoberta de jogos Android, ports, recomps, emuladores, drivers GPU e Game Test Lab.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "discovery": "node server/run-discovery-cli.mjs"
+  }
+}

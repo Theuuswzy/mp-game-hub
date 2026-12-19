@@ -1,0 +1,512 @@
+/* ==========================================================================
+   PROMPT 04 — PÁGINA INDIVIDUAL E FICHA COMPLETA DOS JOGOS
+   Projeto: MP GAME HUB
+   ========================================================================== */
+
+.game-detail-page {
+  padding-top: 20px;
+}
+
+/* Breadcrumb & Back Bar */
+.detail-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.detail-breadcrumb__trail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.detail-breadcrumb__trail button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.detail-breadcrumb__trail button:hover {
+  color: var(--purple-secondary);
+}
+
+/* 1. Hero Cinematográfico da Ficha */
+.detail-hero {
+  position: relative;
+  min-height: 390px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background: var(--bg-secondary);
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.detail-hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.05);
+}
+
+.detail-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(16, 17, 22, 0.96) 0%, rgba(16, 17, 22, 0.84) 55%, rgba(16, 17, 22, 0.45) 100%),
+    linear-gradient(180deg, rgba(16, 17, 22, 0.25) 0%, rgba(16, 17, 22, 0.95) 100%);
+  z-index: 1;
+}
+
+.detail-hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: clamp(22px, 4vw, 40px);
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  align-items: end;
+}
+
+.detail-hero__cover {
+  width: 220px;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  border: 2px solid var(--border-default);
+  box-shadow: var(--shadow-md);
+}
+
+.detail-hero__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detail-hero__title {
+  font-size: clamp(1.8rem, 4vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.detail-hero__original {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.detail-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: var(--text-sm);
+  color: #D4D4D8;
+}
+
+.detail-hero__desc {
+  color: var(--text-secondary);
+  max-width: 680px;
+  font-size: 0.96rem;
+}
+
+.detail-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Layout de 2 colunas no corpo da ficha */
+.detail-body-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(300px, 0.95fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.detail-main-col,
+.detail-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.detail-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: clamp(18px, 2.5vw, 26px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.detail-card__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+/* 2. Galeria + Lightbox */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.gallery-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  padding: 0;
+  cursor: pointer;
+}
+
+.gallery-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.gallery-thumb:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-thumb__label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(16, 17, 22, 0.8);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.lightbox-img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: #090A0E;
+}
+
+/* 3. Tabela de Informações Técnicas */
+.info-kv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.info-kv {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+}
+
+.info-kv__label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-bottom: 3px;
+}
+
+.info-kv__value {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* 4. Status do Projeto Checklist */
+.status-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.status-check-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--text-xs);
+}
+
+/* 5. Compatibilidade Android */
+.compat-highlight {
+  border-color: var(--compat-green-border);
+  background:
+    radial-gradient(420px 180px at 100% 0%, rgba(52, 211, 153, 0.1), transparent 65%),
+    var(--bg-secondary);
+}
+
+/* 7. Requisitos 2 Colunas */
+.req-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.req-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.req-box__title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--purple-secondary);
+}
+
+.req-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--text-xs);
+}
+
+.req-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 6px;
+}
+
+.req-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.req-list span {
+  color: var(--text-secondary);
+}
+
+.req-list strong {
+  text-align: right;
+  color: var(--text-primary);
+}
+
+/* 8. Versões Disponíveis */
+.version-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.version-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.version-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+/* 9. Histórico de Versões (Timeline) */
+.version-timeline {
+  position: relative;
+  padding-left: 18px;
+  border-left: 2px solid var(--border-default);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.timeline-entry {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.timeline-entry::before {
+  content: "";
+  position: absolute;
+  left: -25px;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--purple-primary);
+  border: 2px solid var(--bg-secondary);
+}
+
+.timeline-entry__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.timeline-entry__date {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.timeline-entry__notes {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+/* 6 & 12. Testes da Comunidade & Avaliações */
+.community-form {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.community-form__full {
+  grid-column: 1 / -1;
+}
+
+.textarea-input {
+  width: 100%;
+  min-height: 76px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  resize: vertical;
+  outline: none;
+}
+
+.textarea-input:focus {
+  border-color: var(--purple-primary);
+}
+
+.community-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.community-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.community-item__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.community-item__metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* 13. Relacionados */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .detail-body-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .detail-hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-hero__cover {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .info-kv-grid,
+  .status-checklist,
+  .req-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}

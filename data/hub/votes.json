@@ -1,0 +1,10 @@
+[
+ {
+  "id": "v_7ff062e5cc30",
+  "target": "config:c_fd081c7c20de",
+  "kind": "worked",
+  "value": "yes",
+  "clientId": "audit_client_1234",
+  "createdAt": "2026-12-19T12:34:01.070Z"
+ }
+]

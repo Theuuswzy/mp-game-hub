@@ -1,0 +1,3483 @@
+[
+ {
+  "id": "xiaomi-xiaomi-15-ultra",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 15 Ultra",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-15",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 15",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-14t-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 14T Pro",
+  "socIds": [
+   "dim-9300plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-14-ultra",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 14 Ultra",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-14",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 14",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-13t-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 13T Pro",
+  "socIds": [
+   "dim-9200plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-13-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 13 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-13",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 13",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-12t-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 12T Pro",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-12-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 12 Pro",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-12",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 12",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-xiaomi-11t-pro",
+  "brand": "Xiaomi",
+  "model": "Xiaomi 11T Pro",
+  "socIds": [
+   "sd-888"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "xiaomi-mi-11",
+  "brand": "Xiaomi",
+  "model": "Mi 11",
+  "socIds": [
+   "sd-888"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f7-ultra",
+  "brand": "POCO",
+  "model": "POCO F7 Ultra",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f7-pro",
+  "brand": "POCO",
+  "model": "POCO F7 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f6-pro",
+  "brand": "POCO",
+  "model": "POCO F6 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f6",
+  "brand": "POCO",
+  "model": "POCO F6",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [
+   "POCO F6 (Snapdragon 8s Gen 3)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f5-pro",
+  "brand": "POCO",
+  "model": "POCO F5 Pro",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f5",
+  "brand": "POCO",
+  "model": "POCO F5",
+  "socIds": [
+   "sd-7plus-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f4-gt",
+  "brand": "POCO",
+  "model": "POCO F4 GT",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f4",
+  "brand": "POCO",
+  "model": "POCO F4",
+  "socIds": [
+   "sd-870"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-f3",
+  "brand": "POCO",
+  "model": "POCO F3",
+  "socIds": [
+   "sd-870"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x7-pro",
+  "brand": "POCO",
+  "model": "POCO X7 Pro",
+  "socIds": [
+   "dim-8400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x7",
+  "brand": "POCO",
+  "model": "POCO X7",
+  "socIds": [
+   "dim-7300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x6-pro",
+  "brand": "POCO",
+  "model": "POCO X6 Pro",
+  "socIds": [
+   "dim-8300"
+  ],
+  "aliases": [
+   "POCO X6 Pro (Dimensity 8300-Ultra)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x6",
+  "brand": "POCO",
+  "model": "POCO X6",
+  "socIds": [
+   "sd-7s-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x6-neo",
+  "brand": "POCO",
+  "model": "POCO X6 Neo",
+  "socIds": [
+   "dim-6080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-x5-pro",
+  "brand": "POCO",
+  "model": "POCO X5 Pro",
+  "socIds": [
+   "sd-778g"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-m6-pro-4g",
+  "brand": "POCO",
+  "model": "POCO M6 Pro 4G",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "poco-poco-c65",
+  "brand": "POCO",
+  "model": "POCO C65",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-k70-pro",
+  "brand": "Redmi",
+  "model": "Redmi K70 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-k70",
+  "brand": "Redmi",
+  "model": "Redmi K70",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-k70e",
+  "brand": "Redmi",
+  "model": "Redmi K70E",
+  "socIds": [
+   "dim-8300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-k60",
+  "brand": "Redmi",
+  "model": "Redmi K60",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-turbo-4",
+  "brand": "Redmi",
+  "model": "Redmi Turbo 4",
+  "socIds": [
+   "dim-8400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-turbo-3",
+  "brand": "Redmi",
+  "model": "Redmi Turbo 3",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-14-pro-plus-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 14 Pro+ 5G",
+  "socIds": [
+   "sd-7s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-14-pro-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 14 Pro 5G",
+  "socIds": [
+   "dim-7300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-14-pro-4g",
+  "brand": "Redmi",
+  "model": "Redmi Note 14 Pro 4G",
+  "socIds": [
+   "helio-g100"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-13-pro-plus-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 13 Pro+ 5G",
+  "socIds": [
+   "dim-7200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-13-pro-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 13 Pro 5G",
+  "socIds": [
+   "sd-7s-gen2"
+  ],
+  "aliases": [
+   "Redmi Note 13 Pro 5G (Snapdragon 7s Gen 2)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-13-pro-4g",
+  "brand": "Redmi",
+  "model": "Redmi Note 13 Pro 4G",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-13-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 13 5G",
+  "socIds": [
+   "dim-6080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-13-4g",
+  "brand": "Redmi",
+  "model": "Redmi Note 13 4G",
+  "socIds": [
+   "sd-685"
+  ],
+  "aliases": [
+   "Redmi Note 13 (Snapdragon 685)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-12-pro-5g",
+  "brand": "Redmi",
+  "model": "Redmi Note 12 Pro 5G",
+  "socIds": [
+   "dim-1080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-12-4g",
+  "brand": "Redmi",
+  "model": "Redmi Note 12 4G",
+  "socIds": [
+   "sd-685"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-note-11",
+  "brand": "Redmi",
+  "model": "Redmi Note 11",
+  "socIds": [
+   "sd-680"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-13c",
+  "brand": "Redmi",
+  "model": "Redmi 13C",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmi-redmi-12",
+  "brand": "Redmi",
+  "model": "Redmi 12",
+  "socIds": [
+   "helio-g88"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s25-ultra",
+  "brand": "Samsung",
+  "model": "Galaxy S25 Ultra",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s25-plus",
+  "brand": "Samsung",
+  "model": "Galaxy S25+",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s25",
+  "brand": "Samsung",
+  "model": "Galaxy S25",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s24-ultra",
+  "brand": "Samsung",
+  "model": "Galaxy S24 Ultra",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [
+   "Samsung Galaxy S24 Ultra (Snapdragon 8 Gen 3)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s24-plus",
+  "brand": "Samsung",
+  "model": "Galaxy S24+",
+  "socIds": [
+   "exy-2400",
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s24",
+  "brand": "Samsung",
+  "model": "Galaxy S24",
+  "socIds": [
+   "exy-2400",
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s23-ultra",
+  "brand": "Samsung",
+  "model": "Galaxy S23 Ultra",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s23",
+  "brand": "Samsung",
+  "model": "Galaxy S23",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [
+   "Samsung Galaxy S23 (Snapdragon 8 Gen 2)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s23-fe",
+  "brand": "Samsung",
+  "model": "Galaxy S23 FE",
+  "socIds": [
+   "exy-2200",
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-s22",
+  "brand": "Samsung",
+  "model": "Galaxy S22",
+  "socIds": [
+   "exy-2200",
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-z-flip7",
+  "brand": "Samsung",
+  "model": "Galaxy Z Flip7",
+  "socIds": [
+   "exy-2500"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-z-fold6",
+  "brand": "Samsung",
+  "model": "Galaxy Z Fold6",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-z-flip6",
+  "brand": "Samsung",
+  "model": "Galaxy Z Flip6",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-z-fold5",
+  "brand": "Samsung",
+  "model": "Galaxy Z Fold5",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-z-flip5",
+  "brand": "Samsung",
+  "model": "Galaxy Z Flip5",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a55",
+  "brand": "Samsung",
+  "model": "Galaxy A55",
+  "socIds": [
+   "exy-1480"
+  ],
+  "aliases": [
+   "Samsung Galaxy A55 (Exynos 1480)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a54",
+  "brand": "Samsung",
+  "model": "Galaxy A54",
+  "socIds": [
+   "exy-1380"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a35",
+  "brand": "Samsung",
+  "model": "Galaxy A35",
+  "socIds": [
+   "exy-1380"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a34",
+  "brand": "Samsung",
+  "model": "Galaxy A34",
+  "socIds": [
+   "dim-1080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a25",
+  "brand": "Samsung",
+  "model": "Galaxy A25",
+  "socIds": [
+   "exy-1280"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a24",
+  "brand": "Samsung",
+  "model": "Galaxy A24",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a15",
+  "brand": "Samsung",
+  "model": "Galaxy A15",
+  "socIds": [
+   "helio-g99",
+   "dim-6100plus"
+  ],
+  "aliases": [
+   "Samsung Galaxy A15 (Helio G99)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a14-4g",
+  "brand": "Samsung",
+  "model": "Galaxy A14 4G",
+  "socIds": [
+   "helio-g80"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-a05s",
+  "brand": "Samsung",
+  "model": "Galaxy A05s",
+  "socIds": [
+   "sd-680"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "samsung-galaxy-m54",
+  "brand": "Samsung",
+  "model": "Galaxy M54",
+  "socIds": [
+   "exy-1380"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-razr-50-ultra",
+  "brand": "Motorola",
+  "model": "Razr 50 Ultra",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-razr-40-ultra",
+  "brand": "Motorola",
+  "model": "Razr 40 Ultra",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-50-pro",
+  "brand": "Motorola",
+  "model": "Edge 50 Pro",
+  "socIds": [
+   "sd-7-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-50-fusion",
+  "brand": "Motorola",
+  "model": "Edge 50 Fusion",
+  "socIds": [
+   "sd-7s-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-50-neo",
+  "brand": "Motorola",
+  "model": "Edge 50 Neo",
+  "socIds": [
+   "dim-7300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-40-pro",
+  "brand": "Motorola",
+  "model": "Edge 40 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-40-neo",
+  "brand": "Motorola",
+  "model": "Edge 40 Neo",
+  "socIds": [
+   "dim-7030"
+  ],
+  "aliases": [
+   "Motorola Edge 40 Neo (Dimensity 7030)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-40",
+  "brand": "Motorola",
+  "model": "Edge 40",
+  "socIds": [
+   "dim-8020"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-edge-30-ultra",
+  "brand": "Motorola",
+  "model": "Edge 30 Ultra",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g200-5g",
+  "brand": "Motorola",
+  "model": "Moto G200 5G",
+  "socIds": [
+   "sd-888plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g84-5g",
+  "brand": "Motorola",
+  "model": "Moto G84 5G",
+  "socIds": [
+   "sd-695"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g73-5g",
+  "brand": "Motorola",
+  "model": "Moto G73 5G",
+  "socIds": [
+   "dim-930"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g54-5g",
+  "brand": "Motorola",
+  "model": "Moto G54 5G",
+  "socIds": [
+   "dim-7020"
+  ],
+  "aliases": [
+   "Moto G54 5G (Dimensity 7020)"
+  ],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g53-5g",
+  "brand": "Motorola",
+  "model": "Moto G53 5G",
+  "socIds": [
+   "sd-480plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g34-5g",
+  "brand": "Motorola",
+  "model": "Moto G34 5G",
+  "socIds": [
+   "sd-695"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g24",
+  "brand": "Motorola",
+  "model": "Moto G24",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g23",
+  "brand": "Motorola",
+  "model": "Moto G23",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g14",
+  "brand": "Motorola",
+  "model": "Moto G14",
+  "socIds": [
+   "unisoc-t616"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "motorola-moto-g04",
+  "brand": "Motorola",
+  "model": "Moto G04",
+  "socIds": [
+   "unisoc-t606"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-7-pro",
+  "brand": "Realme",
+  "model": "realme GT 7 Pro",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-6",
+  "brand": "Realme",
+  "model": "realme GT 6",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-6t",
+  "brand": "Realme",
+  "model": "realme GT 6T",
+  "socIds": [
+   "sd-7plus-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-5-pro",
+  "brand": "Realme",
+  "model": "realme GT 5 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-neo-6",
+  "brand": "Realme",
+  "model": "realme GT Neo 6",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-gt-2-pro",
+  "brand": "Realme",
+  "model": "realme GT 2 Pro",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-14-pro-plus",
+  "brand": "Realme",
+  "model": "realme 14 Pro+",
+  "socIds": [
+   "sd-7s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-13-pro-plus",
+  "brand": "Realme",
+  "model": "realme 13 Pro+",
+  "socIds": [
+   "sd-7s-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-12-pro-plus-5g",
+  "brand": "Realme",
+  "model": "realme 12 Pro+ 5G",
+  "socIds": [
+   "sd-7s-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-12-5g",
+  "brand": "Realme",
+  "model": "realme 12 5G",
+  "socIds": [
+   "dim-6100plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-11-pro-plus",
+  "brand": "Realme",
+  "model": "realme 11 Pro+",
+  "socIds": [
+   "dim-7050"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-11-pro",
+  "brand": "Realme",
+  "model": "realme 11 Pro",
+  "socIds": [
+   "dim-7050"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-11-5g",
+  "brand": "Realme",
+  "model": "realme 11 5G",
+  "socIds": [
+   "dim-6100plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-narzo-70-pro-5g",
+  "brand": "Realme",
+  "model": "realme Narzo 70 Pro 5G",
+  "socIds": [
+   "dim-7050"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-narzo-60-pro",
+  "brand": "Realme",
+  "model": "realme Narzo 60 Pro",
+  "socIds": [
+   "dim-7050"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-c67-4g",
+  "brand": "Realme",
+  "model": "realme C67 4G",
+  "socIds": [
+   "sd-685"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-c55",
+  "brand": "Realme",
+  "model": "realme C55",
+  "socIds": [
+   "helio-g88"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "realme-realme-c53",
+  "brand": "Realme",
+  "model": "realme C53",
+  "socIds": [
+   "unisoc-t612"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-13",
+  "brand": "OnePlus",
+  "model": "OnePlus 13",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-13r",
+  "brand": "OnePlus",
+  "model": "OnePlus 13R",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-12",
+  "brand": "OnePlus",
+  "model": "OnePlus 12",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-12r",
+  "brand": "OnePlus",
+  "model": "OnePlus 12R",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-11",
+  "brand": "OnePlus",
+  "model": "OnePlus 11",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-10-pro",
+  "brand": "OnePlus",
+  "model": "OnePlus 10 Pro",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-10t",
+  "brand": "OnePlus",
+  "model": "OnePlus 10T",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-9-pro",
+  "brand": "OnePlus",
+  "model": "OnePlus 9 Pro",
+  "socIds": [
+   "sd-888"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-nord-4",
+  "brand": "OnePlus",
+  "model": "OnePlus Nord 4",
+  "socIds": [
+   "sd-7plus-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-nord-ce4",
+  "brand": "OnePlus",
+  "model": "OnePlus Nord CE4",
+  "socIds": [
+   "sd-7-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-nord-3",
+  "brand": "OnePlus",
+  "model": "OnePlus Nord 3",
+  "socIds": [
+   "dim-9000"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-nord-ce3-lite",
+  "brand": "OnePlus",
+  "model": "OnePlus Nord CE3 Lite",
+  "socIds": [
+   "sd-695"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oneplus-oneplus-nord-n30-5g",
+  "brand": "OnePlus",
+  "model": "OnePlus Nord N30 5G",
+  "socIds": [
+   "sd-695"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-9-pro",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 9 Pro",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-9",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 9",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-8-pro",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 8 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-8",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 8",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-7-ultimate",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 7 Ultimate",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-7",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 7",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-6d-ultimate",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 6D Ultimate",
+  "socIds": [
+   "dim-9000plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-6d",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 6D",
+  "socIds": [
+   "dim-9000plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-6-pro",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 6 Pro",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-6",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 6",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-5s",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 5s",
+  "socIds": [
+   "sd-888plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-5",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 5",
+  "socIds": [
+   "sd-888"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-rog-phone-3",
+  "brand": "ASUS ROG",
+  "model": "ROG Phone 3",
+  "socIds": [
+   "sd-865plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 10,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-zenfone-11-ultra",
+  "brand": "ASUS ROG",
+  "model": "Zenfone 11 Ultra",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "asus-rog-zenfone-10",
+  "brand": "ASUS ROG",
+  "model": "Zenfone 10",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-11-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 11 Pro",
+  "socIds": [
+   "sd-8-elite-gen5"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-10s-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 10S Pro",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-10-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 10 Pro",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-9s-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 9S Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-9-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 9 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-8s-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 8S Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-8-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 8 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-7s-pro",
+  "brand": "RedMagic",
+  "model": "RedMagic 7S Pro",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "redmagic-redmagic-7",
+  "brand": "RedMagic",
+  "model": "RedMagic 7",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-y90",
+  "brand": "Lenovo Legion",
+  "model": "Legion Y90",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-y70",
+  "brand": "Lenovo Legion",
+  "model": "Legion Y70",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-phone-duel-2",
+  "brand": "Lenovo Legion",
+  "model": "Legion Phone Duel 2",
+  "socIds": [
+   "sd-888"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 11,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-phone-duel",
+  "brand": "Lenovo Legion",
+  "model": "Legion Phone Duel",
+  "socIds": [
+   "sd-865plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 10,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-tab-y700-2023",
+  "brand": "Lenovo Legion",
+  "model": "Legion Tab (Y700 2023)",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "lenovo-legion-legion-tab-y700-2025",
+  "brand": "Lenovo Legion",
+  "model": "Legion Tab (Y700 2025)",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-gt-20-pro",
+  "brand": "Infinix",
+  "model": "Infinix GT 20 Pro",
+  "socIds": [
+   "dim-8200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-gt-10-pro",
+  "brand": "Infinix",
+  "model": "Infinix GT 10 Pro",
+  "socIds": [
+   "dim-1300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-zero-30-5g",
+  "brand": "Infinix",
+  "model": "Infinix Zero 30 5G",
+  "socIds": [
+   "dim-8020"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-note-40-pro",
+  "brand": "Infinix",
+  "model": "Infinix Note 40 Pro",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-note-30-pro",
+  "brand": "Infinix",
+  "model": "Infinix Note 30 Pro",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-note-30",
+  "brand": "Infinix",
+  "model": "Infinix Note 30",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-hot-40-pro",
+  "brand": "Infinix",
+  "model": "Infinix Hot 40 Pro",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-hot-30",
+  "brand": "Infinix",
+  "model": "Infinix Hot 30",
+  "socIds": [
+   "helio-g88"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "infinix-infinix-smart-8",
+  "brand": "Infinix",
+  "model": "Infinix Smart 8",
+  "socIds": [
+   "helio-g36"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-phantom-v-fold",
+  "brand": "Tecno",
+  "model": "Tecno Phantom V Fold",
+  "socIds": [
+   "dim-9000plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-phantom-x2-pro",
+  "brand": "Tecno",
+  "model": "Tecno Phantom X2 Pro",
+  "socIds": [
+   "dim-9000"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-camon-30-pro-5g",
+  "brand": "Tecno",
+  "model": "Tecno Camon 30 Pro 5G",
+  "socIds": [
+   "dim-8200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-pova-6-pro",
+  "brand": "Tecno",
+  "model": "Tecno Pova 6 Pro",
+  "socIds": [
+   "dim-6080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-pova-5-pro",
+  "brand": "Tecno",
+  "model": "Tecno Pova 5 Pro",
+  "socIds": [
+   "dim-6080"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-pova-5",
+  "brand": "Tecno",
+  "model": "Tecno Pova 5",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-pova-4-pro",
+  "brand": "Tecno",
+  "model": "Tecno Pova 4 Pro",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-spark-20-pro",
+  "brand": "Tecno",
+  "model": "Tecno Spark 20 Pro",
+  "socIds": [
+   "helio-g99"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-spark-10",
+  "brand": "Tecno",
+  "model": "Tecno Spark 10",
+  "socIds": [
+   "helio-g37"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "tecno-tecno-spark-go-2024",
+  "brand": "Tecno",
+  "model": "Tecno Spark Go 2024",
+  "socIds": [
+   "unisoc-t606"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-15",
+  "brand": "iQOO",
+  "model": "iQOO 15",
+  "socIds": [
+   "sd-8-elite-gen5"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": null,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-13",
+  "brand": "iQOO",
+  "model": "iQOO 13",
+  "socIds": [
+   "sd-8-elite"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-12",
+  "brand": "iQOO",
+  "model": "iQOO 12",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-11",
+  "brand": "iQOO",
+  "model": "iQOO 11",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-9t",
+  "brand": "iQOO",
+  "model": "iQOO 9T",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-neo-10-pro",
+  "brand": "iQOO",
+  "model": "iQOO Neo 10 Pro",
+  "socIds": [
+   "dim-9400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-neo-10r",
+  "brand": "iQOO",
+  "model": "iQOO Neo 10R",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-neo-9s-pro",
+  "brand": "iQOO",
+  "model": "iQOO Neo 9S Pro",
+  "socIds": [
+   "dim-9300plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-neo-9-pro",
+  "brand": "iQOO",
+  "model": "iQOO Neo 9 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-neo-7",
+  "brand": "iQOO",
+  "model": "iQOO Neo 7",
+  "socIds": [
+   "dim-9200plus"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-z9-turbo",
+  "brand": "iQOO",
+  "model": "iQOO Z9 Turbo",
+  "socIds": [
+   "sd-8s-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-z9",
+  "brand": "iQOO",
+  "model": "iQOO Z9",
+  "socIds": [
+   "dim-7200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "iqoo-iqoo-z7-pro",
+  "brand": "iQOO",
+  "model": "iQOO Z7 Pro",
+  "socIds": [
+   "dim-7200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x200-pro",
+  "brand": "Vivo",
+  "model": "vivo X200 Pro",
+  "socIds": [
+   "dim-9400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x200",
+  "brand": "Vivo",
+  "model": "vivo X200",
+  "socIds": [
+   "dim-9400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x100-pro",
+  "brand": "Vivo",
+  "model": "vivo X100 Pro",
+  "socIds": [
+   "dim-9300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x100",
+  "brand": "Vivo",
+  "model": "vivo X100",
+  "socIds": [
+   "dim-9300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x90-pro",
+  "brand": "Vivo",
+  "model": "vivo X90 Pro",
+  "socIds": [
+   "dim-9200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-x-fold3-pro",
+  "brand": "Vivo",
+  "model": "vivo X Fold3 Pro",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-v40",
+  "brand": "Vivo",
+  "model": "vivo V40",
+  "socIds": [
+   "sd-7-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-v30-pro",
+  "brand": "Vivo",
+  "model": "vivo V30 Pro",
+  "socIds": [
+   "dim-8200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-v30",
+  "brand": "Vivo",
+  "model": "vivo V30",
+  "socIds": [
+   "sd-7-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-v27",
+  "brand": "Vivo",
+  "model": "vivo V27",
+  "socIds": [
+   "dim-7200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-t3-pro",
+  "brand": "Vivo",
+  "model": "vivo T3 Pro",
+  "socIds": [
+   "sd-7-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "vivo-vivo-y28-4g",
+  "brand": "Vivo",
+  "model": "vivo Y28 4G",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x8-pro",
+  "brand": "OPPO",
+  "model": "OPPO Find X8 Pro",
+  "socIds": [
+   "dim-9400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x8",
+  "brand": "OPPO",
+  "model": "OPPO Find X8",
+  "socIds": [
+   "dim-9400"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 15,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x7-ultra",
+  "brand": "OPPO",
+  "model": "OPPO Find X7 Ultra",
+  "socIds": [
+   "sd-8-gen3"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x7",
+  "brand": "OPPO",
+  "model": "OPPO Find X7",
+  "socIds": [
+   "dim-9300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x6-pro",
+  "brand": "OPPO",
+  "model": "OPPO Find X6 Pro",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-x5-pro",
+  "brand": "OPPO",
+  "model": "OPPO Find X5 Pro",
+  "socIds": [
+   "sd-8-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 12,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-n3",
+  "brand": "OPPO",
+  "model": "OPPO Find N3",
+  "socIds": [
+   "sd-8-gen2"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-find-n3-flip",
+  "brand": "OPPO",
+  "model": "OPPO Find N3 Flip",
+  "socIds": [
+   "dim-9200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-12-pro",
+  "brand": "OPPO",
+  "model": "OPPO Reno 12 Pro",
+  "socIds": [
+   "dim-7300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-12",
+  "brand": "OPPO",
+  "model": "OPPO Reno 12",
+  "socIds": [
+   "dim-7300"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-11-pro",
+  "brand": "OPPO",
+  "model": "OPPO Reno 11 Pro",
+  "socIds": [
+   "dim-8200"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-11",
+  "brand": "OPPO",
+  "model": "OPPO Reno 11",
+  "socIds": [
+   "dim-7050"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 14,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-10-pro-plus",
+  "brand": "OPPO",
+  "model": "OPPO Reno 10 Pro+",
+  "socIds": [
+   "sd-8plus-gen1"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-reno-10-pro",
+  "brand": "OPPO",
+  "model": "OPPO Reno 10 Pro",
+  "socIds": [
+   "sd-778g"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-a98-5g",
+  "brand": "OPPO",
+  "model": "OPPO A98 5G",
+  "socIds": [
+   "sd-695"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-a79-5g",
+  "brand": "OPPO",
+  "model": "OPPO A79 5G",
+  "socIds": [
+   "dim-6020"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-a78-4g",
+  "brand": "OPPO",
+  "model": "OPPO A78 4G",
+  "socIds": [
+   "sd-680"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ },
+ {
+  "id": "oppo-oppo-a58",
+  "brand": "OPPO",
+  "model": "OPPO A58",
+  "socIds": [
+   "helio-g85"
+  ],
+  "aliases": [],
+  "ramGb": null,
+  "resolution": null,
+  "androidLaunch": 13,
+  "availableMemory": null,
+  "source": "seed",
+  "dataStatus": "curated-unverified",
+  "createdAt": "2026-12-19"
+ }
+]

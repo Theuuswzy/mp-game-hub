@@ -1,0 +1,91 @@
+/* ==========================================================================
+   ETAPA 01 — DESIGN SYSTEM TOKENS
+   Projeto: MP Ports — Android Game Hub
+   ========================================================================== */
+
+:root {
+  /* Paleta oficial */
+  --bg-primary: #101116;
+  --bg-secondary: #171923;
+  --bg-surface: #20212B;
+  --bg-surface-hover: #272936;
+  --bg-surface-active: #2E3140;
+
+  --purple-primary: #8B5CF6;
+  --purple-secondary: #A78BFA;
+  --purple-hover: #7C3AED;
+  --purple-soft: rgba(139, 92, 246, 0.14);
+  --purple-border: rgba(139, 92, 246, 0.35);
+
+  --compat-green: #34D399;
+  --compat-green-soft: rgba(52, 211, 153, 0.14);
+  --compat-green-border: rgba(52, 211, 153, 0.35);
+
+  --alert-yellow: #FBBF24;
+  --alert-yellow-soft: rgba(251, 191, 36, 0.14);
+  --alert-yellow-border: rgba(251, 191, 36, 0.35);
+
+  --error-red: #F87171;
+  --error-red-soft: rgba(248, 113, 113, 0.14);
+  --error-red-border: rgba(248, 113, 113, 0.35);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+
+  --border-subtle: rgba(248, 250, 252, 0.08);
+  --border-default: rgba(248, 250, 252, 0.13);
+  --border-strong: rgba(248, 250, 252, 0.22);
+
+  /* Tipografia */
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: clamp(1.85rem, 4vw, 2.75rem);
+
+  /* Espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Raios */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.58);
+  --shadow-purple: 0 8px 24px rgba(139, 92, 246, 0.28);
+
+  /* Transições */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 220ms var(--ease-out);
+  --transition-slow: 340ms var(--ease-out);
+
+  /* Z-index */
+  --z-header: 50;
+  --z-dropdown: 70;
+  --z-drawer: 90;
+  --z-modal: 110;
+
+  /* Layout */
+  --container-max: 1280px;
+  --header-height: 68px;
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171923" />
+      <stop offset="55%" stop-color="#20212B" />
+      <stop offset="100%" stop-color="#101116" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" />
+  <rect width="800" height="450" fill="url(#glow1)" />
+  <rect width="800" height="450" fill="url(#glow2)" />
+  <g opacity="0.25" stroke="#A78BFA" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800" />
+    <path d="M160 0 V450 M320 0 V450 M480 0 V450 M640 0 V450" />
+  </g>
+  <rect x="330" y="155" width="140" height="100" rx="22" fill="#101116" stroke="#8B5CF6" stroke-width="3" />
+  <circle cx="372" cy="205" r="14" fill="#20212B" stroke="#A78BFA" stroke-width="2.5" />
+  <circle cx="428" cy="195" r="6" fill="#34D399" />
+  <circle cx="440" cy="207" r="6" fill="#F87171" />
+  <circle cx="416" cy="207" r="6" fill="#FBBF24" />
+  <circle cx="428" cy="219" r="6" fill="#8B5CF6" />
+  <text x="400" y="302" text-anchor="middle" fill="#A1A1AA" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="3">MP GAME HUB • ANDROID PORT</text>
+</svg>

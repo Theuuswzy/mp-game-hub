@@ -1,0 +1,13 @@
+{
+  "lastSyncAt": "2026-12-19T15:02:47.287Z",
+  "engineVersion": "3.0.0-quality-autopublish",
+  "mode": "backend-auto-publish",
+  "pendingApprovalCount": 3,
+  "unavailableSources": [
+    {
+      "id": "codeberg",
+      "name": "Codeberg (Forgejo API)",
+      "error": "HTTP 429"
+    }
+  ]
+}

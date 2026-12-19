@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MP GAME HUB — Descoberta de Jogos Android, Ports &amp; Recomps</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/logo.jpg" />
+  <meta name="description" content="MP GAME HUB: central editorial de descoberta de jogos Android, ports nativos de PC e consoles, recomps e compatibilidade por dispositivo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/catalog.css" />
+  <link rel="stylesheet" href="css/game-detail.css" />
+  <link rel="stylesheet" href="css/autopublish.css" />
+  <link rel="stylesheet" href="css/hub2.css" />
+</head>
+<body>
+  <!-- 1. Cabeçalho Global (Etapa 01) -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" data-nav="inicio" aria-label="MP GAME HUB — Início">
+        <img class="brand__logo" src="assets/logo.jpg" alt="MP GAME HUB" />
+        <span class="brand__text">
+          <span class="brand__name">MP <span>GAME HUB</span></span>
+          <span class="brand__sub">Ports &amp; Android Hub</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <button class="nav-item is-active" type="button" data-nav="inicio" aria-current="page">Início</button>
+        <button class="nav-item" type="button" data-nav="explorar">Jogos</button>
+        <button class="nav-item" type="button" data-nav="ports">Ports &amp; Recomps</button>
+        <button class="nav-item" type="button" data-nav="winlator">Winlator &amp; GameHub</button>
+        <button class="nav-item" type="button" data-nav="emuladores">Emuladores</button>
+        <button class="nav-item" type="button" data-nav="drivers">Drivers GPU</button>
+        <button class="nav-item" type="button" data-nav="lab">Game Test Lab</button>
+        <button class="nav-item" type="button" data-nav="dispositivo">Meu Dispositivo</button>
+        <button class="nav-item" type="button" data-nav="comunidade">Comunidade</button>
+      </nav>
+
+      <div class="header-tools">
+        <div class="header-search">
+          <div class="search-field search-field--compact">
+            <span class="search-field__icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="header-search-input"
+              class="search-field__input"
+              placeholder="Pesquisar jogos..."
+              aria-label="Pesquisar jogos no catálogo"
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="header-search-clear"
+              class="search-field__clear hidden"
+              aria-label="Limpar busca"
+            >✕</button>
+          </div>
+        </div>
+
+        <div class="dropdown" id="profile-dropdown">
+          <button
+            type="button"
+            id="profile-btn"
+            class="profile-btn"
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            <span class="profile-btn__avatar" aria-hidden="true">MP</span>
+            <span class="profile-btn__label">Perfil</span>
+          </button>
+
+          <div class="dropdown-menu hidden" id="profile-menu" role="menu">
+            <div class="dropdown-menu__header">
+              <div class="dropdown-menu__title" id="profile-user-name">Sessão Local</div>
+              <div class="dropdown-menu__sub" id="profile-device-label">Nenhum aparelho selecionado</div>
+            </div>
+            <button class="dropdown-menu__item" type="button" data-open-auth role="menuitem">
+              <span id="profile-auth-label">🔑 Entrar / Definir perfil</span>
+            </button>
+            <button class="dropdown-menu__item" type="button" id="profile-view-favs" role="menuitem">
+              <span>★ Meus favoritos</span>
+              <span class="badge badge--purple" id="profile-fav-count">0</span>
+            </button>
+            <button class="dropdown-menu__item" type="button" data-nav="dispositivo" role="menuitem">
+              <span>📱 Meu Dispositivo</span>
+            </button>
+            <button class="dropdown-menu__item" type="button" data-nav="autopublish" role="menuitem">
+              <span>⚙️ Painel Admin &amp; Auto Publish</span>
+              <span class="badge badge--purple">Admin</span>
+            </button>
+            <button class="dropdown-menu__item" type="button" data-open-ds role="menuitem">
+              <span>🎨 Design System</span>
+              <span class="badge">Etapa 01</span>
+            </button>
+            <button class="dropdown-menu__item" type="button" id="profile-clear-favs" role="menuitem">
+              <span>🗑️ Limpar favoritos</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="btn-icon mobile-menu-btn"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Adaptado -->
+  <div class="mobile-drawer-backdrop hidden" id="mobile-drawer-backdrop">
+    <aside class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+      <div class="mobile-drawer__head">
+        <span style="display:inline-flex;align-items:center;gap:10px;">
+          <img class="brand__logo brand__logo--sm" src="assets/logo.jpg" alt="MP GAME HUB" />
+          <span class="brand__name">MP <span>GAME HUB</span></span>
+        </span>
+        <button type="button" id="mobile-drawer-close" class="btn-icon" aria-label="Fechar menu">✕</button>
+      </div>
+
+      <div class="search-field">
+        <span class="search-field__icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="mobile-search-input"
+          class="search-field__input"
+          placeholder="Pesquisar jogos..."
+          aria-label="Pesquisar jogos"
+        />
+      </div>
+
+      <nav class="mobile-drawer__nav" aria-label="Navegação mobile">
+        <button class="mobile-nav-item is-active" type="button" data-nav="inicio"><span>Início</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="explorar"><span>Jogos</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="ports"><span>Ports &amp; Recomps</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="winlator"><span>Winlator &amp; GameHub</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="emuladores"><span>Emuladores</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="drivers"><span>Drivers GPU</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="lab"><span>Game Test Lab</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="dispositivo"><span>Meu Dispositivo</span><span>→</span></button>
+        <button class="mobile-nav-item" type="button" data-nav="comunidade"><span>Comunidade</span><span>→</span></button>
+      </nav>
+
+      <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--border-subtle);display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" style="width:100%;" type="button" data-nav="autopublish">
+          ⚙️ PAINEL ADMIN &amp; AUTO PUBLISH
+        </button>
+        <button class="btn btn-secondary" style="width:100%;" type="button" data-open-ds>
+          🎨 Ver Design System
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <main class="main-content">
+    <!-- ================================================================
+         PÁGINA INICIAL (HOME) — EDITORIAL PREMIUM (PROMPT 02)
+         ================================================================ -->
+    <div id="home-view" class="home-sections">
+      <!-- Avisos / Banners editoriais cadastrados manualmente no Admin -->
+      <div class="container" id="home-editorial-slot"></div>
+      <!-- 2. HERO SECTION — DESTAQUE PRINCIPAL -->
+      <section aria-label="Destaque principal">
+        <div class="container">
+          <div class="hero-showcase" id="hero-showcase">
+            <img class="hero-slide-bg" id="hero-slide-bg" alt="" />
+            <div class="hero-scrim" aria-hidden="true"></div>
+
+            <div class="hero-content">
+              <div class="hero-badges" id="hero-badges"></div>
+              <h1 class="hero-game-title" id="hero-game-title">Carregando destaque...</h1>
+              <p class="hero-game-desc" id="hero-game-desc"></p>
+              <div class="hero-cta-row">
+                <button type="button" class="btn btn-primary btn-lg" id="hero-view-game">
+                  VER JOGO
+                </button>
+                <button type="button" class="btn btn-secondary btn-lg" id="hero-explore-ports">
+                  EXPLORAR PORTS
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-controls">
+              <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Alternar destaque"></div>
+              <div class="hero-arrows">
+                <button type="button" class="hero-arrow" id="hero-prev" aria-label="Destaque anterior">‹</button>
+                <button type="button" class="hero-arrow" id="hero-next" aria-label="Próximo destaque">›</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. DESTAQUES DA SEMANA -->
+      <section aria-labelledby="weekly-heading">
+        <div class="container">
+          <div class="home-section__header">
+            <div>
+              <div class="home-section__eyebrow">✦ Curadoria Editorial</div>
+              <h2 class="home-section__title" id="weekly-heading">DESTAQUES DA SEMANA</h2>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" data-nav="explorar">
+              Ver catálogo completo →
+            </button>
+          </div>
+
+          <div class="weekly-track" id="weekly-track"></div>
+        </div>
+      </section>
+
+      <!-- 4. PORTS QUE CHEGARAM AO ANDROID -->
+      <section aria-labelledby="ports-heading">
+        <div class="container">
+          <div class="ports-spotlight">
+            <div class="home-section__header">
+              <div>
+                <div class="home-section__eyebrow">📱 Nativos no Celular</div>
+                <h2 class="home-section__title" id="ports-heading">PORTS QUE CHEGARAM AO ANDROID</h2>
+                <p class="home-section__subtitle">
+                  Grandes experiências de outras plataformas, agora disponíveis no Android.
+                </p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-nav="ports">
+                Abrir todos os ports
+              </button>
+            </div>
+
+            <div class="ports-filters" role="group" aria-label="Filtrar ports por plataforma original">
+              <button class="filter-pill is-active" type="button" data-home-platform="all">Todos</button>
+              <button class="filter-pill" type="button" data-home-platform="PC">PC</button>
+              <button class="filter-pill" type="button" data-home-platform="PlayStation">PlayStation</button>
+              <button class="filter-pill" type="button" data-home-platform="Nintendo">Nintendo</button>
+              <button class="filter-pill" type="button" data-home-platform="Xbox">Xbox</button>
+              <button class="filter-pill" type="button" data-home-platform="Outros">Outros projetos independentes</button>
+            </div>
+
+            <div class="ports-grid" id="home-ports-grid"></div>
+            <div id="home-ports-empty"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ACABARAM DE CHEGAR (Descobertas Recentes) -->
+      <section aria-labelledby="recent-heading">
+        <div class="container">
+          <div class="home-section__header">
+            <div>
+              <div class="home-section__eyebrow">⚡ Descobertas Recentes</div>
+              <h2 class="home-section__title" id="recent-heading">ACABARAM DE CHEGAR</h2>
+              <p class="home-section__subtitle">
+                Projetos e atualizações mais recentes ordenados por data de descoberta.
+              </p>
+            </div>
+            <span class="status-indicator">
+              <span class="status-dot status-dot--ok" aria-hidden="true"></span>
+              Ordenado por data
+            </span>
+          </div>
+
+          <div class="recent-grid" id="recent-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5.5 COLEÇÕES EDITORIAIS TEMÁTICAS -->
+      <section aria-labelledby="collections-heading">
+        <div class="container">
+          <div class="home-section__header">
+            <div>
+              <div class="home-section__eyebrow">✦ Curadoria Temática</div>
+              <h2 class="home-section__title" id="collections-heading">COLEÇÕES EM DESTAQUE</h2>
+            </div>
+          </div>
+          <div class="hub-grid-3" id="home-collections-grid"></div>
+        </div>
+      </section>
+
+      <!-- 6. SEU CELULAR AGUENTA? (Compatibilidade por Dispositivo) -->
+      <section aria-labelledby="device-heading" id="device-section">
+        <div class="container">
+          <div class="device-finder">
+            <div class="device-finder__grid">
+              <div>
+                <div class="home-section__eyebrow">🎯 Compatibilidade Inteligente</div>
+                <h2 class="home-section__title" id="device-heading">SEU CELULAR AGUENTA?</h2>
+                <p class="home-section__subtitle">
+                  Descubra jogos compatíveis com seu dispositivo Android.
+                </p>
+
+                <div class="device-finder__form">
+                  <div class="device-finder__input-wrap">
+                    <div class="search-field">
+                      <span class="search-field__icon" aria-hidden="true">📱</span>
+                      <input
+                        type="text"
+                        id="device-search-input"
+                        class="search-field__input"
+                        list="android-devices-list"
+                        placeholder="Pesquise ou selecione seu celular (ex: POCO F6, Galaxy S24, Redmi Note 13)..."
+                        autocomplete="off"
+                      />
+                      <datalist id="android-devices-list"></datalist>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-primary" id="find-device-games-btn">
+                    ENCONTRAR JOGOS
+                  </button>
+                  <button type="button" class="btn btn-secondary" id="toggle-custom-device-btn">
+                    + Cadastrar aparelho
+                  </button>
+                </div>
+
+                <!-- Formulário opcional para cadastrar aparelho personalizado -->
+                <form class="device-custom-box hidden" id="custom-device-form">
+                  <label class="field-label">
+                    Modelo do aparelho
+                    <input type="text" id="custom-device-name" class="text-input" placeholder="Ex: Motorola Edge 40" required />
+                  </label>
+                  <label class="field-label">
+                    Memória RAM
+                    <select id="custom-device-ram" class="text-input">
+                      <option value="4 GB">4 GB RAM</option>
+                      <option value="6 GB">6 GB RAM</option>
+                      <option value="8 GB" selected>8 GB RAM</option>
+                      <option value="12 GB+">12 GB+ RAM</option>
+                    </select>
+                  </label>
+                  <label class="field-label">
+                    Perfil do processador
+                    <select id="custom-device-tier" class="text-input">
+                      <option value="entry">Entrada (Helio G / Snap 6xx)</option>
+                      <option value="mid" selected>Intermediário (Snap 7xx / Dimensity 7-8k)</option>
+                      <option value="high">Topo de linha (Snapdragon 8 / Dimensity 9k)</option>
+                    </select>
+                  </label>
+                  <button type="submit" class="btn btn-compat">Salvar aparelho</button>
+                </form>
+
+                <p class="device-finder__note">
+                  <strong>Como funciona:</strong> Ports nativos e recomps rodam diretamente no hardware do Android (muito mais leves que emuladores). Selecionando seu aparelho, destacamos os títulos com desempenho esperado para o perfil da sua GPU e RAM.
+                </p>
+              </div>
+
+              <!-- Ilustração de Smartphone Gamer -->
+              <div class="device-illustration" aria-hidden="true">
+                <svg width="260" height="220" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="phoneGlow" x1="20" y1="20" x2="240" y2="200" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#8B5CF6" />
+                      <stop offset="1" stop-color="#34D399" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Controle acoplado esquerdo -->
+                  <rect x="12" y="54" width="46" height="112" rx="18" fill="#20212B" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2" />
+                  <circle cx="35" cy="90" r="10" fill="#171923" stroke="#A78BFA" stroke-width="2" />
+                  <rect x="31" y="116" width="8" height="22" rx="3" fill="#3F4257" />
+                  <rect x="24" y="123" width="22" height="8" rx="3" fill="#3F4257" />
+                  <!-- Controle acoplado direito -->
+                  <rect x="202" y="54" width="46" height="112" rx="18" fill="#20212B" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="2" />
+                  <circle cx="225" cy="84" r="4.5" fill="#34D399" />
+                  <circle cx="236" cy="94" r="4.5" fill="#F87171" />
+                  <circle cx="214" cy="94" r="4.5" fill="#FBBF24" />
+                  <circle cx="225" cy="104" r="4.5" fill="#A78BFA" />
+                  <circle cx="225" cy="134" r="10" fill="#171923" stroke="#A78BFA" stroke-width="2" />
+                  <!-- Corpo do Smartphone -->
+                  <rect x="52" y="42" width="156" height="136" rx="20" fill="#101116" stroke="url(#phoneGlow)" stroke-width="2.5" />
+                  <rect x="62" y="52" width="136" height="116" rx="12" fill="#171923" />
+                  <!-- HUD na tela -->
+                  <rect x="74" y="64" width="54" height="10" rx="5" fill="#8B5CF6" fill-opacity="0.45" />
+                  <rect x="156" y="64" width="30" height="10" rx="5" fill="#34D399" fill-opacity="0.35" />
+                  <text x="160" y="72" fill="#34D399" font-family="Inter, sans-serif" font-size="7" font-weight="700">60 FPS</text>
+                  <path d="M78 136 L108 98 L132 122 L152 104 L182 136 Z" fill="url(#phoneGlow)" fill-opacity="0.28" />
+                  <circle cx="158" cy="88" r="8" fill="#A78BFA" fill-opacity="0.7" />
+                  <rect x="74" y="146" width="112" height="10" rx="5" fill="#20212B" />
+                  <rect x="74" y="146" width="76" height="10" rx="5" fill="url(#phoneGlow)" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Resultados compatíveis para o aparelho escolhido -->
+            <div class="device-results hidden" id="device-results">
+              <div class="device-results__head">
+                <div>
+                  <h3 style="font-size:1.05rem;" id="device-results-title">Jogos compatíveis</h3>
+                  <p style="font-size:0.82rem;color:var(--text-secondary);" id="device-results-sub"></p>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="device-clear-btn">Limpar aparelho</button>
+              </div>
+              <div class="device-results__grid" id="device-results-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================================================================
+         CATÁLOGO COMPLETO E DESCOBERTA DE JOGOS (PROMPT 03)
+         ================================================================ -->
+    <section class="catalog-page hidden" id="catalog-view">
+      <div class="container">
+        <!-- 1. Cabeçalho Editorial do Catálogo -->
+        <div class="catalog-hero">
+          <div class="catalog-hero__top">
+            <div>
+              <div class="home-section__eyebrow">✦ Game Discovery Engine</div>
+              <h1 class="catalog-hero__title" id="section-title">EXPLORAR JOGOS</h1>
+              <p class="catalog-hero__subtitle" id="section-subtitle">
+                Descubra novos jogos, ports e experiências para Android.
+              </p>
+            </div>
+            <div class="catalog-sync-pill" id="catalog-sync-pill">
+              <span class="status-dot status-dot--ok" aria-hidden="true"></span>
+              <span id="catalog-sync-text">Sincronização verificada</span>
+            </div>
+          </div>
+
+          <div class="catalog-kpis" id="catalog-kpis" aria-label="Indicadores reais do catálogo"></div>
+        </div>
+
+        <!-- Alerta de fonte temporariamente indisponível (quando reportado pelo backend) -->
+        <div id="source-warning-container" style="margin-bottom:16px;"></div>
+
+        <!-- 3 Categorias Independentes do Catálogo -->
+        <div class="ports-filters" role="tablist" aria-label="Categorias independentes do catálogo" style="margin-bottom:18px;">
+          <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-catalog-bucket="available">
+            ✅ Jogos Disponíveis <span class="badge" id="bucket-count-available">0</span>
+          </button>
+          <button class="filter-pill" type="button" role="tab" aria-selected="false" data-catalog-bucket="ports_wip">
+            🛠️ Ports em Desenvolvimento <span class="badge" id="bucket-count-ports_wip">0</span>
+          </button>
+          <button class="filter-pill" type="button" role="tab" aria-selected="false" data-catalog-bucket="recomp">
+            ⚡ Recomps <span class="badge" id="bucket-count-recomp">0</span>
+          </button>
+          <button class="filter-pill" type="button" role="tab" aria-selected="false" data-catalog-bucket="experimental">
+            🧪 Projetos Experimentais <span class="badge" id="bucket-count-experimental">0</span>
+          </button>
+        </div>
+
+        <!-- Subgêneros e Tags rápidas -->
+        <div class="hub-tabs" id="catalog-tags-bar" aria-label="Filtrar por subgênero ou tag" style="margin-bottom:14px;">
+          <button type="button" class="hub-tab is-active" data-catalog-tag="all">Todos</button>
+          <button type="button" class="hub-tab" data-catalog-tag="60fps">⚡ 60 FPS</button>
+          <button type="button" class="hub-tab" data-catalog-tag="gamepad">🎮 Controle</button>
+          <button type="button" class="hub-tab" data-catalog-tag="rpg">⚔️ RPG</button>
+          <button type="button" class="hub-tab" data-catalog-tag="fps">🔫 FPS / Shooter</button>
+          <button type="button" class="hub-tab" data-catalog-tag="horror">👻 Survival Horror</button>
+          <button type="button" class="hub-tab" data-catalog-tag="metroidvania">🗺️ Metroidvania</button>
+          <button type="button" class="hub-tab" data-catalog-tag="roguelike">🎲 Roguelike</button>
+          <button type="button" class="hub-tab" data-catalog-tag="pixel">👾 Pixel Art</button>
+          <button type="button" class="hub-tab" data-catalog-tag="coop">🤝 Co-op</button>
+          <button type="button" class="hub-tab" data-catalog-tag="sandbox">🧱 Sandbox</button>
+        </div>
+
+        <!-- 2. Campo de Pesquisa Amplo com Sugestões -->
+        <div class="catalog-search-wrap" id="catalog-search-wrap">
+          <div class="search-field">
+            <span class="search-field__icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="catalog-search-input"
+              class="search-field__input"
+              placeholder="Pesquisar por nome do jogo, desenvolvedor, gênero, nome original, projeto ou plataforma..."
+              autocomplete="off"
+              aria-autocomplete="list"
+              aria-controls="catalog-suggestions"
+            />
+            <button
+              type="button"
+              id="catalog-search-clear"
+              class="search-field__clear hidden"
+              aria-label="Limpar pesquisa"
+            >✕</button>
+          </div>
+          <div class="search-suggestions hidden" id="catalog-suggestions" role="listbox"></div>
+        </div>
+
+        <!-- 3. Layout Principal: Sidebar Lateral + Grade Editorial -->
+        <div class="catalog-layout">
+          <div class="filter-backdrop hidden" id="filter-backdrop"></div>
+
+          <aside class="filter-sidebar" id="filter-sidebar" aria-label="Filtros do catálogo">
+            <div class="filter-sidebar__head">
+              <h2 class="filter-sidebar__title">Filtros</h2>
+              <button type="button" class="btn-icon filter-drawer-close" id="filter-drawer-close" aria-label="Fechar filtros">✕</button>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Tipo de jogo</div>
+              <div class="filter-check-list" data-filter-group="gameType">
+                <label class="filter-check"><input type="checkbox" value="Jogos nativos Android" /> Jogos nativos Android</label>
+                <label class="filter-check"><input type="checkbox" value="Ports Android" /> Ports Android</label>
+                <label class="filter-check"><input type="checkbox" value="Jogos open source" /> Jogos open source</label>
+                <label class="filter-check"><input type="checkbox" value="Jogos independentes" /> Jogos independentes</label>
+                <label class="filter-check"><input type="checkbox" value="Jogos para emuladores" /> Jogos para emuladores</label>
+                <label class="filter-check"><input type="checkbox" value="Projetos em desenvolvimento" /> Projetos em desenvolvimento</label>
+              </div>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Gênero</div>
+              <div class="filter-check-list" data-filter-group="genre">
+                <label class="filter-check"><input type="checkbox" value="Ação" /> Ação</label>
+                <label class="filter-check"><input type="checkbox" value="Aventura" /> Aventura</label>
+                <label class="filter-check"><input type="checkbox" value="RPG" /> RPG</label>
+                <label class="filter-check"><input type="checkbox" value="FPS" /> FPS</label>
+                <label class="filter-check"><input type="checkbox" value="Mundo aberto" /> Mundo aberto</label>
+                <label class="filter-check"><input type="checkbox" value="Terror" /> Terror</label>
+                <label class="filter-check"><input type="checkbox" value="Estratégia" /> Estratégia</label>
+                <label class="filter-check"><input type="checkbox" value="Corrida" /> Corrida</label>
+                <label class="filter-check"><input type="checkbox" value="Sobrevivência" /> Sobrevivência</label>
+                <label class="filter-check"><input type="checkbox" value="Esportes" /> Esportes</label>
+                <label class="filter-check"><input type="checkbox" value="Simulação" /> Simulação</label>
+                <label class="filter-check"><input type="checkbox" value="Indie" /> Indie</label>
+              </div>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Plataforma original</div>
+              <div class="filter-check-list" data-filter-group="platformFamily">
+                <label class="filter-check"><input type="checkbox" value="PC" /> PC</label>
+                <label class="filter-check"><input type="checkbox" value="PlayStation" /> PlayStation</label>
+                <label class="filter-check"><input type="checkbox" value="Xbox" /> Xbox</label>
+                <label class="filter-check"><input type="checkbox" value="Nintendo" /> Nintendo</label>
+                <label class="filter-check"><input type="checkbox" value="Outros" /> Outros</label>
+              </div>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Compatibilidade</div>
+              <div class="filter-check-list" data-filter-group="gpu">
+                <label class="filter-check"><input type="checkbox" value="Mali" /> Mali</label>
+                <label class="filter-check"><input type="checkbox" value="Adreno" /> Adreno</label>
+                <label class="filter-check"><input type="checkbox" value="Outras GPUs" /> Outras GPUs</label>
+                <label class="filter-check"><input type="checkbox" id="filter-my-device" value="__my_device__" /> Compatível com meu aparelho</label>
+              </div>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Status</div>
+              <div class="filter-check-list" data-filter-group="status">
+                <label class="filter-check"><input type="checkbox" value="Disponível" /> Disponível</label>
+                <label class="filter-check"><input type="checkbox" value="Em desenvolvimento" /> Em desenvolvimento</label>
+                <label class="filter-check"><input type="checkbox" value="Beta" /> Beta</label>
+                <label class="filter-check"><input type="checkbox" value="Experimental" /> Experimental</label>
+                <label class="filter-check"><input type="checkbox" value="Descontinuado" /> Descontinuado</label>
+              </div>
+            </div>
+
+            <div class="filter-group-block">
+              <div class="filter-group-block__title">Tamanho</div>
+              <div class="filter-check-list" data-filter-group="sizeRange">
+                <label class="filter-check"><input type="checkbox" value="under500" /> Até 500 MB</label>
+                <label class="filter-check"><input type="checkbox" value="500to1000" /> 500 MB a 1 GB</label>
+                <label class="filter-check"><input type="checkbox" value="1000to3000" /> 1 GB a 3 GB</label>
+                <label class="filter-check"><input type="checkbox" value="over3000" /> Acima de 3 GB</label>
+              </div>
+            </div>
+
+            <div class="filter-sidebar__actions">
+              <button type="button" class="btn btn-primary btn-sm" id="apply-filters-btn">Aplicar filtros</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="sidebar-clear-btn">Limpar</button>
+            </div>
+          </aside>
+
+          <!-- Área de Resultados -->
+          <div>
+            <div class="catalog-results-bar">
+              <div class="catalog-results-bar__left">
+                <button type="button" class="btn btn-secondary btn-sm mobile-filter-trigger" id="mobile-filter-trigger">
+                  ☰ Filtros <span class="badge badge--purple" id="active-filter-count">0</span>
+                </button>
+                <span id="results-count" style="font-size:0.88rem;color:var(--text-secondary);">Carregando catálogo...</span>
+              </div>
+
+              <div class="catalog-results-bar__right">
+                <label class="toggle-chip">
+                  <input type="checkbox" id="filter-favorites" />
+                  <span>★ Favoritos</span>
+                </label>
+
+                <select id="sort-select" class="select-field" aria-label="Ordenar jogos">
+                  <option value="trending">🔥 Em alta na semana</option>
+                  <option value="recent">Mais recentes</option>
+                  <option value="updated">Últimas atualizações</option>
+                  <option value="popular">Mais populares</option>
+                  <option value="az">Nome A–Z</option>
+                  <option value="compat">Melhor compatibilidade</option>
+                  <option value="size-desc">Maior tamanho</option>
+                  <option value="size-asc">Menor tamanho</option>
+                </select>
+
+                <button type="button" id="clear-filters-btn" class="btn btn-ghost btn-sm hidden">
+                  Limpar filtros
+                </button>
+              </div>
+            </div>
+
+            <div class="active-chips hidden" id="active-chips"></div>
+            <div id="error-container"></div>
+            <div class="catalog-grid" id="games-grid" aria-live="polite"></div>
+            <div id="empty-container"></div>
+            <nav class="pagination" id="pagination" aria-label="Paginação do catálogo"></nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PÁGINA INDIVIDUAL DO JOGO (PROMPT 04 — 14 SEÇÕES)
+         ================================================================ -->
+    <article class="game-detail-page hidden" id="game-detail-view" aria-live="polite"></article>
+
+    <!-- ================================================================
+         PAINEL DE CONTROLE — AUTO PUBLISH
+         ================================================================ -->
+    <section class="autopublish-page hidden" id="autopublish-view" aria-live="polite"></section>
+
+    <!-- ================================================================
+         MÓDULOS 2.0 (Emuladores, Drivers GPU, Game Test Lab, Winlator, Dispositivo, Comunidade)
+         ================================================================ -->
+    <section class="hub-page hidden" id="hub-view" aria-live="polite"></section>
+
+    <!-- ================================================================
+         MÓDULOS DE FALLBACK
+         ================================================================ -->
+    <section class="hidden" id="upcoming-view" style="padding-top:32px;">
+      <div class="container">
+        <div id="upcoming-workspace"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div style="display:inline-flex;align-items:center;gap:10px;">
+        <img class="brand__logo brand__logo--sm" src="assets/logo.jpg" alt="MP GAME HUB" />
+        <span><strong>MP GAME HUB 2.0</strong> — Jogos Android, Ports &amp; Recomps, Emuladores, Drivers GPU e Game Test Lab</span>
+      </div>
+      <div class="site-footer__links">
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="inicio">Início</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="emuladores">Emuladores</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="drivers">Drivers GPU</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="lab">Game Test Lab</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="comunidade">Comunidade</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-nav="autopublish">⚙️ Painel Admin</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-open-ds>Design System</button>
+      </div>
+    </div>
+    <div class="container" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border-subtle);font-size:0.75rem;color:var(--text-muted);line-height:1.5;">
+      <strong>Aviso Legal &amp; Transparência (DMCA / Privacidade):</strong> O MP GAME HUB é um catálogo editorial e informativo. Não hospedamos APKs, ROMs, BIOS, chaves ou arquivos protegidos por direitos autorais — todos os links apontam para fontes externas/oficiais identificadas. Para solicitações de remoção, correção de créditos ou direitos autorais, utilize o botão <em>Corrigir créditos / fonte</em> na página do jogo ou a aba <em>Comunidade → Enviar Sugestão</em>.
+    </div>
+  </footer>
+
+  <!-- Modal de Detalhes do Jogo -->
+  <div class="modal-backdrop hidden" id="game-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-dialog__close" id="game-modal-close" aria-label="Fechar modal">✕</button>
+      <div class="modal-hero">
+        <img class="modal-hero__img" id="modal-hero-img" alt="" />
+        <div class="modal-hero__content">
+          <div style="display:flex;flex-wrap:wrap;gap:6px;" id="modal-badges"></div>
+          <h2 id="modal-title"></h2>
+          <p style="font-size:0.875rem;color:var(--text-secondary);" id="modal-engine"></p>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p style="color:var(--text-secondary);font-size:0.95rem;" id="modal-summary"></p>
+        <div class="modal-specs" id="modal-specs"></div>
+
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:10px;">📥 Downloads (APK &amp; Data)</h3>
+          <div class="modal-downloads" id="modal-downloads"></div>
+        </div>
+
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:10px;">🛠️ Tutorial de Instalação</h3>
+          <ol class="tutorial-list" id="modal-tutorial"></ol>
+        </div>
+
+        <div>
+          <h3 style="font-size:1rem;margin-bottom:10px;">🔍 Procedência &amp; Fontes</h3>
+          <div id="modal-sources"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm" id="modal-fav-btn">☆ Salvar nos favoritos</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="copy-link-btn">🔗 Copiar link</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox da Galeria de Imagens -->
+  <div class="modal-backdrop hidden" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="modal-dialog" style="max-width:860px;">
+      <button type="button" class="modal-dialog__close" id="lightbox-close" aria-label="Fechar imagem">✕</button>
+      <div class="modal-body" style="padding-top:24px;">
+        <img class="lightbox-img" id="lightbox-img" alt="" />
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+          <span id="lightbox-caption" style="font-size:0.86rem;color:var(--text-secondary);"></span>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn-secondary btn-sm" id="lightbox-prev">← Anterior</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="lightbox-next">Próxima →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Autenticação Local (para enviar testes e avaliações) -->
+  <div class="modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog" style="max-width:440px;">
+      <button type="button" class="modal-dialog__close" id="auth-modal-close" aria-label="Fechar login">✕</button>
+      <div class="modal-body" style="padding-top:24px;">
+        <div>
+          <span class="badge badge--purple" style="margin-bottom:8px;">Sessão Local</span>
+          <h2 id="auth-modal-title">Entrar no MP GAME HUB</h2>
+          <p style="color:var(--text-secondary);font-size:0.86rem;margin-top:4px;">
+            Defina seu nome de usuário para enviar testes de desempenho e avaliações reais (salvo localmente até conectar o backend de autenticação).
+          </p>
+        </div>
+        <form id="auth-form" style="display:flex;flex-direction:column;gap:12px;">
+          <label class="field-label">
+            Nome de usuário (apelido)
+            <input type="text" id="auth-username" class="text-input" placeholder="Ex: MatheusGamer" minlength="2" maxlength="24" required />
+          </label>
+          <div style="display:flex;gap:8px;justify-content:flex-end;">
+            <button type="button" class="btn btn-ghost btn-sm hidden" id="auth-logout-btn">Sair</button>
+            <button type="submit" class="btn btn-primary btn-sm">Confirmar perfil</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Inspeção do Design System -->
+  <div class="modal-backdrop hidden" id="ds-modal" role="dialog" aria-modal="true" aria-labelledby="ds-modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-dialog__close" id="ds-modal-close" aria-label="Fechar Design System">✕</button>
+      <div class="modal-body" style="padding-top:24px;">
+        <div>
+          <span class="badge badge--purple" style="margin-bottom:8px;">Etapa 01</span>
+          <h2 id="ds-modal-title">Design System — MP GAME HUB</h2>
+          <p style="color:var(--text-secondary);font-size:0.88rem;margin-top:4px;">
+            Tokens de cores, tipografia (Plus Jakarta Sans + Inter) e componentes compartilhados.
+          </p>
+        </div>
+        <div id="ds-modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

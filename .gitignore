@@ -1,0 +1,22 @@
+# Credenciais e chaves secretas (NUNCA versionar!)
+.env
+.env.*
+!.env.example
+data/autopublish-state.json
+data/hub/intelligence-config.json
+
+# Logs, cache e arquivos temporários
+data/autopublish-logs.json
+data/hub/ops.json
+data/hub/sync-meta.json
+*.tmp
+*.log
+
+# Uploads enviados por usuários
+uploads/*
+!uploads/.gitkeep
+
+# Dependências e sistema
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1766 @@
+[
+ {
+  "id": "turnip-stevenmxz",
+  "name": "Mesa Turnip — builds CI (StevenMXZ)",
+  "type": "turnip",
+  "category": "Vulkan (Mesa Turnip)",
+  "vendors": [
+   "Qualcomm Adreno"
+  ],
+  "families": [
+   "Adreno 6xx",
+   "Adreno 7xx"
+  ],
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto",
+   "gamenative"
+  ],
+  "developer": "StevenMXZ (builds) • Projeto Mesa/freedreno (código)",
+  "repo": "StevenMXZ/freedreno_turnip-CI",
+  "site": "https://github.com/StevenMXZ/freedreno_turnip-CI",
+  "originalSource": "https://github.com/StevenMXZ/freedreno_turnip-CI/releases",
+  "description": "Script e releases que compilam o driver Vulkan Turnip (Mesa/freedreno) como pacote adrenotools, com releases periódicas via GitHub Actions (descrição do repositório).",
+  "requirements": [
+   "GPU Qualcomm Adreno (famílias 6xx/7xx; consulte o changelog de cada release para GPUs específicas).",
+   "App compatível com drivers do tipo adrenotools (ex.: Winlator e forks)."
+  ],
+  "tutorial": [
+   "Confirme que a sua GPU é Adreno (Qualcomm) e que a família é suportada por este driver (veja 'GPU compatível').",
+   "Baixe o pacote (.zip) pelo link da fonte original — não use mirrors de terceiros.",
+   "No app (Winlator ou fork compatível), abra o gerenciador de conteúdo/drivers da própria versão e instale o .zip. O caminho exato dos menus varia entre versões.",
+   "Nas configurações do container/jogo, selecione o driver instalado e teste com um jogo leve antes de usar em um jogo pesado.",
+   "Se houver tela preta, travamentos ou artefatos, volte ao driver anterior ou ao driver padrão do app."
+  ],
+  "notice": "Compatível apenas com GPUs Adreno. Não instale em Mali, Xclipse ou PowerVR.",
+  "versions": [
+   {
+    "tag": "v27.0.0-R4-patch",
+    "name": "Turnip v27.0.0-R4-patched",
+    "publishedAt": "2026-12-13T20:12:02Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch",
+    "notes": "### A7xx — RE Engine & A7xx gen1\n\n **RE Engine workarounds (A7xx gen1)** by (Hugo and Nandinho): \n\n\\- experimental `AtomicInt64` emulation and compute fixes for *Resident Evil Requiem*, *PRAGMATA*, and *Monster Hunter Stories 3*.\n\n\\- **Mesa MR !45752 (A7xx gen1 / A725)** by Danylo Piliaiev: fixes hangs/rendering issues in *God of War*, *The Witcher 3*, and *Dirt Rally 2*.\n\n**Note:** Experimental (tested mainly on Adreno 725 with *RE9*; minor shadow flickering may still happen).",
+    "assetNames": [
+     "Turnip_v27.0.0-R4-patch.zip"
+    ]
+   },
+   {
+    "tag": "v27-r4",
+    "name": "Turnip Gen8 V41 / Turnip v27.0.0-R4",
+    "publishedAt": "2026-12-13T08:07:09Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27-r4",
+    "notes": "V41 / v27-R4 build from upstream mesa\n\nhttps://gitlab.freedesktop.org/mesa/mesa\n\nVulkan Version 1.4.370",
+    "assetNames": [
+     "Turnip_Gen8_V41.zip",
+     "Turnip_Gen8_V41_patched.zip",
+     "Turnip_v27.0.0-R4-Oneui.zip",
+     "Turnip_v27.0.0-R4-Unified.zip",
+     "Turnip_v27.0.0-R4.zip"
+    ]
+   },
+   {
+    "tag": "v891.17",
+    "name": "Qualcomm driver v891.17",
+    "publishedAt": "2026-11-24T16:32:22Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.17",
+    "notes": "Qualcomm Driver v891.17 for Adreno A8xx\nCredits to OnickerMeow",
+    "assetNames": [
+     "v891.17.zip"
+    ]
+   },
+   {
+    "tag": "v886.6",
+    "name": "Qualcomm driver v886.6",
+    "publishedAt": "2026-11-24T18:06:42Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v886.6",
+    "notes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\nCredits to OnickerMeow and Hugo",
+    "assetNames": [
+     "v886.6.zip"
+    ]
+   },
+   {
+    "tag": "v40",
+    "name": "Turnip v27.0.0-R3",
+    "publishedAt": "2026-11-23T13:20:22Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v40",
+    "notes": "v27-R3/v40 build from upstream mesa https://gitlab.freedesktop.org/mesa/mesa\n\nNow, a6xx, a7xx, a8xx, and all patches are built into a single driver, making future builds easier to maintain.\n\nIf you encounter any problems, please report them under [Issues](https://github.com/StevenMXZ/Adreno-Tools-Drivers/issues).\nand here the [Patches](https://github.com/StevenMXZ/Adreno-Tools-Drivers/tree/A8xx/patches) and [Credits](https://github.com/StevenMXZ/Adreno-Tools-Drivers/blob/A8xx/CREDITS.md)\n\nVulkan Version 1.4.368",
+    "assetNames": [
+     "Turnip_v27.0.0-R3.zip"
+    ]
+   },
+   {
+    "tag": "v891.14",
+    "name": "Qualcomm driver v891.14",
+    "publishedAt": "2026-11-06T00:23:02Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.14",
+    "notes": "Qualcomm Driver v891.14 for Adreno A8xx\nCredits to OnickerMeow",
+    "assetNames": [
+     "v891.14.zip"
+    ]
+   },
+   {
+    "tag": "v891.11",
+    "name": "Qualcomm Driver v891.11",
+    "publishedAt": "2026-10-23T21:45:31Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.11",
+    "notes": "Qualcomm Driver v891.11 for Adreno A8xx\nextracted from Xiaomi sources\nCredits to OnickerMeow",
+    "assetNames": [
+     "891.11.zip"
+    ]
+   },
+   {
+    "tag": "v891.7",
+    "name": "Qualcomm Driver v891.7",
+    "publishedAt": "2026-10-05T19:49:49Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.7",
+    "notes": "Qualcomm Driver v891.7 for Adreno A8xx\nextracted from Honor Firmware.",
+    "assetNames": [
+     "v891.7.zip"
+    ]
+   },
+   {
+    "tag": "v39",
+    "name": "Turnip Gen8 V39 / Turnip v27.0.0-R2",
+    "publishedAt": "2026-11-07T15:51:23Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v39",
+    "notes": "V39 / v27-R2 build from upstream mesa \n\nhttps://gitlab.freedesktop.org/mesa/mesa \n\nV39 patched with extra patchs unmerged for AAA games/performance, use unpatched if you have issues\n\nVulkan Version 1.4.367",
+    "assetNames": [
+     "Turnip_Gen8_V39.zip",
+     "Turnip_Gen8_V39_Patched.zip",
+     "Turnip_v27.0.0-R2-Oneui.zip",
+     "Turnip_v27.0.0-R2.zip"
+    ]
+   },
+   {
+    "tag": "v27.0.0-R1",
+    "name": "Turnip Gen8 V38 / Turnip v27.0.0-R1",
+    "publishedAt": "2026-10-19T08:50:28Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R1",
+    "notes": "V38 build from: https://github.com/whitebelyash/mesa-unified/tree/turnip/gen8 + mesa Upstream\n\nfor A8xx GPUs ( a840, a830, a829, a825, 810)\n\nV38 patched with Winnative patchs/hacks https://github.com/WinNative-Emu/Drivers/tree/main/patches\n\nhttps://github.com/Vauzi-17/710/tree/experiment/patches\n\nmesa now is 27.0.0, some previous patchs were merged to upstream, and added some new patchs from Hugo/Vauzi, thanks to them\n\nVulkan Version 1.4.363",
+    "assetNames": [
+     "Turnip_Gen8_V38.zip",
+     "Turnip_Gen8_V38_Patched.zip",
+     "Turnip_v27.0.0-R1-Oneui.zip",
+     "Turnip_v27.0.0-R1.zip"
+    ]
+   },
+   {
+    "tag": "gamesir",
+    "name": "Gamesir Turnip Drivers (Rutabaga) ",
+    "publishedAt": "2026-10-14T12:16:05Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/gamesir",
+    "notes": "Turnip drivers extracted from Gamehub, compatible with a6xx / a7xx / a8xx (and with 8Gen6 support)\n\nIt seems to have fixes for some PC games like Uncharted / Cyberpunk / Spiderman.",
+    "assetNames": [
+     "Turnip-Rutabaga-v3.zip"
+    ]
+   },
+   {
+    "tag": "v863.1_a7xx",
+    "name": "Qualcomm Driver v863.1",
+    "publishedAt": "2026-05-23T10:43:36Z",
+    "prerelease": false,
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v863.1_a7xx",
+    "notes": "Qualcomm Driver v863.1 for Adreno A7xx, And A6xx\nextracted from Quest Ray-Ban Display",
+    "assetNames": [
+     "v863.1.zip"
+    ]
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "v27.0.0-R4-patch",
+    "publishedAt": "2026-12-13T20:12:02Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch",
+    "notes": "### A7xx — RE Engine & A7xx gen1\n\n **RE Engine workarounds (A7xx gen1)** by (Hugo and Nandinho): \n\n\\- experimental `AtomicInt64` emulation and compute fixes for *Resident Evil Requiem*, *PRAGMATA*, and *Monster Hunter Stories 3*.\n\n\\- **Mesa MR !45752 (A7xx gen1 / A725)** by Danylo Piliaiev: fixes hangs/rendering issues in *God of War*, *The Witcher 3*, and *Dirt Rally 2*.\n\n**Note:** Experimental (tested mainly on Adreno 725 with *RE9*; minor shadow flickering may still happen)."
+   },
+   {
+    "tag": "v27-r4",
+    "publishedAt": "2026-12-13T08:07:09Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27-r4",
+    "notes": "V41 / v27-R4 build from upstream mesa\n\nhttps://gitlab.freedesktop.org/mesa/mesa\n\nVulkan Version 1.4.370"
+   },
+   {
+    "tag": "v891.17",
+    "publishedAt": "2026-11-24T16:32:22Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.17",
+    "notes": "Qualcomm Driver v891.17 for Adreno A8xx\nCredits to OnickerMeow"
+   },
+   {
+    "tag": "v886.6",
+    "publishedAt": "2026-11-24T18:06:42Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v886.6",
+    "notes": "Qualcomm Driver v886.6 for Adreno A7xx (android 13 or newer)\nCredits to OnickerMeow and Hugo"
+   },
+   {
+    "tag": "v40",
+    "publishedAt": "2026-11-23T13:20:22Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v40",
+    "notes": "v27-R3/v40 build from upstream mesa https://gitlab.freedesktop.org/mesa/mesa\n\nNow, a6xx, a7xx, a8xx, and all patches are built into a single driver, making future builds easier to maintain.\n\nIf you encounter any problems, please report them under [Issues](https://github.com/StevenMXZ/Adreno-Tools-Drivers/issues).\nand here the [Patches](https://github.com/StevenMXZ/Adreno-Tools-Drivers/tree/A8xx/patches) and [Credits](https://github.com/StevenMXZ/Adreno-Tools-Drivers/blob/A8xx/CREDITS.md)\n\nVulkan Version 1.4.368"
+   },
+   {
+    "tag": "v891.14",
+    "publishedAt": "2026-11-06T00:23:02Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.14",
+    "notes": "Qualcomm Driver v891.14 for Adreno A8xx\nCredits to OnickerMeow"
+   },
+   {
+    "tag": "v891.11",
+    "publishedAt": "2026-10-23T21:45:31Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.11",
+    "notes": "Qualcomm Driver v891.11 for Adreno A8xx\nextracted from Xiaomi sources\nCredits to OnickerMeow"
+   },
+   {
+    "tag": "v891.7",
+    "publishedAt": "2026-10-05T19:49:49Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v891.7",
+    "notes": "Qualcomm Driver v891.7 for Adreno A8xx\nextracted from Honor Firmware."
+   },
+   {
+    "tag": "v39",
+    "publishedAt": "2026-11-07T15:51:23Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v39",
+    "notes": "V39 / v27-R2 build from upstream mesa \n\nhttps://gitlab.freedesktop.org/mesa/mesa \n\nV39 patched with extra patchs unmerged for AAA games/performance, use unpatched if you have issues\n\nVulkan Version 1.4.367"
+   },
+   {
+    "tag": "v27.0.0-R1",
+    "publishedAt": "2026-10-19T08:50:28Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R1",
+    "notes": "V38 build from: https://github.com/whitebelyash/mesa-unified/tree/turnip/gen8 + mesa Upstream\n\nfor A8xx GPUs ( a840, a830, a829, a825, 810)\n\nV38 patched with Winnative patchs/hacks https://github.com/WinNative-Emu/Drivers/tree/main/patches\n\nhttps://github.com/Vauzi-17/710/tree/experiment/patches\n\nmesa now is 27.0.0, some previous patchs were merged to upstream, and added some new patchs from Hugo/Vauzi, thanks to them\n\nVulkan Version 1.4.363"
+   },
+   {
+    "tag": "gamesir",
+    "publishedAt": "2026-10-14T12:16:05Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/gamesir",
+    "notes": "Turnip drivers extracted from Gamehub, compatible with a6xx / a7xx / a8xx (and with 8Gen6 support)\n\nIt seems to have fixes for some PC games like Uncharted / Cyberpunk / Spiderman."
+   },
+   {
+    "tag": "v863.1_a7xx",
+    "publishedAt": "2026-05-23T10:43:36Z",
+    "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v863.1_a7xx",
+    "notes": "Qualcomm Driver v863.1 for Adreno A7xx, And A6xx\nextracted from Quest Ray-Ban Display"
+   }
+  ],
+  "stability": "stable",
+  "syncedAt": "2026-12-19T13:28:24.894Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "v27.0.0-R4-patch",
+  "currentVersionDate": "2026-12-13T20:12:02Z",
+  "repoInfo": {
+   "stars": 1531,
+   "license": "GPL-3.0",
+   "pushedAt": "2026-12-13T20:12:02Z",
+   "archived": false,
+   "description": "A script for building turnip driver as an adrenotool package from mesa repository, scheduled releases per 2 week via github actions."
+  },
+  "maintenance": {
+   "state": "active",
+   "label": "Ativo",
+   "detail": "última release há 5 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:24.895Z"
+ },
+ {
+  "id": "turnip-whitebelyash",
+  "name": "Mesa Turnip — builds experimentais (whitebelyash)",
+  "type": "turnip",
+  "category": "Vulkan (Mesa Turnip)",
+  "vendors": [
+   "Qualcomm Adreno"
+  ],
+  "families": [
+   "Adreno 7xx",
+   "Adreno 8xx"
+  ],
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto"
+  ],
+  "developer": "whitebelyash",
+  "repo": "whitebelyash/freedreno_turnip-CI",
+  "site": "https://github.com/whitebelyash/freedreno_turnip-CI",
+  "originalSource": "https://github.com/whitebelyash/freedreno_turnip-CI/releases",
+  "description": "Builds do Turnip descritas pelo autor como 'altamente instáveis' e voltadas a melhor suporte para GPUs Adreno 8xx. Use apenas para testes.",
+  "requirements": [
+   "GPU Qualcomm Adreno 7xx/8xx.",
+   "App compatível com drivers adrenotools."
+  ],
+  "tutorial": [
+   "Confirme que a sua GPU é Adreno (Qualcomm) e que a família é suportada por este driver (veja 'GPU compatível').",
+   "Baixe o pacote (.zip) pelo link da fonte original — não use mirrors de terceiros.",
+   "No app (Winlator ou fork compatível), abra o gerenciador de conteúdo/drivers da própria versão e instale o .zip. O caminho exato dos menus varia entre versões.",
+   "Nas configurações do container/jogo, selecione o driver instalado e teste com um jogo leve antes de usar em um jogo pesado.",
+   "Se houver tela preta, travamentos ou artefatos, volte ao driver anterior ou ao driver padrão do app."
+  ],
+  "stabilityOverride": "unstable",
+  "notice": "Instável por declaração do próprio autor. Use apenas se souber reverter.",
+  "versions": [
+   {
+    "tag": "tu_v32",
+    "name": "Mainline Turnip v32",
+    "publishedAt": "2026-09-19T13:30:05Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v32",
+    "notes": "Mainline Turnip Vulkan V32\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch). Took a while.  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges\n* Upstream rebase\n* Rebase build fixes\n\nThat's it for now. For now.",
+    "assetNames": [
+     "mainline-turnip-sync-V32.zip",
+     "mainline-turnip-V32.zip"
+    ]
+   },
+   {
+    "tag": "tu_v31",
+    "name": "Mainline Turnip v31",
+    "publishedAt": "2026-08-07T12:06:28Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v31",
+    "notes": "Mainline Turnip Vulkan V31\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch).  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n* Adreno 812 support is HIGHLY experimental, I have not even seen devices with such GPU hence it's just based on \"812 = 810 OC\" assumption. Thanks to @DiskDVD for configs.\n\nChanges:\n* Rebase on upstream\n* Enable Adreno 812 support\n* Fix Adreno 810/812 cache fraction (untested)\n\n## Adreno 812 testing welcome!",
+    "assetNames": [
+     "mainline-turnip-sync-V31.zip",
+     "mainline-turnip-V31.zip"
+    ]
+   },
+   {
+    "tag": "tu_v30",
+    "name": "Mainline Turnip v30",
+    "publishedAt": "2026-07-29T18:48:54Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v30",
+    "notes": "Mainline Turnip Vulkan V30\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch). Took a while.  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.  \nExpect V30.1+ releases, pretty sure it won't even boot...\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase onto upstream which is now 26.3-devel! Not like much changed, but still.\n* A lot of Turnip fixes (you might have seen them in other builds already)\n* New naming scheme - Mainline/Stable Turnip. I'll release stable later, it'll be synchronized with Turnip used in MojoLauncher.  \n* New GPU support: A613! There's also A812 now, but I don't have any GPU IDs and/or testers to even run it.\n* Better A710/A720/A722 configs. Probably some traces of its driver would be useful.\n* Disable GMEM on A710/A720/A722 - it breaks things in almost all cases except some things on freedre",
+    "assetNames": [
+     "mainline-turnip-sync-V30.zip",
+     "mainline-turnip-V30.zip"
+    ]
+   },
+   {
+    "tag": "stu_v2",
+    "name": "Stable Turnip v2",
+    "publishedAt": "2026-09-19T13:37:44Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/stu_v2",
+    "notes": "Stable Turnip Vulkan V2\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/26.2 branch). Based on Mesa 26.2.     \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip  \n* Adreno 812 support is EXPERIMENTAL.\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Update to Mesa 26.2.3",
+    "assetNames": [
+     "stable-turnip-sync-V2.zip",
+     "stable-turnip-V2.zip"
+    ]
+   },
+   {
+    "tag": "stu_v1",
+    "name": "Stable Turnip v1",
+    "publishedAt": "2026-08-07T12:50:31Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/stu_v1",
+    "notes": "Stable Turnip Vulkan V1\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/26.2 branch). Based on Mesa 26.2.0.     \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip  \n* Adreno 812 support is EXPERIMENTAL.\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.",
+    "assetNames": [
+     "stable-turnip-sync-V1.zip",
+     "stable-turnip-V1.zip"
+    ]
+   },
+   {
+    "tag": "tu_v29",
+    "name": "Turnip A8XX v29",
+    "publishedAt": "2026-06-15T16:12:13Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v29",
+    "notes": "A8XX Turnip Vulkan V29\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase onto upstream\n* Some PRAGMATA fixes.",
+    "assetNames": [
+     "a8xx-turnip-gen8-sync-V29.zip",
+     "a8xx-turnip-gen8-V29.zip"
+    ]
+   },
+   {
+    "tag": "tu_v28",
+    "name": "Turnip A8XX v28",
+    "publishedAt": "2026-06-04T19:30:02Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v28",
+    "notes": "A8XX Turnip Vulkan V28\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\nFor Minecraft use MojoLauncher from this branch: https://github.com/whitebelyash/MojoLauncher/tree/feat/adrenotools (CI: https://github.com/whitebelyash/MojoLauncher/actions/runs/26694388841).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Improved A825/A829 config (@DiskDVD)\n* A810 specific compiler changes (@DiskDVD)\n* Increase shared memory size of compute stages.",
+    "assetNames": [
+     "a8xx-turnip-gen8-sync-V28.zip",
+     "a8xx-turnip-gen8-V28.zip"
+    ]
+   },
+   {
+    "tag": "tu_v27",
+    "name": "Turnip A8XX v27",
+    "publishedAt": "2026-06-01T18:07:22Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v27",
+    "notes": "A8XX Turnip Vulkan V27\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\nFor Minecraft use MojoLauncher from this branch: https://github.com/whitebelyash/MojoLauncher/tree/feat/adrenotools (CI: https://github.com/whitebelyash/MojoLauncher/actions/runs/26694388841).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Import upstream changes\n* Start building Turnip with unmerged/draft timeline sync MR applied. This might be broken/unstable/whatever, but it's a proper sync primitives implementation that boosts (OMG!!) framerate in some cases (e.g. Zink) or straight up required for the thing to work (VulkanMod).",
+    "assetNames": [
+     "a8xx-turnip-gen8-sync-V27.zip",
+     "a8xx-turnip-gen8-V27.zip"
+    ]
+   },
+   {
+    "tag": "tu_v26",
+    "name": "Turnip A8XX v26",
+    "publishedAt": "2026-05-05T18:34:37Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v26",
+    "notes": "A8XX Turnip Vulkan V26\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream import (no flushall hack included anymore)\n* Disable concurrent binning - make IMR/PC performance go brrr (or not). It was useful only for few Android apps anyway",
+    "assetNames": [
+     "a8xx-turnip-gen8-V26.zip"
+    ]
+   },
+   {
+    "tag": "tu_v25.3",
+    "name": "Turnip A8XX v25.3",
+    "publishedAt": "2026-04-29T22:51:47Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.3",
+    "notes": "A8XX Turnip Vulkan V25.3\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8).\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase as usual with following changes from Mesa merge request tracker:\n* tu, freedreno: Fix CP_CCHE_INVALIDATE not being applied at the right point \n* ir3/shared_ra: fix live-out reload after src reload \n* tu: Set HALF_PRECISION on blits to R11G11B10. \n* turnip: Fix D16 depth clear rounding mismatch in sysmem mode \n* ir3/ra: fix killed src detection while spilling \n* and more (see it yourself)\n* Switched to `mesa-unified` repo (I have some hacks for other drivers and I wanted to share the repo between them)",
+    "assetNames": [
+     "a8xx-turnip-gen8-V25.3.zip"
+    ]
+   },
+   {
+    "tag": "tu_v25.2",
+    "name": "Turnip A8XX v25.2",
+    "publishedAt": "2026-04-25T21:25:03Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.2",
+    "notes": "A8XX Turnip Vulkan V25.2\nBuilt from: https://github.com/whitebelyash/mesa-tu8.\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nFiles:\n* gen8 - main branch (upstream MR + hacks applied)\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream rebase (new perf counters, wanted to do a small release for this)",
+    "assetNames": [
+     "a8xx-gen8-V25.2.zip"
+    ]
+   },
+   {
+    "tag": "tu_v25.1",
+    "name": "Turnip A8XX v25.1",
+    "publishedAt": "2026-04-19T16:11:25Z",
+    "prerelease": false,
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.1",
+    "notes": "A8XX Turnip Vulkan V25.1\nBuilt from: https://github.com/whitebelyash/mesa-tu8.\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nFiles:\n* gen8 - main branch (upstream MR + hacks applied)\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream\n* Some fixes specific for A810/A829 GPUs (thanks @DiskDVD)\n* Removed git hash from the GPU name and added my name onto the driver info.",
+    "assetNames": [
+     "a8xx-gen8-V25.1.zip"
+    ]
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "tu_v32",
+    "publishedAt": "2026-09-19T13:30:05Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v32",
+    "notes": "Mainline Turnip Vulkan V32\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch). Took a while.  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges\n* Upstream rebase\n* Rebase build fixes\n\nThat's it for now. For now."
+   },
+   {
+    "tag": "tu_v31",
+    "publishedAt": "2026-08-07T12:06:28Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v31",
+    "notes": "Mainline Turnip Vulkan V31\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch).  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n* Adreno 812 support is HIGHLY experimental, I have not even seen devices with such GPU hence it's just based on \"812 = 810 OC\" assumption. Thanks to @DiskDVD for configs.\n\nChanges:\n* Rebase on upstream\n* Enable Adreno 812 support\n* Fix Adreno 810/812 cache fraction (untested)\n\n## Adreno 812 testing welcome!"
+   },
+   {
+    "tag": "tu_v30",
+    "publishedAt": "2026-07-29T18:48:54Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v30",
+    "notes": "Mainline Turnip Vulkan V30\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch). Took a while.  \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.  \nExpect V30.1+ releases, pretty sure it won't even boot...\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase onto upstream which is now 26.3-devel! Not like much changed, but still.\n* A lot of Turnip fixes (you might have seen them in other builds already)\n* New naming scheme - Mainline/Stable Turnip. I'll release stable later, it'll be synchronized with Turnip used in MojoLauncher.  \n* New GPU support: A613! There's also A812 now, but I don't have any GPU IDs and/or testers to even run it.\n* Better A710/A720/A722 configs. Probably some traces of its driver would be useful.\n* Disable GMEM on A710/A720/A722 - it breaks things in almost all cases except some things on freedre"
+   },
+   {
+    "tag": "stu_v2",
+    "publishedAt": "2026-09-19T13:37:44Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/stu_v2",
+    "notes": "Stable Turnip Vulkan V2\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/26.2 branch). Based on Mesa 26.2.     \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip  \n* Adreno 812 support is EXPERIMENTAL.\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Update to Mesa 26.2.3"
+   },
+   {
+    "tag": "stu_v1",
+    "publishedAt": "2026-08-07T12:50:31Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/stu_v1",
+    "notes": "Stable Turnip Vulkan V1\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/26.2 branch). Based on Mesa 26.2.0.     \n\nI didn't test this this much. Contact me on MojoLauncher.en (#offtopic-non-help, requires Community role) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 812, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720/722 (unstable, sysmem only). Thanks, https://github.com/Vauzi-17/710.  \n(Upstream has more fixes, so check it too)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip  \n* Adreno 812 support is EXPERIMENTAL.\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway."
+   },
+   {
+    "tag": "tu_v29",
+    "publishedAt": "2026-06-15T16:12:13Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v29",
+    "notes": "A8XX Turnip Vulkan V29\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase onto upstream\n* Some PRAGMATA fixes."
+   },
+   {
+    "tag": "tu_v28",
+    "publishedAt": "2026-06-04T19:30:02Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v28",
+    "notes": "A8XX Turnip Vulkan V28\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\nFor Minecraft use MojoLauncher from this branch: https://github.com/whitebelyash/MojoLauncher/tree/feat/adrenotools (CI: https://github.com/whitebelyash/MojoLauncher/actions/runs/26694388841).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Improved A825/A829 config (@DiskDVD)\n* A810 specific compiler changes (@DiskDVD)\n* Increase shared memory size of compute stages."
+   },
+   {
+    "tag": "tu_v27",
+    "publishedAt": "2026-06-01T18:07:22Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v27",
+    "notes": "A8XX Turnip Vulkan V27\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\nFor Minecraft use MojoLauncher from this branch: https://github.com/whitebelyash/MojoLauncher/tree/feat/adrenotools (CI: https://github.com/whitebelyash/MojoLauncher/actions/runs/26694388841).\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Import upstream changes\n* Start building Turnip with unmerged/draft timeline sync MR applied. This might be broken/unstable/whatever, but it's a proper sync primitives implementation that boosts (OMG!!) framerate in some cases (e.g. Zink) or straight up required for the thing to work (VulkanMod)."
+   },
+   {
+    "tag": "tu_v26",
+    "publishedAt": "2026-05-05T18:34:37Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v26",
+    "notes": "A8XX Turnip Vulkan V26\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8 branch)\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream import (no flushall hack included anymore)\n* Disable concurrent binning - make IMR/PC performance go brrr (or not). It was useful only for few Android apps anyway"
+   },
+   {
+    "tag": "tu_v25.3",
+    "publishedAt": "2026-04-29T22:51:47Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.3",
+    "notes": "A8XX Turnip Vulkan V25.3\nBuilt from: https://github.com/whitebelyash/mesa-unified (turnip/gen8).\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches (unstable)\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Rebase as usual with following changes from Mesa merge request tracker:\n* tu, freedreno: Fix CP_CCHE_INVALIDATE not being applied at the right point \n* ir3/shared_ra: fix live-out reload after src reload \n* tu: Set HALF_PRECISION on blits to R11G11B10. \n* turnip: Fix D16 depth clear rounding mismatch in sysmem mode \n* ir3/ra: fix killed src detection while spilling \n* and more (see it yourself)\n* Switched to `mesa-unified` repo (I have some hacks for other drivers and I wanted to share the repo between them)"
+   },
+   {
+    "tag": "tu_v25.2",
+    "publishedAt": "2026-04-25T21:25:03Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.2",
+    "notes": "A8XX Turnip Vulkan V25.2\nBuilt from: https://github.com/whitebelyash/mesa-tu8.\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nFiles:\n* gen8 - main branch (upstream MR + hacks applied)\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream rebase (new perf counters, wanted to do a small release for this)"
+   },
+   {
+    "tag": "tu_v25.1",
+    "publishedAt": "2026-04-19T16:11:25Z",
+    "url": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/tag/tu_v25.1",
+    "notes": "A8XX Turnip Vulkan V25.1\nBuilt from: https://github.com/whitebelyash/mesa-tu8.\n\nI didn't test this this much. Contact me on FEX (#android-wastelands) or EmuCore discord if there are any issues.\n\n>[!WARNING]\n> Please don't report issues to Mesa, PLEASE\n          \nSupported GPUs:\n* Adreno 8XX Family: 840, 830, 829, 825, 810\n* Adreno 7XX Family: any GPU supported by the upstream Turnip + 710/720 from Termux patches\n* Adreno 6XX Family: any GPU supported by the upstream Turnip\n\nGPUs other than 830/840 can have reduced performance and/or more glitches. Can't do anything about that, sorry!  \nAdreno 810 is additionally very slow, I'm not sure if you even want to use Turnip there\n\nFiles:\n* gen8 - main branch (upstream MR + hacks applied)\n\nNotes:\n* Disable DXVK_HUD if you see weird black artifacts\n* Apparently there are swizzling glitches in Eden & maybe other emulators, try increasing render scale(?)\n* Some games may require AMD/NVIDIA GPU to run and refuse to start on Qualcomm or block some features. I've included a patch to spoof as Steam Deck - use `TU_DEBUG=deck_emu`\n* GMEM rendering produces glitchy picture on A830 (write page faults), disable it with `TU_DEBUG=sysmem`. It's pretty much useless for PC emulation anyway.\n\nChanges:\n* Upstream\n* Some fixes specific for A810/A829 GPUs (thanks @DiskDVD)\n* Removed git hash from the GPU name and added my name onto the driver info."
+   }
+  ],
+  "stability": "unstable",
+  "syncedAt": "2026-12-19T13:28:26.299Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "tu_v32",
+  "currentVersionDate": "2026-09-19T13:30:05Z",
+  "repoInfo": {
+   "stars": 509,
+   "license": "GPL-3.0",
+   "pushedAt": "2026-09-19T13:37:43Z",
+   "archived": false,
+   "description": "Highly unstable & sloppy AdrenoTools Turnip builds - use with caution. Targetted at better A8XX support."
+  },
+  "maintenance": {
+   "state": "active",
+   "label": "Ativo",
+   "detail": "última release há 90 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:26.299Z"
+ },
+ {
+  "id": "adrenotools-k11mch1",
+  "name": "AdrenoToolsDrivers (K11MCH1)",
+  "type": "turnip",
+  "category": "Vulkan (Turnip + pacotes Qualcomm)",
+  "vendors": [
+   "Qualcomm Adreno"
+  ],
+  "families": [
+   "Adreno 6xx",
+   "Adreno 7xx",
+   "Adreno 8xx"
+  ],
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto",
+   "vita3k"
+  ],
+  "developer": "K11MCH1",
+  "repo": "K11MCH1/AdrenoToolsDrivers",
+  "site": "https://github.com/K11MCH1/AdrenoToolsDrivers",
+  "originalSource": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases",
+  "description": "Repositório de drivers Adreno compatíveis com Skyline, Strato, Vita3K e Yuzu Android (descrição do repositório). Inclui builds do Turnip e pacotes que o autor extraiu de outros produtos Qualcomm.",
+  "requirements": [
+   "GPU Qualcomm Adreno.",
+   "App compatível com adrenotools."
+  ],
+  "tutorial": [
+   "Confirme que a sua GPU é Adreno (Qualcomm) e que a família é suportada por este driver (veja 'GPU compatível').",
+   "Baixe o pacote (.zip) pelo link da fonte original — não use mirrors de terceiros.",
+   "No app (Winlator ou fork compatível), abra o gerenciador de conteúdo/drivers da própria versão e instale o .zip. O caminho exato dos menus varia entre versões.",
+   "Nas configurações do container/jogo, selecione o driver instalado e teste com um jogo leve antes de usar em um jogo pesado.",
+   "Se houver tela preta, travamentos ou artefatos, volte ao driver anterior ou ao driver padrão do app."
+  ],
+  "stabilityOverride": "unrated",
+  "notice": "Algumas releases são drivers proprietários extraídos de outros dispositivos ('use at your own discretion', segundo o autor). O hub não hospeda nem recomenda esses pacotes; prefira builds Turnip documentadas e confira o changelog de cada release.",
+  "versions": [
+   {
+    "tag": "v840",
+    "name": "Qualcomm Driver v840",
+    "publishedAt": "2026-01-14T13:54:43Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v840",
+    "notes": "Qualcomm drivers v840 extracted from Meta Ray-Ban Glasses.\n\nNOTES\n\n- For a7xx. Maybe a6xx.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nHugo\nStevenMX",
+    "assetNames": [
+     "Qualcomm_840_adpkg.zip"
+    ]
+   },
+   {
+    "tag": "v837",
+    "name": "Qualcomm Driver v837",
+    "publishedAt": "2026-01-14T13:17:24Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v837",
+    "notes": "Qualcomm drivers v837 extracted from Quest 3.\nVulkan Version: 1.3.295\n\nNOTES\n\n- For a7xx. Maybe a6xx.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nHugo\nStevenMX",
+    "assetNames": [
+     "Qualcomm_837_adpkg.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc08",
+    "name": "v26.0.0 - Revision 8 + super beta 8xx support",
+    "publishedAt": "2026-01-08T01:03:08Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc08",
+    "notes": "### **UPDATE 2**: Added working a8xx Turnip. **Please read the notes below.**  - Thanks whbexium\n### **UPDATE**: Fixed an issue with the drivers not loading properly.\n\n## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R8\nVulkan 1.4.335\nBase commit:  e9a83d530cce\n\n### NOTES\n\n## The a8xx support included is **very** beta and hacky. **Use at your own risk!**  \nAn example of what might happen (which happened to me) using this with Mincraft Pojav-glow-worm on a840, it will crash and the default driver won't recover causing every apps to crash afterwards. (a reboot fixed it) \n\nWhat works very well: OpenGL games through x86_64 emulators.\nWhat does not work: Switch emulators and non OpenGL games (so far tested. They boot but render very buggy graphics).\n\n---\n\n- This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R8_Gmem.zip**\n- Added a710/720 GPU descriptors (hacks)\n\n**Turnip_v26.0.0_R8_Autotuner.zip**\n- Autotuner Overhaul\n\n**a8xx_0x5_handle.zip**\n- Added a830v2 GPU descriptor (hack)\n- Added 0x5 handle (hack)\nThanks Hardware Union RU/ENG boys\n\n---\n\n### Thanks to ❤️\nRob Clark\nKarmjit Mahil\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "turnip_a8xx.zip",
+     "Turnip_v26.0.0_R8.zip",
+     "Turnip_v26.0.0_R8_Gmem.zip",
+     "Turnip_v26.0.0_R8_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc07",
+    "name": "v26.0.0 - Revision 7",
+    "publishedAt": "2025-12-26T01:13:15Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc07",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R7\nVulkan 1.4.335\nBase commit:  68fb3a601c63\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- [Add DECK_EMU to advertise being a SteamDeck.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/38808)\n> This can help running games where the Turnip driver might not be\nknown, preventing them from running. Some games might also make\nadjustments to graphics settings if they detect the SteamDeck.\n\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n- Advertise DECK_EMU\n\n---\n\n### Thanks to ❤️\nKarmjit Mahil\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R7.zip",
+     "Turnip_v26.0.0_R7_Gmem.zip",
+     "Turnip_v26.0.0_R7_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc06",
+    "name": "v26.0.0 - Revision 6",
+    "publishedAt": "2025-12-10T10:44:34Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc06",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R6\nVulkan 1.4.335\nBase commit:  3b4d2c41f0\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped Vulkan version to 1.4.335.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R6.zip",
+     "Turnip_v26.0.0_R6_Gmem.zip",
+     "Turnip_v26.0.0_R6_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc05",
+    "name": "v26.0.0 - Revision 5",
+    "publishedAt": "2025-11-29T14:01:16Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc05",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R5\nVulkan 1.4.330\nBase commit: b87b83d15e\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R5.zip",
+     "Turnip_v26.0.0_R5_Gmem.zip",
+     "Turnip_v26.0.0_R5_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc04",
+    "name": "v26.0.0 - Revision 4",
+    "publishedAt": "2025-11-22T04:43:31Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc04",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R4\nVulkan 1.4.330\nBase commit: bcedc88f21\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Merged to Main: [Fix CB overhead when running without CB being used.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/38378) (Fixes a perf regression)\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R4.zip",
+     "Turnip_v26.0.0_R4_Gmem.zip",
+     "Turnip_v26.0.0_R4_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc.03",
+    "name": "v26.0.0 - Revision 3 + v25.3.0 with NEW Autotuner",
+    "publishedAt": "2025-11-12T15:12:33Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.03",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R3\nVulkan 1.4.330\nBase commit: 13148afd0\n\n## v25.3.0\nVulkan 14.328\nBase commit: 13148afd0\nRepo: [PixelyIon/mesa/-/tree/tu-newat](https://gitlab.freedesktop.org/PixelyIon/mesa/-/tree/tu-newat)\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- `Turnip v25.3.0 PREFER_SYSMEM/PROFILED` contains the new Autotuner that is not yet merged to main source. For testing purposes.\n- The Turnip drivers above may not work for a710/720 as forcing Gmem is not possible on them.\n- `Turnip_v26.0.0_R3` contains old autotuner and gpu a710/720 hacks. Has a perf regression which is fixed with the ones below.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix` contains old autotuner, a perf fix and gpu hacks.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix_Gmem` contains the perf fix, gpu hacks and forced Gmem for a710/720.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix_Sysmem` contains the perf fix, gpu hacks and forced Sysmem.\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n\nWhat is Autotuner\n\nAutomatically benchmarks each shader using both sysmem (system memory) and gmem (GPU memory) rendering paths. Over multiple render passes, it measures the execution time of each mode and determines which one consistently performs better. As it gathers more data, it gradually favors the faster mode for that shader, improving performance dynamically in real time. Depending on the workload, it may offer better performance.\n\n**Currently v26.0.0 has the old Autotuner.**\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fi",
+    "assetNames": [
+     "Turnip_v25.3.0_PREFER_SYSMEM.zip",
+     "Turnip_v25.3.0_PROFILED.zip",
+     "Turnip_v26.0.0_R3.zip",
+     "Turnip_v26.0.0_R3_CB_Perf_Fix.zip",
+     "Turnip_v26.0.0_R3_CB_Perf_Fix_Gmem.zip",
+     "Turnip_v26.0.0_R3_CB_Perf_Fix_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc.02",
+    "name": "v26.0.0 - Revision 2",
+    "publishedAt": "2025-10-29T02:43:25Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.02",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\nVulkan 1.4.330\nBase commit: aa865300\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- Regular driver uses Autotuner.\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped up Vulkan to 1.4.330\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R2_Gmem:** \n- a710/720 support hack\n-  forced Gmem.  \n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R2.zip",
+     "Turnip_v26.0.0_R2_Gmem.zip",
+     "Turnip_v26.0.0_R2_Sysmem.zip"
+    ]
+   },
+   {
+    "tag": "v849",
+    "name": "Qualcomm Driver v849",
+    "publishedAt": "2025-10-26T02:08:01Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v849",
+    "notes": "Qualcomm drivers v849 extracted from iQoo 15.\n\nNOTES\n\n- Works fine for Winlator & Gamehub.\n- Other emulators may have issues.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nStevenMX for fix\nPissblaster\nGodpow\nTelegram Adreno group",
+    "assetNames": [
+     "Qualcomm_849_adpkg.zip"
+    ]
+   },
+   {
+    "tag": "v26.0.0-rc.01",
+    "name": "v26.0.0 - Revision 1",
+    "publishedAt": "2025-10-20T17:01:20Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.01",
+    "notes": "## It's time for a new development cycle.\n## Based on latest mesa main source v26.0.0-devel.\n\nVulkan 1.4.328\n\nBase commit: cc1d942727\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- a710 and 720 use Autotuner or Gmem. When using Autotuner on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables.\n- Winlator users should uncheck `sysmem` from the TU_DEBUG list in the Environment Variables when using Autotuner.  \n\n---\n\n### What is Autotuner  \nAutomatically benchmarks each shader using both sysmem (system memory) and gmem (GPU memory) rendering paths. Over multiple render passes, it measures the execution time of each mode and determines which one consistently performs better. As it gathers more data, it gradually favors the faster mode for that shader, improving performance dynamically in real time. Depending on the workload, it may offer better performance.\n\n**Regular driver below does not have Autotuner.**\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped up version to 26.0.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R1_Autotuner:** \n- a710/720 support hack\n-  autotuner.  \n\n**Turnip_v26.0.0_R1_Gmem:** \n- a710/720 support hack\n-  forced Gmem.  \n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v26.0.0_R1.zip",
+     "Turnip_v26.0.0_R1_Autotuner.zip",
+     "Turnip_v26.0.0_R1_Gmem.zip"
+    ]
+   },
+   {
+    "tag": "v25.3.0-rc.11",
+    "name": " v25.3.0 - Revision 11",
+    "publishedAt": "2025-10-09T00:10:43Z",
+    "prerelease": false,
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v25.3.0-rc.11",
+    "notes": "## Based on latest mesa main source v25.3.0-devel.\n\nVulkan 1.4.328\n\nBase commit: 07f3b62d5\n\n### Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n### Compatible with Micewine.\n\n## For a710 and 720 support use the[ last working Turnip](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v25.3.0-rc.06). The hack no longer works. No support will be applied until further notice.  \nSome folks are working on some solution. Please be patience.\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n- Applied 1 patch.\n---\n\n### APPLIED PATCHES\n\n- [Prevent GPU hang with occlusion query + certain depth state.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/37765)\n\n> May fix crashes in TOTK and some other games.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team",
+    "assetNames": [
+     "Turnip_v25.3.0_R11.zip"
+    ]
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "v840",
+    "publishedAt": "2026-01-14T13:54:43Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v840",
+    "notes": "Qualcomm drivers v840 extracted from Meta Ray-Ban Glasses.\n\nNOTES\n\n- For a7xx. Maybe a6xx.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nHugo\nStevenMX"
+   },
+   {
+    "tag": "v837",
+    "publishedAt": "2026-01-14T13:17:24Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v837",
+    "notes": "Qualcomm drivers v837 extracted from Quest 3.\nVulkan Version: 1.3.295\n\nNOTES\n\n- For a7xx. Maybe a6xx.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nHugo\nStevenMX"
+   },
+   {
+    "tag": "v26.0.0-rc08",
+    "publishedAt": "2026-01-08T01:03:08Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc08",
+    "notes": "### **UPDATE 2**: Added working a8xx Turnip. **Please read the notes below.**  - Thanks whbexium\n### **UPDATE**: Fixed an issue with the drivers not loading properly.\n\n## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R8\nVulkan 1.4.335\nBase commit:  e9a83d530cce\n\n### NOTES\n\n## The a8xx support included is **very** beta and hacky. **Use at your own risk!**  \nAn example of what might happen (which happened to me) using this with Mincraft Pojav-glow-worm on a840, it will crash and the default driver won't recover causing every apps to crash afterwards. (a reboot fixed it) \n\nWhat works very well: OpenGL games through x86_64 emulators.\nWhat does not work: Switch emulators and non OpenGL games (so far tested. They boot but render very buggy graphics).\n\n---\n\n- This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R8_Gmem.zip**\n- Added a710/720 GPU descriptors (hacks)\n\n**Turnip_v26.0.0_R8_Autotuner.zip**\n- Autotuner Overhaul\n\n**a8xx_0x5_handle.zip**\n- Added a830v2 GPU descriptor (hack)\n- Added 0x5 handle (hack)\nThanks Hardware Union RU/ENG boys\n\n---\n\n### Thanks to ❤️\nRob Clark\nKarmjit Mahil\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v26.0.0-rc07",
+    "publishedAt": "2025-12-26T01:13:15Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc07",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R7\nVulkan 1.4.335\nBase commit:  68fb3a601c63\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- [Add DECK_EMU to advertise being a SteamDeck.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/38808)\n> This can help running games where the Turnip driver might not be\nknown, preventing them from running. Some games might also make\nadjustments to graphics settings if they detect the SteamDeck.\n\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n- Advertise DECK_EMU\n\n---\n\n### Thanks to ❤️\nKarmjit Mahil\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v26.0.0-rc06",
+    "publishedAt": "2025-12-10T10:44:34Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc06",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R6\nVulkan 1.4.335\nBase commit:  3b4d2c41f0\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped Vulkan version to 1.4.335.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v26.0.0-rc05",
+    "publishedAt": "2025-11-29T14:01:16Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc05",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R5\nVulkan 1.4.330\nBase commit: b87b83d15e\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v26.0.0-rc04",
+    "publishedAt": "2025-11-22T04:43:31Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc04",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R4\nVulkan 1.4.330\nBase commit: bcedc88f21\n\n## This still uses Old autotuner. If you need new Autotuner, [use v25.3.0 here](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/edit/v26.0.0-rc.03).\n\n### Notes  \n\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck sysmem and check gmem from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n- For users with the ONE UI bug, use the following environmental variable: `FD_DEV_FEATURES = enable_tp_ubwc_flag_hint=1`\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Merged to Main: [Fix CB overhead when running without CB being used.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/38378) (Fixes a perf regression)\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n- a710/720 support hacks.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v26.0.0-rc.03",
+    "publishedAt": "2025-11-12T15:12:33Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.03",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\n## v26.0.0 R3\nVulkan 1.4.330\nBase commit: 13148afd0\n\n## v25.3.0\nVulkan 14.328\nBase commit: 13148afd0\nRepo: [PixelyIon/mesa/-/tree/tu-newat](https://gitlab.freedesktop.org/PixelyIon/mesa/-/tree/tu-newat)\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- `Turnip v25.3.0 PREFER_SYSMEM/PROFILED` contains the new Autotuner that is not yet merged to main source. For testing purposes.\n- The Turnip drivers above may not work for a710/720 as forcing Gmem is not possible on them.\n- `Turnip_v26.0.0_R3` contains old autotuner and gpu a710/720 hacks. Has a perf regression which is fixed with the ones below.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix` contains old autotuner, a perf fix and gpu hacks.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix_Gmem` contains the perf fix, gpu hacks and forced Gmem for a710/720.\n- `Turnip_v26.0.0_R3_CB_Perf_Fix_Sysmem` contains the perf fix, gpu hacks and forced Sysmem.\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n\nWhat is Autotuner\n\nAutomatically benchmarks each shader using both sysmem (system memory) and gmem (GPU memory) rendering paths. Over multiple render passes, it measures the execution time of each mode and determines which one consistently performs better. As it gathers more data, it gradually favors the faster mode for that shader, improving performance dynamically in real time. Depending on the workload, it may offer better performance.\n\n**Currently v26.0.0 has the old Autotuner.**\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fi"
+   },
+   {
+    "tag": "v26.0.0-rc.02",
+    "publishedAt": "2025-10-29T02:43:25Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.02",
+    "notes": "## Based on latest mesa main source v26.0.0-devel.\n\nVulkan 1.4.330\nBase commit: aa865300\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- Regular driver uses Autotuner.\n- a710 and 720 can use regular or Gmem. When using regular driver on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables. For other emulators, use Gmem driver.\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped up Vulkan to 1.4.330\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R2_Gmem:** \n- a710/720 support hack\n-  forced Gmem.  \n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v849",
+    "publishedAt": "2025-10-26T02:08:01Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v849",
+    "notes": "Qualcomm drivers v849 extracted from iQoo 15.\n\nNOTES\n\n- Works fine for Winlator & Gamehub.\n- Other emulators may have issues.\n\n---\n\nUse at your own discretion.\n\nThanks:\n\nStevenMX for fix\nPissblaster\nGodpow\nTelegram Adreno group"
+   },
+   {
+    "tag": "v26.0.0-rc.01",
+    "publishedAt": "2025-10-20T17:01:20Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v26.0.0-rc.01",
+    "notes": "## It's time for a new development cycle.\n## Based on latest mesa main source v26.0.0-devel.\n\nVulkan 1.4.328\n\nBase commit: cc1d942727\n\n- Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n- Compatible with Micewine.  \n\n---\n\n### Notes  \n\n- a710 and 720 use Autotuner or Gmem. When using Autotuner on Winlator, do uncheck `sysmem` and check `gmem` from the TU_DEBUG list in the Environment Variables.\n- Winlator users should uncheck `sysmem` from the TU_DEBUG list in the Environment Variables when using Autotuner.  \n\n---\n\n### What is Autotuner  \nAutomatically benchmarks each shader using both sysmem (system memory) and gmem (GPU memory) rendering paths. Over multiple render passes, it measures the execution time of each mode and determines which one consistently performs better. As it gathers more data, it gradually favors the faster mode for that shader, improving performance dynamically in real time. Depending on the workload, it may offer better performance.\n\n**Regular driver below does not have Autotuner.**\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- Bumped up version to 26.0.\n- General optimizations and bug fixes.\n\n---\n\n### APPLIED PATCHES\n\n**Turnip_v26.0.0_R1_Autotuner:** \n- a710/720 support hack\n-  autotuner.  \n\n**Turnip_v26.0.0_R1_Gmem:** \n- a710/720 support hack\n-  forced Gmem.  \n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   },
+   {
+    "tag": "v25.3.0-rc.11",
+    "publishedAt": "2025-10-09T00:10:43Z",
+    "url": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v25.3.0-rc.11",
+    "notes": "## Based on latest mesa main source v25.3.0-devel.\n\nVulkan 1.4.328\n\nBase commit: 07f3b62d5\n\n### Compatible with Winlator Bionic through Adrenotools settings and \"Wrapper\" graphics driver.\n### Compatible with Micewine.\n\n## For a710 and 720 support use the[ last working Turnip](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/tag/v25.3.0-rc.06). The hack no longer works. No support will be applied until further notice.  \nSome folks are working on some solution. Please be patience.\n\n---\n\n### CHANGELOG\n\n- Merged upstream.\n- General optimizations and bug fixes.\n- Applied 1 patch.\n---\n\n### APPLIED PATCHES\n\n- [Prevent GPU hang with occlusion query + certain depth state.](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/37765)\n\n> May fix crashes in TOTK and some other games.\n\n---\n\n### Thanks to ❤️\nConnor Abbott\nStevenMX\nPablo\nMark\nWeabchan\nJeezDisReez\nDanylo\nMesa Team"
+   }
+  ],
+  "stability": "unrated",
+  "syncedAt": "2026-12-19T13:28:27.027Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "v840",
+  "currentVersionDate": "2026-01-14T13:54:43Z",
+  "repoInfo": {
+   "stars": 5230,
+   "license": null,
+   "pushedAt": "2026-11-08T03:16:33Z",
+   "archived": false,
+   "description": "A repository for Skyline, Strato, Vita3K and Yuzu Android compatible Adreno drivers."
+  },
+  "maintenance": {
+   "state": "slow",
+   "label": "Poucas atualizações",
+   "detail": "última release há 338 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:27.027Z"
+ },
+ {
+  "id": "turnip-mesa-upstream",
+  "name": "Mesa freedreno / Turnip (upstream)",
+  "type": "turnip",
+  "category": "Vulkan (Mesa Turnip)",
+  "vendors": [
+   "Qualcomm Adreno"
+  ],
+  "families": [
+   "Adreno 6xx",
+   "Adreno 7xx"
+  ],
+  "apps": [],
+  "developer": "Projeto Mesa 3D",
+  "repo": null,
+  "site": "https://docs.mesa3d.org/drivers/freedreno.html",
+  "originalSource": "https://docs.mesa3d.org/drivers/freedreno.html",
+  "description": "Documentação oficial do driver freedreno/Turnip no Mesa 3D. É a origem do código usado pelas builds para Android; referência para entender suporte por GPU.",
+  "requirements": [
+   "Consulte a documentação do Mesa para as GPUs suportadas."
+  ],
+  "tutorial": [
+   "Esta é a fonte upstream (código). Para uso no Android, use builds empacotadas por mantenedores confiáveis (veja as demais entradas)."
+  ],
+  "stabilityOverride": "unrated",
+  "notice": "Entrada de referência: não há pacote para instalar diretamente.",
+  "versions": [],
+  "changelog": [],
+  "stability": "unrated",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "vortek",
+  "name": "Vortek (Winlator)",
+  "type": "vortek",
+  "category": "Camada Vulkan do Winlator",
+  "vendors": [
+   "Qualcomm Adreno",
+   "ARM Mali",
+   "Samsung Xclipse",
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [
+   "winlator"
+  ],
+  "developer": "brunodev85 (Winlator)",
+  "repo": null,
+  "versionsFrom": {
+   "repo": "brunodev85/winlator",
+   "filter": "vortek"
+  },
+  "site": "https://github.com/brunodev85/winlator",
+  "originalSource": "https://github.com/brunodev85/winlator/releases",
+  "description": "Camada Vulkan incluída no Winlator que usa o driver Vulkan nativo do aparelho — útil em GPUs sem Turnip (Mali, Xclipse, PowerVR). As versões acompanham as releases do Winlator; o changelog abaixo reúne apenas as linhas que citam Vortek.",
+  "requirements": [
+   "Winlator em versão que inclua Vortek (veja as releases).",
+   "Driver Vulkan do sistema funcional no aparelho (verifique com um app de informações Vulkan)."
+  ],
+  "tutorial": [
+   "Atualize o Winlator oficial para uma versão que cite Vortek no changelog.",
+   "Nas configurações do container, em driver gráfico, selecione Vortek.",
+   "Ajuste o wrapper DirectX (DXVK/VKD3D) conforme o jogo e teste."
+  ],
+  "notice": "Depende da qualidade do driver Vulkan do fabricante da GPU.",
+  "versions": [
+   {
+    "tag": "v11.3.0",
+    "name": "Winlator 11.3",
+    "publishedAt": "2026-12-10T20:05:40Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.3.0",
+    "notes": ""
+   },
+   {
+    "tag": "v11.2.0",
+    "name": "Winlator 11.2",
+    "publishedAt": "2026-08-19T11:06:47Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+    "notes": ""
+   },
+   {
+    "tag": "v11.1.0",
+    "name": "Winlator 11.1 (Final)",
+    "publishedAt": "2026-06-12T19:47:47Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.1.0",
+    "notes": ""
+   },
+   {
+    "tag": "v11.0.0",
+    "name": "Winlator 11.0 (Final)",
+    "publishedAt": "2025-09-26T20:20:22Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.0.0",
+    "notes": ""
+   },
+   {
+    "tag": "v10.1.0",
+    "name": "Winlator 10.1 (Hotfix)",
+    "publishedAt": "2025-07-08T18:12:38Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v10.1.0",
+    "notes": ""
+   },
+   {
+    "tag": "v10.0.0",
+    "name": "Winlator 10.0 (Hotfix)",
+    "publishedAt": "2025-02-28T19:17:37Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v10.0.0",
+    "notes": ""
+   },
+   {
+    "tag": "v9.0.0",
+    "name": "Winlator 9.0",
+    "publishedAt": "2025-01-03T19:44:34Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v9.0.0",
+    "notes": ""
+   },
+   {
+    "tag": "v8.0.0",
+    "name": "Winlator 8.0 (Revision 1)",
+    "publishedAt": "2024-09-26T16:41:52Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v8.0.0",
+    "notes": ""
+   },
+   {
+    "tag": "v7.1.0",
+    "name": "Winlator 7.1",
+    "publishedAt": "2024-06-21T17:13:51Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v7.1.0",
+    "notes": ""
+   },
+   {
+    "tag": "v7.0.0",
+    "name": "Winlator 7.0",
+    "publishedAt": "2024-06-10T17:40:38Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v7.0.0",
+    "notes": ""
+   },
+   {
+    "tag": "v6.1.0",
+    "name": "Winlator 6.1",
+    "publishedAt": "2024-04-04T20:05:41Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v6.1.0",
+    "notes": ""
+   },
+   {
+    "tag": "v6.0.0",
+    "name": "Winlator 6.0",
+    "publishedAt": "2024-03-27T14:36:51Z",
+    "prerelease": false,
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v6.0.0",
+    "notes": ""
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "v11.3.0",
+    "publishedAt": "2026-12-10T20:05:40Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.3.0",
+    "notes": "Vortek Changelogs"
+   },
+   {
+    "tag": "v11.2.0",
+    "publishedAt": "2026-08-19T11:06:47Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+    "notes": "- Improved Vortek:"
+   },
+   {
+    "tag": "v11.1.0",
+    "publishedAt": "2026-06-12T19:47:47Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.1.0",
+    "notes": "- Improved Vortek (fixed exposed extensions and disabled some extensions for Mali devices)"
+   },
+   {
+    "tag": "v11.0.0",
+    "publishedAt": "2025-09-26T20:20:22Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v11.0.0",
+    "notes": "- Fixed some bugs on Vortek\n- Improved Vortek"
+   },
+   {
+    "tag": "v10.1.0",
+    "publishedAt": "2025-07-08T18:12:38Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v10.1.0",
+    "notes": "- Added AdrenoTools to Vortek\nVortek Changelogs"
+   },
+   {
+    "tag": "v10.0.0",
+    "publishedAt": "2025-02-28T19:17:37Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v10.0.0",
+    "notes": "- Added fixes for Vortek\n- Added configuration for Vortek\nVortek changelogs:\n- Minor improvements to Vortek"
+   },
+   {
+    "tag": "v9.0.0",
+    "publishedAt": "2025-01-03T19:44:34Z",
+    "url": "https://github.com/brunodev85/winlator/releases/tag/v9.0.0",
+    "notes": "- Added a new graphics driver: Vortek (Experimental)"
+   }
+  ],
+  "stability": "stable",
+  "syncedAt": "2026-12-19T13:28:29.335Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "v11.3.0",
+  "currentVersionDate": "2026-12-10T20:05:40Z",
+  "maintenance": {
+   "state": "active",
+   "label": "Ativo",
+   "detail": "última release há 8 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:29.336Z"
+ },
+ {
+  "id": "virgl",
+  "name": "VirGL (Virgil 3D)",
+  "type": "virgl",
+  "category": "Renderizador OpenGL (virglrenderer)",
+  "vendors": [
+   "Qualcomm Adreno",
+   "ARM Mali",
+   "Samsung Xclipse",
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [
+   "winlator"
+  ],
+  "developer": "Projeto Virgil 3D",
+  "repo": null,
+  "site": "https://virgil3d.github.io/",
+  "originalSource": "https://virgil3d.github.io/",
+  "description": "GPU virtual (OpenGL) usada como opção de driver 'universal' por alguns apps de compatibilidade; funciona em qualquer GPU porém com desempenho geralmente inferior a drivers Vulkan dedicados.",
+  "requirements": [
+   "OpenGL ES funcional no aparelho."
+  ],
+  "tutorial": [
+   "Em apps que oferecem VirGL, escolha-o nas configurações do container como driver gráfico.",
+   "Use quando Turnip/Vortek não estiverem disponíveis para a sua GPU e aceite o menor desempenho."
+  ],
+  "stabilityOverride": "unrated",
+  "notice": "Opção de compatibilidade, não de desempenho.",
+  "versions": [],
+  "changelog": [],
+  "stability": "unrated",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "zink",
+  "name": "Zink (Mesa)",
+  "type": "zink",
+  "category": "OpenGL sobre Vulkan (Mesa Zink)",
+  "vendors": [
+   "Qualcomm Adreno",
+   "ARM Mali",
+   "Samsung Xclipse",
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto"
+  ],
+  "developer": "Projeto Mesa 3D",
+  "repo": null,
+  "site": "https://docs.mesa3d.org/drivers/zink.html",
+  "originalSource": "https://docs.mesa3d.org/drivers/zink.html",
+  "description": "Implementação de OpenGL do Mesa que roda sobre Vulkan. Disponível apenas nos builds de apps que a incluem; exige um driver Vulkan funcional.",
+  "requirements": [
+   "Driver Vulkan funcional.",
+   "Build do app que inclua Zink (confira o changelog)."
+  ],
+  "tutorial": [
+   "Verifique se a sua versão do app oferece Zink como opção de driver gráfico.",
+   "Selecione Zink no container e teste com um jogo OpenGL."
+  ],
+  "stabilityOverride": "unrated",
+  "notice": "A disponibilidade depende do app/versão.",
+  "versions": [],
+  "changelog": [],
+  "stability": "unrated",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "dxvk",
+  "name": "DXVK (Direct3D 8/9/10/11 → Vulkan)",
+  "type": "dx-wrapper",
+  "category": "Wrapper DirectX",
+  "vendors": [
+   "Qualcomm Adreno",
+   "ARM Mali",
+   "Samsung Xclipse",
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto",
+   "gamenative"
+  ],
+  "developer": "Philip Rebohle (doitsujin) e colaboradores",
+  "repo": "doitsujin/dxvk",
+  "site": "https://github.com/doitsujin/dxvk",
+  "originalSource": "https://github.com/doitsujin/dxvk/releases",
+  "description": "Implementação baseada em Vulkan de D3D8, 9, 10 e 11 (descrição do repositório).",
+  "requirements": [
+   "Driver Vulkan suficiente para a versão do DXVK (versões recentes exigem Vulkan mais novo — consulte o README)."
+  ],
+  "tutorial": [
+   "Selecione a versão do DXVK nas configurações do container do app (Wrapper DirectX).",
+   "Se um jogo falhar, tente uma versão anterior do DXVK compatível com o driver Vulkan da sua GPU."
+  ],
+  "notice": "Wrapper, não é driver de GPU; a compatibilidade depende do driver Vulkan do aparelho.",
+  "versions": [
+   {
+    "tag": "v3.2.1",
+    "name": "Version 3.2.1",
+    "publishedAt": "2026-12-08T13:38:35Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2.1",
+    "notes": "## Bug fixes and Improvements\n- **Temporarily disabled descriptor heaps on Blackwell GPUs** (RTX 50 series) to work around a driver issue causing GPU hangs. (#6067).\n- Fixed a D3D9 regression that broke the launchers of **DayZ**, **Warhammer 40k: Darktide**, and potentially others. (PR #5972)\n- Fixed a regression that would lead to the shader compiler locking up. Affects **Black Desert Online** and potentially other games.\n- Fixed an issue that would cause newer WebView2 to fail initialization.\n- Worked around a Turnip issue that would cause crashes in many Unity Engine games.\n- **Dark Souls: Prepare to Die Edition**: Fixed a small performance regression. (#6087)\n- **Dawn of War 4**: Further improved resource eviction logic to better handle the game's extreme VRAM demands.\n  **Note:** RADV users may want to set `RADV_PERFTEST=nogttspill` for this game to work around amdgpu performance issues.\n- **Spider-Man (2002)**: Fixed intro video playback. (#4665)",
+    "assetNames": [
+     "dxvk-3.2.1.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.2",
+    "name": "Version 3.2",
+    "publishedAt": "2026-11-26T16:01:07Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2",
+    "notes": "## Present timing\nIf sufficiently supported by the compositor and graphics driver, `VK_EXT_present_timing` can now be used to achieve more consistent frame pacing in the following scenarios:\n- Running a game in full-screen mode with a non-native refresh rate. Since we cannot perform mode switches on Wayland, we have to emulate the lower refresh rate.\n- Using the built-in frame rate limiter via the `dxvk.maxFrameRate` config option.\n\nVertical synchronization **must** be enabled for this to work in all cases. If available, timing feedback from the present timing extension will also be used to implement DXGI frame statistics.\n\nThis feature **requires** using either a recent [Gamescope](https://github.com/ValveSoftware/gamescope) build with `ENABLE_GAMESCOPE_WSI=1`, or a Wayland-enabled Proton build (e.g. Proton-GE) on top of a Wayland compositor with support for the `commit-timing-v1` protocol. Upstream `winewayland` currently does not work properly on all setups, and XWayland as well as Windows do not sufficiently support timing.\n\n**Note:** For games that come with their own built-in frame rate limiter to e.g. 60 FPS, it may be useful to manually set e.g. `DXVK_CONFIG=\"dxvk.maxFrameRate=60\"`  for consistent pacing on higher-refresh displays.\n\n## Bug fixes and Improvements\n- Rewrote and simplified the Reflex implementation. This fixes issues with some games being locked to 10 FPS with Reflex enabled.\n  **Note:** Using at least driver version **620.70.06** is recommended to avoid frame pacing issues in some games.\n- Improved VRAM eviction logic. This should help performance in various games on VRAM-constained setups. (PR #6006)\n- Updated `libdisplay-info` in order to fix HDR detection on some devices, such as the ROG Ally.\n- Fixed various long-standing VR issues that could ",
+    "assetNames": [
+     "dxvk-3.2.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.1.1",
+    "name": "Version 3.1.1",
+    "publishedAt": "2026-09-15T17:43:25Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1.1",
+    "notes": "## Bug fixes and Improvements\n- Implemented `DXGI_SCALING_NONE` and [SetBackgroundColor](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/nf-dxgi1_2-idxgiswapchain1-setbackgroundcolor) methods for DXGI swap chains. This reportedly fixes some Adobe software. (PR #5871)\n- Fixed shader compiler crash with certain ENB shaders. (PR https://github.com/doitsujin/dxbc-spirv/pull/94)\n- **Call of Duty: Ghosts**: Fixed vertex explosions on player models.\n- **Corpse Party**: Fixed regression that would cause part of the screen to be dark. (PR #5904)\n- **Painkiller: Black Edition**: Fixed an issue with the game window not being sized properly. (#3762)\n- **Rayman 3**: Fixed regression that would cause flickering graphics. (#5886)\n- **Skyrim SE**: Worked around poor CPU  performance when unlocking frame rate on some setups. (#5885)\n- **SpellForce 2 Anniversary Edition**: Fixed an issue that could cause deadlocks. (#5874)\n\n**Note:** Unfortunately, some anti-virus software has once again started flagging our 32-bit builds.",
+    "assetNames": [
+     "dxvk-3.1.1.tar.gz",
+     "dxvk-native-3.1.1-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.1",
+    "name": "Version 3.1",
+    "publishedAt": "2026-08-28T16:23:29Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1",
+    "notes": "## Feature support\n### DXGI incremental presentation\nAdded basic support for DXGI [present parameters](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/ns-dxgi1_2-dxgi_present_parameters). This fixes UI rendering issues in **VirtualDJ** (#5853), and is also used by various game launchers, such as Ubisoft Connect.\n\nIf supported by the driver, `VK_KHR_incremental_present` is leveraged to forward dirty rectangles to Vulkan, which *may* reduce the amount of work the compositor has to do, but is not guaranteed to do so.\n\n### D3D11 buffer render targets\nImplemented support for creating render target views on [buffers](https://learn.microsoft.com/en-us/windows/win32/api/d3d11/ns-d3d11-d3d11_buffer_rtv) directly. This is primarily used by various older Frostbite engine titles, including **Battlefield 3** where it fixes a long-standing issue with clouds misrendering in some situations (#5857).\n\n**Note:** This feature is emulated by creating a 1D texture internally. It is *not* meant to be performant.\n\n### Intel vendor extensions\nIntel-specific extension libraries are now loaded when using an Intel GPU, which is a requirement for Proton to support Intel vendor extensions for D3D11 in the future. This will work similarly to AMDAGS and NVAPI extensions that are already supported.\n\n## Bug fixes and Improvements\n- Improved compatibility with some external overlays that hook specific DXGI entry points (PR #5846, PR #5851).\n- Render areas in render passes are more aggressively optimized to the actual rendered image region on tiling GPUs.\n- Fixed a D3D9 fog regression that broke rendering in **Mabinogi**, **The Witcher 1** and potentially other games. (#5804, #5808)\n- Fixed a crash when applications try to compile shaders that can only work with D3D12.\n- Worked around a speci",
+    "assetNames": [
+     "dxvk-3.1.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.0.2",
+    "name": "Version 3.0.2",
+    "publishedAt": "2026-07-17T22:38:22Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.2",
+    "notes": "## Hang debugging\nIn case of a GPU hang or driver crash resulting in `VK_ERROR_DEVICE_LOST` errors, the environment variable `DXVK_DEBUG=hang` can now be used to help narrow down the crash location. Resulting log files may provide useful information in bug reports. This works best on AMD and Nvidia GPUs. See PR #5790 for details.\n\n## Bug fixes and Improvements\n- Worked around a performance regression in games that create a new DXGI factory every single frame.\n  This affects **Dying Light: The Beast** with FSR enabled, and potentially other D3D12 games.\n- **Granblue Fantasy Relink**: Fixed spurious GPU hangs on Nvidia, may affect other games. (#5785)\n- **Halo CE**: Worked around a game bug causing rendering issues. (PR #5783)\n- **Overwatch**: Fixed potential swapchain issue when running at non-native resolutions. (PR #5794)\n- **Splinter Cell: Chaos Theory**: Worked around a game bug that would cause night vision to misrender. (#5780)\n\n## Note\nSome Antivirus software has falsely started flagging DXVK recently, especially any 32-bit binaries, see [VirusTotal](https://www.virustotal.com/gui/file/3b61696cc6c3e836e3c62cfe70118212b3760702bfe049b04d048fc51382594c) report.",
+    "assetNames": [
+     "dxvk-3.0.2.tar.gz",
+     "dxvk-native-3.0.2-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.0.1",
+    "name": "Version 3.0.1",
+    "publishedAt": "2026-07-05T18:28:19Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.1",
+    "notes": "## Bug fixes and Improvements\n- Disabled secondary command buffer usage on all desktop GPUs. This may slightly impact performance in a small number of games with suboptimal MSAA resolve patterns, but has been a constant source of hard-to-debug rendering issues and GPU hangs, and the main benefits are only seen on tiling GPUs anyway.\n- Fixed a rendering regression affecting numerous D3D9 games (including **Black Mesa**, **Gothic 3** and **GTA IV**) on some drivers. (#5732, #5768)\n- Fixed a crash when games unload D3D libraries while the D3D device is still alive. (#5743)\n- Fixed an issue that would cause stuttering on 32-bit Nvidia drivers with descriptor heaps enabled.\n- Improved GPU synchronization around stream output. This may affect older Unity Engine games using D3D11.\n- Worked around a Windows-specific issue where sampler creation would fail on Nvidia. (#5744)\n  **Note:** The root cause is not known, but may be linked to external overlays.\n- Worked around a Windows-specific Intel driver bug that would cause all games to hang after a short time with graphics pipeline libraries enabled. (#5742, #5756, PR #5757)\n- **Empire Earth 2**: Fixed a regression where certain fixed-function setups were not handled correctly. (#5730)\n- **Fallout 3**: Fixed shader compiler regression that would cause rendering issues with MSAA. (#5758)\n- **Fruit Ninja**: Fixed long-standing lighting issue. (#2480, PR #5765)\n- **Kane & Lynch: Dead Men**: Fixed severe performance regression. (#5638, PR #5764)\n- **King's Bounty: The Legend**: Fixed performance regression. (PR #5764)\n- **Manhunt**: Enabled 60 FPS limit to work around game issues. (PR #5760)\n- **Splinter Cell 3**: Fixed a rendering regression when enabling the Shader Model 3.0 option. (#5754)\n- **Total War: Medieval II**: Fixed a wat",
+    "assetNames": [
+     "dxvk-3.0.1.tar.gz",
+     "dxvk-native-3.0.1-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v3.0",
+    "name": "Version 3.0",
+    "publishedAt": "2026-06-25T20:02:30Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0",
+    "notes": "## Shader compiler changes\nDXVK now uses [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv) for shader compilation, replacing the legacy shader translation code for all supported shader models. This fixes a number of issues that were previously impossible to address:\n- Rendering issues in games that are caused either by games relying on undefined behaviour, or by FXC generating invalid code in some cases, as seen in **Postal: Brain Damaged** (#3488) and **Snowrunner** (see Mesa issue [#13251](https://gitlab.freedesktop.org/mesa/mesa/-/issues/13251)).\n- The generated code is more compact than naively translated SPIR-V, which substantially reduces DXVK's memory footprint. In games such as **Overwatch** or **God of War**, this can save around 1 GiB of system memory.\n- Shader compilation is now fully offloaded to worker threads, which can reduce the start-up time in games such as **Days Gone** and **Final Fantasy XIV**, or reduce stutter in some cases. Previously, DXVK would perform the SPIR-V translation on the application thread and only compile the actual Vulkan pipelines on workers.\n- DXVK's own intermediate representation of compiled shaders is now cached on disk inside the `AppData/Local` directory of the current Wine prefix. This is necessary because compile times have increased compared to the old compiler. The cache path can be changed with the environment variable `DXVK_SHADER_CACHE_PATH`.\n\nShader Model 1-3 support for D3D9 was implemented by @K0bin.\n\n**Note:** Outside of specific edge cases, the new compiler is **not** expected to improve overall performance.\nFor developers: When making changes to the shader compiler, set `DXVK_SHADER_CACHE=0` to avoid loading stale shaders.\n\n## Descriptor heaps\nThe new Vulkan extension `VK_EXT_descriptor_heap` is now used by ",
+    "assetNames": [
+     "dxvk-3.0.tar.gz",
+     "dxvk-native-3.0-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v2.7.1",
+    "name": "Version 2.7.1",
+    "publishedAt": "2025-08-30T10:23:06Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7.1",
+    "notes": "## Bug fixes and Improvements\n- Fixed a regression that would cause MSAA resolves to look like MSAA was not working in a number of D3D9 games.\n- Improved performance in some D3D9 games by avoiding unnecessary render pass barriers, such as **Dead Space 2** (PR #5112).\n- Fixed the way tessellation factors are interpreted for line tessellation. This fixes particle rendering in **DCS World** and potentially other issues. (#4327)\n- Added the `d3d9.modeCountCompatibility` configuration option to work around buffer overflows in older games that do not expect monitors to support more than ~16 different display modes. This fixes a crash in **AquaNox 2**.\n- **Alone in the Dark**: Worked around a crash on start. (PR #5158)\n- **Comanche 4**: Worked around an issue where the in-game anti-aliasing option would only be exposed on certain GeForce4 Ti GPUs.\n- **Crysis 3**: Removed GPU vendor override to work around an issue where the game wouldn't start after recent EA app updates.\n  Note that this change may cause a noticeable performance regression on AMD systems due to less efficient code paths in the game.\n- **Dungeon Siege 2**: Fixed a regression that would cause character models to not show in the menu. (#5175)\n- **Everybody's Gone to the Rapture**: Worked around poor CPU-bound performance. (PR #5168)\n- **Fallout New Vegas**: Added vendor override to work around an issue with the FNV Reloaded mod using an unimplemented NVAPI function on Nvidia GPUs. (PR #5136)\n- **Guilty Gear**: Added 60 FPS cap to work around the game speeding up at higher frame rates. (#5142, PR #5143)\n- **PsiOps**: Added 60 FPS cap to work around broken physics at higher frame rates. (PR #5145)\n- **Scarface**: Worked around a rendering issue caused by breaking changes in D3D9 API behaviour.\n- **Team Fortress 2*",
+    "assetNames": [
+     "dxvk-2.7.1.tar.gz",
+     "dxvk-native-2.7.1-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v2.7",
+    "name": "Version 2.7",
+    "publishedAt": "2025-07-05T14:23:40Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7",
+    "notes": "## Driver support\n\nThe Vulkan extension `VK_KHR_maintenance5` is now **required**. DXVK has been relying on guarantees made by this extension since version 2.5, so in order to remove some maintenance burden, fallbacks that would allow older drivers to run were now removed.\n\nPlease check the [driver support](https://github.com/doitsujin/dxvk/wiki/Driver-support) page on the Wiki for details.\n\n**Note:** These changes will primarily affect Windows users on AMD Polaris and Vega GPUs, for which AMD has effectively discontinued driver support. On Linux, these older GPUs will keep working on RADV when using Mesa 25.0 or newer.\n\nDue to a growing number of compatibility issues with the AMD Windows driver in general, supporting it is no longer a priority.\n\n## Binding model changes\nDescriptor management was largely rewritten and modernized. On newer AMD and Nvidia cards, `VK_EXT_descriptor_buffer` is now used by default, which significantly reduces CPU overhead compared to the legacy binding model and may thus improve CPU-bound performance in games such as **Final Fantasy XIV**, **God of War**, **Metaphor: ReFantazio**, **Watch Dogs 2** and others.\n\nThis feature remains **disabled** on older GPUs due to severe performance regressions in some cases, specifically on Nvidia Pascal or older, as well as AMD RDNA2 or older when using AMDVLK or the AMD Windows driver. RADV is unaffected by these issues.\n\n**Note:** A small hit to GPU-bound performance is expected in some cases, in exchange for more consistent overall performance. Users can override the default behaviour with the `dxvk.enableDescriptorBuffer` option. Enabling Resizeable BAR on supported systems is **strongly** recommended.\n\n## Memory management\nMemory defragmentation is now enabled by default on Intel Battlemage and Lunar ",
+    "assetNames": [
+     "dxvk-2.7.tar.gz",
+     "dxvk-native-2.7-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v2.6.2",
+    "name": "Version 2.6.2",
+    "publishedAt": "2025-06-10T12:02:30Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.2",
+    "notes": "This is a maintenance release intended to fix some bugs and regressions from version 2.6.1. It is **not** based on latest development code and does not use or require any new Vulkan features.\n\n## Bug fixes and Improvements\n- Added `DXVK_FILTER_DEVICE_UUID` environment variable to filter devices by their reported driver UUID. (PR #4956)\n  This may be useful on setups with multiple GPUs of the same model.\n- Improved vendor ID override logic for D3D9 and added `d3d9.hide{Amd,Intel,Nvidia}Gpu` configuration options to improve the out-of-the-box experience in games that refuse to run on Intel GPUs, or only run with significantly reduced graphics features. (PR #4869)\n- Improved WSI backend selection in dxvk-native.\n- D3D9 vendor hack features are now only exposed when reporting a GPU vendor that supports the given feature on Windows.\n  This may avoid issues in case games make assumptions based on vendor IDs rather than format queries.\n- FIxed an issue that could lead to one eye not updating properly in some VR games.\n- Fixed log spam for unsupported D3D8 render states. (#4918)\n- Fixed log spam for frequent DXGI adapter queries.\n- **osu! stable**: Fixed black screen in D3D9 mode. (#4769, PR #4984)\n- **Pirate Hunter**: Worked around out-of-memory crash. (PR #4922)\n- **Red Orchestra: Ostfront**: Worked around alt+tab issues. (PR #4919)\n- **Rocketbirds 2**: Worked around a game bug that would cause the intro video to be garbled.\n- **Thumper**: Worked around track rendering issues on Intel. (#4861, PR #4866)",
+    "assetNames": [
+     "dxvk-2.6.2.tar.gz",
+     "dxvk-native-2.6.2-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v2.6.1",
+    "name": "Version 2.6.1",
+    "publishedAt": "2025-04-07T14:04:02Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.1",
+    "notes": "## Bug fixes and Improvements\n- Removed sparse buffer usage that was introduced in DXVK 2.6. This caused all sorts of driver issues that would cause hangs and instability on AMD Vega GPUs and others. (PR #4763)\n  **Note:** This may increase peak memory usage in some games again.\n- Worked around an RTSS bug that would cause the overlay to render incorrectly if the Vulkan swapchain uses an sRGB format. (#4777, PR #4778)\n- Worked around an issue where multisample resolves would lead to visual issues on Nvidia in certain Unity Engine games. (#4817, PR #4818)\n- Worked around an Intel ANV issue that would cause terrain to misrender in games such as **Assassin's Creed Origins**.\n  **Note:** This driver bug was fixed in Mesa 25.0.3.\n- Worked around a RADV issue that would cause hangs on RDNA4 GPUs prior to Mesa 25.0.2.\n  **Note:** Please keep your drivers up to date when using these newer GPUs.\n- Further improved render pass efficiency for tiling GPUs in some cases, especially if `VK_KHR_load_store_op_none` is supported.\n  **Note:** This change **does not** affect desktop GPUs in any meaningful way.\n- Fixed a potential issue with display mode handling on uncommon monitor setups. (PR #4764)\n- Fixed various issues with the SDL3 backend in dxvk-native. (PR #4825, PR #4826)\n- Fixed compatibility of MSVC builds with very old CPUs. (PR #4811)\n- Fixed various minor issues that would cause Vulkan validation errors in rare scenarios.\n- **Hitman 2**: Worked around poor CPU-bound performance in certain areas. (PR #4796)\n  **Note:** This may slightly regress GPU-bound performance.\n- **LEGO Batman: The Video Game** and **LEGO Indiana Jones: The Original Adventures**: Worked around a game issue causing horrible UI performance. (PR #4798, PR #4810)\n- **Need For Speed: Most Wanted (2005)**: Wo",
+    "assetNames": [
+     "dxvk-2.6.1.tar.gz",
+     "dxvk-native-2.6.1-steamrt-sniper.tar.gz"
+    ]
+   },
+   {
+    "tag": "v2.6",
+    "name": "Version 2.6",
+    "publishedAt": "2025-03-13T17:05:58Z",
+    "prerelease": false,
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6",
+    "notes": "## D3D10 / D3D11\n\n### Nvidia Reflex support\nWhen running Proton Experimental and an Nvidia driver with `VK_NV_low_latency2` support, Reflex can now be enabled in D3D11 games that support this feature. This includes **God of War**, **Overwatch 2**, **Quake Champions** and some others. Approximate input latency can be displayed in these games by setting `DXVK_HUD=latency`.\n\n**Note**: Reflex does **not** work in most Unreal Engine 4 games in D3D11 mode since `LatencySleep` and other related functions never get called. This cannot be worked around inside DXVK; prefer using D3D12 for affected games.\n\n### Bug fixes and Improvements\n- Worked around a common game bug that would cause garbled output on Nvidia when using MSAA. (#4480, PR #4731)\n  This affects games such as **Assassin's Creed 3 / Black Flag**, **Watch Dogs**, **Stalker: Clear Sky**, and others.\n  **Note:** This may have a small impact on performance and memory usage in affected games, including on AMD GPUs, where this issue did not manifest in rendering issues due to hardware details.\n- Potentially improved GPU-bound performance in games that use NVAPI UAVOverlap feature, such as **Baldurs Gate 3**.\n  While this feature was supported before, our previous implementation was too conservative. (PR #4691)\n  **Note:** Like other vendor extensions, this does not work on Windows.\n- Removed `d3d11.dcSingleUseMode` option. Submitting deferred command lists multiple times will now behave as expected by default.\n  **Note:** This may increase memory usage in some games. Fixes rendering issues in **Cardfight!! Vanguard Dear Days 2**.\n- Slightly improved GPU-bound performance in modern games that extensively use pixel shader UAVs, such as **Trine 5**. (PR #4693)\n- Slightly reduced CPU overhead in some games that use resource bi",
+    "assetNames": [
+     "dxvk-2.6.tar.gz",
+     "dxvk-native-2.6-steamrt-sniper.tar.gz"
+    ]
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "v3.2.1",
+    "publishedAt": "2026-12-08T13:38:35Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2.1",
+    "notes": "## Bug fixes and Improvements\n- **Temporarily disabled descriptor heaps on Blackwell GPUs** (RTX 50 series) to work around a driver issue causing GPU hangs. (#6067).\n- Fixed a D3D9 regression that broke the launchers of **DayZ**, **Warhammer 40k: Darktide**, and potentially others. (PR #5972)\n- Fixed a regression that would lead to the shader compiler locking up. Affects **Black Desert Online** and potentially other games.\n- Fixed an issue that would cause newer WebView2 to fail initialization.\n- Worked around a Turnip issue that would cause crashes in many Unity Engine games.\n- **Dark Souls: Prepare to Die Edition**: Fixed a small performance regression. (#6087)\n- **Dawn of War 4**: Further improved resource eviction logic to better handle the game's extreme VRAM demands.\n  **Note:** RADV users may want to set `RADV_PERFTEST=nogttspill` for this game to work around amdgpu performance issues.\n- **Spider-Man (2002)**: Fixed intro video playback. (#4665)"
+   },
+   {
+    "tag": "v3.2",
+    "publishedAt": "2026-11-26T16:01:07Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2",
+    "notes": "## Present timing\nIf sufficiently supported by the compositor and graphics driver, `VK_EXT_present_timing` can now be used to achieve more consistent frame pacing in the following scenarios:\n- Running a game in full-screen mode with a non-native refresh rate. Since we cannot perform mode switches on Wayland, we have to emulate the lower refresh rate.\n- Using the built-in frame rate limiter via the `dxvk.maxFrameRate` config option.\n\nVertical synchronization **must** be enabled for this to work in all cases. If available, timing feedback from the present timing extension will also be used to implement DXGI frame statistics.\n\nThis feature **requires** using either a recent [Gamescope](https://github.com/ValveSoftware/gamescope) build with `ENABLE_GAMESCOPE_WSI=1`, or a Wayland-enabled Proton build (e.g. Proton-GE) on top of a Wayland compositor with support for the `commit-timing-v1` protocol. Upstream `winewayland` currently does not work properly on all setups, and XWayland as well as Windows do not sufficiently support timing.\n\n**Note:** For games that come with their own built-in frame rate limiter to e.g. 60 FPS, it may be useful to manually set e.g. `DXVK_CONFIG=\"dxvk.maxFrameRate=60\"`  for consistent pacing on higher-refresh displays.\n\n## Bug fixes and Improvements\n- Rewrote and simplified the Reflex implementation. This fixes issues with some games being locked to 10 FPS with Reflex enabled.\n  **Note:** Using at least driver version **620.70.06** is recommended to avoid frame pacing issues in some games.\n- Improved VRAM eviction logic. This should help performance in various games on VRAM-constained setups. (PR #6006)\n- Updated `libdisplay-info` in order to fix HDR detection on some devices, such as the ROG Ally.\n- Fixed various long-standing VR issues that could "
+   },
+   {
+    "tag": "v3.1.1",
+    "publishedAt": "2026-09-15T17:43:25Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1.1",
+    "notes": "## Bug fixes and Improvements\n- Implemented `DXGI_SCALING_NONE` and [SetBackgroundColor](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/nf-dxgi1_2-idxgiswapchain1-setbackgroundcolor) methods for DXGI swap chains. This reportedly fixes some Adobe software. (PR #5871)\n- Fixed shader compiler crash with certain ENB shaders. (PR https://github.com/doitsujin/dxbc-spirv/pull/94)\n- **Call of Duty: Ghosts**: Fixed vertex explosions on player models.\n- **Corpse Party**: Fixed regression that would cause part of the screen to be dark. (PR #5904)\n- **Painkiller: Black Edition**: Fixed an issue with the game window not being sized properly. (#3762)\n- **Rayman 3**: Fixed regression that would cause flickering graphics. (#5886)\n- **Skyrim SE**: Worked around poor CPU  performance when unlocking frame rate on some setups. (#5885)\n- **SpellForce 2 Anniversary Edition**: Fixed an issue that could cause deadlocks. (#5874)\n\n**Note:** Unfortunately, some anti-virus software has once again started flagging our 32-bit builds."
+   },
+   {
+    "tag": "v3.1",
+    "publishedAt": "2026-08-28T16:23:29Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1",
+    "notes": "## Feature support\n### DXGI incremental presentation\nAdded basic support for DXGI [present parameters](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/ns-dxgi1_2-dxgi_present_parameters). This fixes UI rendering issues in **VirtualDJ** (#5853), and is also used by various game launchers, such as Ubisoft Connect.\n\nIf supported by the driver, `VK_KHR_incremental_present` is leveraged to forward dirty rectangles to Vulkan, which *may* reduce the amount of work the compositor has to do, but is not guaranteed to do so.\n\n### D3D11 buffer render targets\nImplemented support for creating render target views on [buffers](https://learn.microsoft.com/en-us/windows/win32/api/d3d11/ns-d3d11-d3d11_buffer_rtv) directly. This is primarily used by various older Frostbite engine titles, including **Battlefield 3** where it fixes a long-standing issue with clouds misrendering in some situations (#5857).\n\n**Note:** This feature is emulated by creating a 1D texture internally. It is *not* meant to be performant.\n\n### Intel vendor extensions\nIntel-specific extension libraries are now loaded when using an Intel GPU, which is a requirement for Proton to support Intel vendor extensions for D3D11 in the future. This will work similarly to AMDAGS and NVAPI extensions that are already supported.\n\n## Bug fixes and Improvements\n- Improved compatibility with some external overlays that hook specific DXGI entry points (PR #5846, PR #5851).\n- Render areas in render passes are more aggressively optimized to the actual rendered image region on tiling GPUs.\n- Fixed a D3D9 fog regression that broke rendering in **Mabinogi**, **The Witcher 1** and potentially other games. (#5804, #5808)\n- Fixed a crash when applications try to compile shaders that can only work with D3D12.\n- Worked around a speci"
+   },
+   {
+    "tag": "v3.0.2",
+    "publishedAt": "2026-07-17T22:38:22Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.2",
+    "notes": "## Hang debugging\nIn case of a GPU hang or driver crash resulting in `VK_ERROR_DEVICE_LOST` errors, the environment variable `DXVK_DEBUG=hang` can now be used to help narrow down the crash location. Resulting log files may provide useful information in bug reports. This works best on AMD and Nvidia GPUs. See PR #5790 for details.\n\n## Bug fixes and Improvements\n- Worked around a performance regression in games that create a new DXGI factory every single frame.\n  This affects **Dying Light: The Beast** with FSR enabled, and potentially other D3D12 games.\n- **Granblue Fantasy Relink**: Fixed spurious GPU hangs on Nvidia, may affect other games. (#5785)\n- **Halo CE**: Worked around a game bug causing rendering issues. (PR #5783)\n- **Overwatch**: Fixed potential swapchain issue when running at non-native resolutions. (PR #5794)\n- **Splinter Cell: Chaos Theory**: Worked around a game bug that would cause night vision to misrender. (#5780)\n\n## Note\nSome Antivirus software has falsely started flagging DXVK recently, especially any 32-bit binaries, see [VirusTotal](https://www.virustotal.com/gui/file/3b61696cc6c3e836e3c62cfe70118212b3760702bfe049b04d048fc51382594c) report."
+   },
+   {
+    "tag": "v3.0.1",
+    "publishedAt": "2026-07-05T18:28:19Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.1",
+    "notes": "## Bug fixes and Improvements\n- Disabled secondary command buffer usage on all desktop GPUs. This may slightly impact performance in a small number of games with suboptimal MSAA resolve patterns, but has been a constant source of hard-to-debug rendering issues and GPU hangs, and the main benefits are only seen on tiling GPUs anyway.\n- Fixed a rendering regression affecting numerous D3D9 games (including **Black Mesa**, **Gothic 3** and **GTA IV**) on some drivers. (#5732, #5768)\n- Fixed a crash when games unload D3D libraries while the D3D device is still alive. (#5743)\n- Fixed an issue that would cause stuttering on 32-bit Nvidia drivers with descriptor heaps enabled.\n- Improved GPU synchronization around stream output. This may affect older Unity Engine games using D3D11.\n- Worked around a Windows-specific issue where sampler creation would fail on Nvidia. (#5744)\n  **Note:** The root cause is not known, but may be linked to external overlays.\n- Worked around a Windows-specific Intel driver bug that would cause all games to hang after a short time with graphics pipeline libraries enabled. (#5742, #5756, PR #5757)\n- **Empire Earth 2**: Fixed a regression where certain fixed-function setups were not handled correctly. (#5730)\n- **Fallout 3**: Fixed shader compiler regression that would cause rendering issues with MSAA. (#5758)\n- **Fruit Ninja**: Fixed long-standing lighting issue. (#2480, PR #5765)\n- **Kane & Lynch: Dead Men**: Fixed severe performance regression. (#5638, PR #5764)\n- **King's Bounty: The Legend**: Fixed performance regression. (PR #5764)\n- **Manhunt**: Enabled 60 FPS limit to work around game issues. (PR #5760)\n- **Splinter Cell 3**: Fixed a rendering regression when enabling the Shader Model 3.0 option. (#5754)\n- **Total War: Medieval II**: Fixed a wat"
+   },
+   {
+    "tag": "v3.0",
+    "publishedAt": "2026-06-25T20:02:30Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0",
+    "notes": "## Shader compiler changes\nDXVK now uses [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv) for shader compilation, replacing the legacy shader translation code for all supported shader models. This fixes a number of issues that were previously impossible to address:\n- Rendering issues in games that are caused either by games relying on undefined behaviour, or by FXC generating invalid code in some cases, as seen in **Postal: Brain Damaged** (#3488) and **Snowrunner** (see Mesa issue [#13251](https://gitlab.freedesktop.org/mesa/mesa/-/issues/13251)).\n- The generated code is more compact than naively translated SPIR-V, which substantially reduces DXVK's memory footprint. In games such as **Overwatch** or **God of War**, this can save around 1 GiB of system memory.\n- Shader compilation is now fully offloaded to worker threads, which can reduce the start-up time in games such as **Days Gone** and **Final Fantasy XIV**, or reduce stutter in some cases. Previously, DXVK would perform the SPIR-V translation on the application thread and only compile the actual Vulkan pipelines on workers.\n- DXVK's own intermediate representation of compiled shaders is now cached on disk inside the `AppData/Local` directory of the current Wine prefix. This is necessary because compile times have increased compared to the old compiler. The cache path can be changed with the environment variable `DXVK_SHADER_CACHE_PATH`.\n\nShader Model 1-3 support for D3D9 was implemented by @K0bin.\n\n**Note:** Outside of specific edge cases, the new compiler is **not** expected to improve overall performance.\nFor developers: When making changes to the shader compiler, set `DXVK_SHADER_CACHE=0` to avoid loading stale shaders.\n\n## Descriptor heaps\nThe new Vulkan extension `VK_EXT_descriptor_heap` is now used by "
+   },
+   {
+    "tag": "v2.7.1",
+    "publishedAt": "2025-08-30T10:23:06Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7.1",
+    "notes": "## Bug fixes and Improvements\n- Fixed a regression that would cause MSAA resolves to look like MSAA was not working in a number of D3D9 games.\n- Improved performance in some D3D9 games by avoiding unnecessary render pass barriers, such as **Dead Space 2** (PR #5112).\n- Fixed the way tessellation factors are interpreted for line tessellation. This fixes particle rendering in **DCS World** and potentially other issues. (#4327)\n- Added the `d3d9.modeCountCompatibility` configuration option to work around buffer overflows in older games that do not expect monitors to support more than ~16 different display modes. This fixes a crash in **AquaNox 2**.\n- **Alone in the Dark**: Worked around a crash on start. (PR #5158)\n- **Comanche 4**: Worked around an issue where the in-game anti-aliasing option would only be exposed on certain GeForce4 Ti GPUs.\n- **Crysis 3**: Removed GPU vendor override to work around an issue where the game wouldn't start after recent EA app updates.\n  Note that this change may cause a noticeable performance regression on AMD systems due to less efficient code paths in the game.\n- **Dungeon Siege 2**: Fixed a regression that would cause character models to not show in the menu. (#5175)\n- **Everybody's Gone to the Rapture**: Worked around poor CPU-bound performance. (PR #5168)\n- **Fallout New Vegas**: Added vendor override to work around an issue with the FNV Reloaded mod using an unimplemented NVAPI function on Nvidia GPUs. (PR #5136)\n- **Guilty Gear**: Added 60 FPS cap to work around the game speeding up at higher frame rates. (#5142, PR #5143)\n- **PsiOps**: Added 60 FPS cap to work around broken physics at higher frame rates. (PR #5145)\n- **Scarface**: Worked around a rendering issue caused by breaking changes in D3D9 API behaviour.\n- **Team Fortress 2*"
+   },
+   {
+    "tag": "v2.7",
+    "publishedAt": "2025-07-05T14:23:40Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7",
+    "notes": "## Driver support\n\nThe Vulkan extension `VK_KHR_maintenance5` is now **required**. DXVK has been relying on guarantees made by this extension since version 2.5, so in order to remove some maintenance burden, fallbacks that would allow older drivers to run were now removed.\n\nPlease check the [driver support](https://github.com/doitsujin/dxvk/wiki/Driver-support) page on the Wiki for details.\n\n**Note:** These changes will primarily affect Windows users on AMD Polaris and Vega GPUs, for which AMD has effectively discontinued driver support. On Linux, these older GPUs will keep working on RADV when using Mesa 25.0 or newer.\n\nDue to a growing number of compatibility issues with the AMD Windows driver in general, supporting it is no longer a priority.\n\n## Binding model changes\nDescriptor management was largely rewritten and modernized. On newer AMD and Nvidia cards, `VK_EXT_descriptor_buffer` is now used by default, which significantly reduces CPU overhead compared to the legacy binding model and may thus improve CPU-bound performance in games such as **Final Fantasy XIV**, **God of War**, **Metaphor: ReFantazio**, **Watch Dogs 2** and others.\n\nThis feature remains **disabled** on older GPUs due to severe performance regressions in some cases, specifically on Nvidia Pascal or older, as well as AMD RDNA2 or older when using AMDVLK or the AMD Windows driver. RADV is unaffected by these issues.\n\n**Note:** A small hit to GPU-bound performance is expected in some cases, in exchange for more consistent overall performance. Users can override the default behaviour with the `dxvk.enableDescriptorBuffer` option. Enabling Resizeable BAR on supported systems is **strongly** recommended.\n\n## Memory management\nMemory defragmentation is now enabled by default on Intel Battlemage and Lunar "
+   },
+   {
+    "tag": "v2.6.2",
+    "publishedAt": "2025-06-10T12:02:30Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.2",
+    "notes": "This is a maintenance release intended to fix some bugs and regressions from version 2.6.1. It is **not** based on latest development code and does not use or require any new Vulkan features.\n\n## Bug fixes and Improvements\n- Added `DXVK_FILTER_DEVICE_UUID` environment variable to filter devices by their reported driver UUID. (PR #4956)\n  This may be useful on setups with multiple GPUs of the same model.\n- Improved vendor ID override logic for D3D9 and added `d3d9.hide{Amd,Intel,Nvidia}Gpu` configuration options to improve the out-of-the-box experience in games that refuse to run on Intel GPUs, or only run with significantly reduced graphics features. (PR #4869)\n- Improved WSI backend selection in dxvk-native.\n- D3D9 vendor hack features are now only exposed when reporting a GPU vendor that supports the given feature on Windows.\n  This may avoid issues in case games make assumptions based on vendor IDs rather than format queries.\n- FIxed an issue that could lead to one eye not updating properly in some VR games.\n- Fixed log spam for unsupported D3D8 render states. (#4918)\n- Fixed log spam for frequent DXGI adapter queries.\n- **osu! stable**: Fixed black screen in D3D9 mode. (#4769, PR #4984)\n- **Pirate Hunter**: Worked around out-of-memory crash. (PR #4922)\n- **Red Orchestra: Ostfront**: Worked around alt+tab issues. (PR #4919)\n- **Rocketbirds 2**: Worked around a game bug that would cause the intro video to be garbled.\n- **Thumper**: Worked around track rendering issues on Intel. (#4861, PR #4866)"
+   },
+   {
+    "tag": "v2.6.1",
+    "publishedAt": "2025-04-07T14:04:02Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.1",
+    "notes": "## Bug fixes and Improvements\n- Removed sparse buffer usage that was introduced in DXVK 2.6. This caused all sorts of driver issues that would cause hangs and instability on AMD Vega GPUs and others. (PR #4763)\n  **Note:** This may increase peak memory usage in some games again.\n- Worked around an RTSS bug that would cause the overlay to render incorrectly if the Vulkan swapchain uses an sRGB format. (#4777, PR #4778)\n- Worked around an issue where multisample resolves would lead to visual issues on Nvidia in certain Unity Engine games. (#4817, PR #4818)\n- Worked around an Intel ANV issue that would cause terrain to misrender in games such as **Assassin's Creed Origins**.\n  **Note:** This driver bug was fixed in Mesa 25.0.3.\n- Worked around a RADV issue that would cause hangs on RDNA4 GPUs prior to Mesa 25.0.2.\n  **Note:** Please keep your drivers up to date when using these newer GPUs.\n- Further improved render pass efficiency for tiling GPUs in some cases, especially if `VK_KHR_load_store_op_none` is supported.\n  **Note:** This change **does not** affect desktop GPUs in any meaningful way.\n- Fixed a potential issue with display mode handling on uncommon monitor setups. (PR #4764)\n- Fixed various issues with the SDL3 backend in dxvk-native. (PR #4825, PR #4826)\n- Fixed compatibility of MSVC builds with very old CPUs. (PR #4811)\n- Fixed various minor issues that would cause Vulkan validation errors in rare scenarios.\n- **Hitman 2**: Worked around poor CPU-bound performance in certain areas. (PR #4796)\n  **Note:** This may slightly regress GPU-bound performance.\n- **LEGO Batman: The Video Game** and **LEGO Indiana Jones: The Original Adventures**: Worked around a game issue causing horrible UI performance. (PR #4798, PR #4810)\n- **Need For Speed: Most Wanted (2005)**: Wo"
+   },
+   {
+    "tag": "v2.6",
+    "publishedAt": "2025-03-13T17:05:58Z",
+    "url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6",
+    "notes": "## D3D10 / D3D11\n\n### Nvidia Reflex support\nWhen running Proton Experimental and an Nvidia driver with `VK_NV_low_latency2` support, Reflex can now be enabled in D3D11 games that support this feature. This includes **God of War**, **Overwatch 2**, **Quake Champions** and some others. Approximate input latency can be displayed in these games by setting `DXVK_HUD=latency`.\n\n**Note**: Reflex does **not** work in most Unreal Engine 4 games in D3D11 mode since `LatencySleep` and other related functions never get called. This cannot be worked around inside DXVK; prefer using D3D12 for affected games.\n\n### Bug fixes and Improvements\n- Worked around a common game bug that would cause garbled output on Nvidia when using MSAA. (#4480, PR #4731)\n  This affects games such as **Assassin's Creed 3 / Black Flag**, **Watch Dogs**, **Stalker: Clear Sky**, and others.\n  **Note:** This may have a small impact on performance and memory usage in affected games, including on AMD GPUs, where this issue did not manifest in rendering issues due to hardware details.\n- Potentially improved GPU-bound performance in games that use NVAPI UAVOverlap feature, such as **Baldurs Gate 3**.\n  While this feature was supported before, our previous implementation was too conservative. (PR #4691)\n  **Note:** Like other vendor extensions, this does not work on Windows.\n- Removed `d3d11.dcSingleUseMode` option. Submitting deferred command lists multiple times will now behave as expected by default.\n  **Note:** This may increase memory usage in some games. Fixes rendering issues in **Cardfight!! Vanguard Dear Days 2**.\n- Slightly improved GPU-bound performance in modern games that extensively use pixel shader UAVs, such as **Trine 5**. (PR #4693)\n- Slightly reduced CPU overhead in some games that use resource bi"
+   }
+  ],
+  "stability": "stable",
+  "syncedAt": "2026-12-19T13:28:27.805Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "v3.2.1",
+  "currentVersionDate": "2026-12-08T13:38:35Z",
+  "repoInfo": {
+   "stars": 18763,
+   "license": "Zlib",
+   "pushedAt": "2026-12-14T15:00:25Z",
+   "archived": false,
+   "description": "Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine"
+  },
+  "maintenance": {
+   "state": "active",
+   "label": "Ativo",
+   "detail": "última release há 10 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:27.805Z"
+ },
+ {
+  "id": "vkd3d-proton",
+  "name": "VKD3D-Proton (Direct3D 12 → Vulkan)",
+  "type": "dx-wrapper",
+  "category": "Wrapper DirectX",
+  "vendors": [
+   "Qualcomm Adreno",
+   "ARM Mali",
+   "Samsung Xclipse",
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [
+   "winlator",
+   "winlator-ludashi",
+   "winlator-coffincolors",
+   "winlator-pipetto",
+   "gamenative"
+  ],
+  "developer": "Hans-Kristian Arntzen e colaboradores",
+  "repo": "HansKristian-Work/vkd3d-proton",
+  "site": "https://github.com/HansKristian-Work/vkd3d-proton",
+  "originalSource": "https://github.com/HansKristian-Work/vkd3d-proton/releases",
+  "description": "Implementação do Direct3D 12 do Proton sobre Vulkan (descrição do repositório).",
+  "requirements": [
+   "Driver Vulkan com os recursos exigidos pelo VKD3D-Proton (consulte o README)."
+  ],
+  "tutorial": [
+   "Selecione VKD3D nas configurações do container para jogos DirectX 12.",
+   "Poucos aparelhos móveis atendem todos os requisitos; teste e registre o resultado no Game Test Lab."
+  ],
+  "notice": "Exige muito do driver Vulkan; em muitos aparelhos não é viável.",
+  "versions": [
+   {
+    "tag": "v3.2",
+    "name": "Version 3.2",
+    "publishedAt": "2026-12-04T15:07:28Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.2",
+    "notes": "This version marks some major changes to the backend and is light on features and performance changes.\n\n### Descriptor heap now default\n\nThis is now default across the board. The older descriptor buffer path is still well supported,\nand will be supported for the foreseeable future behind a `VKD3D_CONFIG=no_descriptor_heap` flag.\nDescriptor heap robustness is also enabled by default. This is intended to reduce the amount of game issues\nwe have to debug related to random GPU hangs in the wild due to broken game code.\n\n### dxil-spirv overhaul\n\nA major source of bugs in new games were related to the control flow structurizer in dxil-spirv.\nThis has been completely rewritten and is far more robust now.\nIt is loosely based on Mesa's implementation and has been fuzzed quite hard.\nThe legacy structurizer has been removed entirely as well.\nAs a result, new games are far more likely to \"just work\" on release.\n\n### Fixes and workarounds\n\n- Change how precise FMA is handled. DXIL docs were wrong all these years.\n  Works around some invariance issues in the wild that we used to have to app-opt.\n- Change how `WRITE_BACK` memory is allocated. Docs were misleading for years here as well.\n  NOTE: This may slow down certain ancient iGPUs that don't support cached-coherent memory.\n  This is intentional since these GPUs would not be compliant with D3D12 spec requirements anyway.\n- Rewrite some details around ClearUAV to better deal with application bugs.\n- Fix a regression in copy barrier batching.\n- Add various workarounds for games.\n- Deal with sparse feedback raw buffers in more cases.\n- Deal with some edge cases in tessellation shaders.\n- Fix some details around multiple viewports causing issues in Assetto Corza.\n- Fix how per-sample shading is enabled. Massively improved performance o",
+    "assetNames": [
+     "vkd3d-proton-3.2.tar.zst"
+    ]
+   },
+   {
+    "tag": "v3.1",
+    "name": "Version 3.1",
+    "publishedAt": "2026-10-28T10:19:54Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.1",
+    "notes": "This release is mostly just tagged now to facilitate bumping the build version shortly after to 3.2.\nA ton of important changes will happen for 3.2, so this marks the last \"stable\" release before plunging into\nuncharted territory.\n\n### Features\n\n- Add `VK_EXT_descriptor_heap` support. This has been supported as an opt-in feature for many months now and has been battle tested quite a lot on NVIDIA.\n  It is unfortunately not enabled by default in this release due to driver quality concerns.\n  (This will change imminently on master however, which is one of the reasons this release is happening now.)\n- Add support for `KHR_opacity_micromap` and remove old and broken `EXT` path. Expose DXR 1.2 when supported.\n- Add support for Shader Model 6.9 which includes Shader Execution Reordering and long vector.\n  Currently only lights up on NVIDIA since SM 6.9 is a very RT/ML-centric update.\n- Add support for various NVAPI intrinsics in dxil-spirv.\n- Expose AgilitySDK 619 features.\n- Expose view instancing by default as more games rely on this.\n  It's not a fully conformant implementation (but let's be real, no implementation even on Windows is ...),\n  so we have an opt-out for certain games that try to push the feature to its outer limits.\n\n### Performance\n\n- Implement an optimized path for ClearUAV. It now goes through `vkCmdClearColorImage` or `vkCmdFillBuffer` when possible.\n  This allows implementations to optimize the clear in some cases.\n- Optimize some pathological COPY -> RESOURCE -> COPY barrier patterns. Cannot trust applications to write competent code :')\n- Avoid some compositor roundtrips in `IDXGISwapChain::Present()` related to occlusion checks. Should improve performance\n  when CPU bound on the main rendering thread.\n- Batch more RTAS build commands before inserting ",
+    "assetNames": [
+     "vkd3d-proton-3.1.tar.zst"
+    ]
+   },
+   {
+    "tag": "v3.0.1",
+    "name": "Version 3.0.1",
+    "publishedAt": "2026-05-06T11:35:27Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0.1",
+    "notes": "This is likely the last release before `VK_EXT_descriptor_heap` lands.\nThere are some practical reasons why this is 3.0.1 instead of 3.1,\nbut numbers don't really matter that much anyway.\n\nA ton of work on descriptor heaps have been happening in the background as well,\nbut that is not included in this release.\n\n### Features\n\n- D3D12 view instancing is now experimentally supported.\n  It is enabled for the one known game that requires it, Crimson Desert (1.04+).\n- Implement `VK_EXT_present_timing`, allowing for smooth frame pacing for SyncInterval > 1 when supported.\n- Support Independent Devices feature.\n- Add support for new AGS WMMA ops required for FSR4 Ray Reconstruction and Denoiser, as used in Crimson Desert.\n- Expose new interfaces for more up-to-date NVAPI and expose some support for NVAPI shader intrinsics.\n  With up-to-date dxvk-nvapi, the vendor extensions for Shader Execution Reordering should work for example.\n- Expose new interfaces for AMD AGS and expose some support for AGS shader intrinsics, as used in Crimson Desert.\n\n### Fixes\n\n- Allow `SV_PrimitiveID` to be read in more shader stages as expected.\n- Various fixes for NVIDIA Reflex to improve performance in some cases. [NVIDIA contrib]\n  - Rather than trying to lock NVAPI present ID to our present ID, these can now be decoupled.\n    This helps frame-gen in particular, since we can now signal this situation properly.\n- Various fixes to make Turnip pass vkd3d-proton test suite.\n- Various fixes in dxil-spirv to make new games not crash in shader compiler.\n- Fix regression in F1 2019/2020 where old workaround in old compiler was not retained in new code.\n- Misc other bug fixes.\n\n### Performance\n\nMost of the performance work for this release revolved around giving some love to mobile chips which rely\non tili",
+    "assetNames": [
+     "vkd3d-proton-3.0.1.tar.zst"
+    ]
+   },
+   {
+    "tag": "v3.0b",
+    "name": "Version 3.0b (bugfix)",
+    "publishedAt": "2025-12-10T09:49:00Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0b",
+    "notes": "Another tiny bugfix release:\n\n- Fix silly regression in synchronization when VK_KHR_unified_image_layouts is not supported.\n- Update shader workaround hash for Wuthering Waves",
+    "assetNames": [
+     "vkd3d-proton-3.0b.tar.zst"
+    ]
+   },
+   {
+    "tag": "v3.0a",
+    "name": "Version 3.0a (bugfix)",
+    "publishedAt": "2025-11-18T16:58:49Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0a",
+    "notes": "Tiny bugfix release that addresses a silly performance regression in the new unified image layout path.",
+    "assetNames": [
+     "vkd3d-proton-3.0a.tar.zst"
+    ]
+   },
+   {
+    "tag": "v3.0",
+    "name": "Version 3.0",
+    "publishedAt": "2025-11-17T15:54:20Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0",
+    "notes": "A new major release, yay!\nA few milestones have been reached over the last year, warranting a new major bump.\nIt's been quite a while since the last release due to new things coming up constantly.\nThese tags are mostly arbitrary anyway, and tend to be done when islands of calm and stability emerge.\n\n### Major items\n\n#### DXBC shader backend rewrite\n\n@doitsujin rewrote the entire DXBC backend, replacing our legacy vkd3d-shader path.\nDXVK and vkd3d-proton now share the same DXBC frontend which gives us clean,\n\"readable\" (as readable as DXBC can be) and lean IR to work with.\ndxil-spirv standalone project now supports DXBC as well as a result.\n\nLots of games which used to be completely broken before due to bugs and missing features\nin the legacy vkd3d-shader backend are now fixed. E.g. Red Dead Redemption 2 runs just fine now in D3D12 mode.\nSome recently released DXBC based games also only work on the new path.\nThe amount of regressions found the last months in DXBC games has been very minor,\nbut it's possible there are still bugs in this area.\nHowever, given that DXVK uses it now as well, it's been battle tested quite extensively already.\n\n#### FSR4 support\n\nWe added support for AGS WMMA intrinsics through `VK_KHR_cooperative_matrix` and `VK_KHR_shader_float8`,\nwhich is enough to support FSR4.\nNote that these shaders are tightly coded for AMD GPUs with some implementation defined behavior\n(particularly around matrix layouts), and they will not necessarily work on other GPU vendors.\n\nThere is also a quite hacky emulation path of this which relies on int8 and float16 cooperative matrix support,\nwhich can run on older GPUs at significant performance cost (and some cost to theoretical correctness).\n\nNote that the default \"official\" build of vkd3d-proton only exposes this featu",
+    "assetNames": [
+     "vkd3d-proton-3.0.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.14.1",
+    "name": "Version 2.14.1",
+    "publishedAt": "2025-01-10T13:55:32Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.14.1",
+    "notes": "This is a bug-fix release which resolves some regressions introduced in 2.14.\n\n- Fix a crash on start-up which affected GPUs without sparse support. E.g. Intel iGPU or Turnip.\n  Crash could happen even if that GPU was the secondary GPU on the system.\n- Fix a memory allocation issue affecting NVK.\n- Fix a CPU performance regression issue affecting Horizon Zero Dawn Remastered on NVIDIA GPUs.\n  This fix might improve CPU performance in other games too, but unverified.\n- Not a regression fix, but add a `no_upload_hvv` workaround for Arma Reforger to workaround weird asset loading behavior.",
+    "assetNames": [
+     "vkd3d-proton-2.14.1.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.14",
+    "name": "Version 2.14",
+    "publishedAt": "2024-12-13T13:57:12Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.14",
+    "notes": "Rolls up the usual collection of new features, performance improvements, bug fixes and the copious amount of game workarounds,\njust in time for the holidays.\n\n### Features\n\n- Implement DXGI frame statistics (exposed by DXVK DXGI).\n- Implement a global frame rate limiter (see `VKD3D_FRAME_RATE` or `DXVK_FRAME_RATE`).\n  Also improves behavior of presentation with swap interval > 1 since we use frame limiter instead\n  of duplicated presents now. Also allows support for full-screen frame rate targets in DXGI which normally would imply a mode change.\n- Implement support for planar video formats such as NV12.\n- Implement D24 depth bias correctly now on AMD when `VK_EXT_depth_bias_control` is supported.\n- Expose a new command interop interface that allows e.g. dxvk-nvapi to implement DLSS3 frame generation.\n- Use VK_KHR_compute_shader_derivatives when available.\n- Use VK_EXT_device_generated_commands when available. Expose execute indirect tier 1.1.\n- Implement GPU upload heap from latest AgilitySDKs. Allows explicit control over ReBAR instead of heuristic based hacks in games that use the new API.\n- Implement ID3DDestructionNotifier. Fixes some particular games that expect this to be supported.\n\n### Performance\n\n- Reduce some VRAM bloat on RDNA2 and 3 GPUs when `VK_MESA_image_alignment_control` is exposed.\n- Improve CPU overhead for games that query swapchain format support over and over.\n- Remove old heuristic that preferred 2 frames of latency depending on BufferCount used.\n  The default on DXGI is 3, and using 2 caused some performance issues in various games with GPU starvation,\n  especially on Deck. `VKD3D_SWAPCHAIN_LATENCY_FRAMES` is still available as an override to force a tighter default.\n- Rewrite queue submission logic to deal better with difficult submission patte",
+    "assetNames": [
+     "vkd3d-proton-2.14.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.13",
+    "name": "Version 2.13",
+    "publishedAt": "2024-06-21T15:03:33Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.13",
+    "notes": "### Features\n\n- Implement Shader Model 6.8 min-spec\n  - `SV_StartInstanceLocation`\n  - `SV_StartVertexLocation`\n  - WaveSize range\n  - Implement Vulkan texturing catch-up features (esoteric comparison sampling functions)\n- Implement interop for OpenVR / OpenXR on Proton\n- Correctly support `NULL` index buffers with `VK_KHR_maintenance6`.\n- Implement `VK_MESA_image_alignment_control`. Reduces memory bloat on AMD cards in particular.\n\n### Fixes\n\n- Reimplement `VK_NV_low_latency2` to fix some issues with heavy stuttering caused by non-monotonic frame IDs.\n  Relies on a more recent dxvk-nvapi which can paper over API design issues in Reflex API.\n  Requires a more recent NVIDIA driver which fixes some bugs exposed in this new code.\n  On older NVIDIA drivers, it should *run*, but low-latency will not kick in as expected.\n- Explicitly disable variable-rate shading when depth-stencil is written in shader.\n  Fixes glitched hair rendering in Hellblade 2.\n- Correctly expose MSAA features for depth-stencil. Fixes Arma Reforger.\n- Fix bugs in MSAA resolve implementation when dealing with custom resolve formats. Fixes Arma Reforger.\n- Fix validation error in internal query resolve shader.\n- Fix some bugs in wave-ops where helper lanes participated where they were not supposed to.\n  Fixes some WaveMatch / WaveMultiPrefix use-cases in the wild.\n- Various dxil-spirv fixes to fix invalid control-flow as always.\n\n### Performance\n\n- Tweak how we opt-in to ReBAR for UPLOAD heaps. Now, only > 8 GB cards will get it.\n  On 8 GB cards, we were regularly hitting the upper limits of what the GPU could hold in VRAM,\n  and using ReBAR would be detrimental to performance since there was risk of more important\n  memory being demoted to system memory. Works well together with `VK_MESA_image_alignment_",
+    "assetNames": [
+     "vkd3d-proton-2.13.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.12",
+    "name": "Version 2.12",
+    "publishedAt": "2024-03-15T16:57:08Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.12",
+    "notes": "### Features\n\n- Implement support for NVIDIA Reflex through `VK_NV_low_latency2`. Thanks to NVIDIA for contributing implementation\n- Implement D3D12 render pass API (tier 0)\n- Implement ID3D12DeviceRemovedExtendedDataSettings stubs. Fixes some games that rely on this existing\n- Implement `VK_EXT_device_fault`. Makes it possible to grab fault information and vendor binary if supported\n- Implement `VK_EXT_swapchain_maintenance1`\n  - Allows seamless transition between V-Sync and tearing present modes without stutter\n  - Implemented on both Mesa and NV drivers\n- Expose Shader Model 6.7 by default if\n  `VK_KHR_shader_maximal_reconvergence` and `VK_KHR_shader_quad_control` are supported\n- Add optimized descriptor copy path on Intel Arc GPUs that support `VK_EXT_descriptor_buffer`\n- Implement fallback for compute shader derivatives on NVIDIA Pascal and older GPUs.\n  Allows exposing Shader Model 6.7 by default on Pascal as well (albeit with some known cases where it does not work).\n  The workaround is expected to work with any known use of SM 6.6 compute derivatives in the wild\n\n### Fixes\n\n- Fix Atlas Fallen black screen due to edge case with MinLODClamp\n- Correctly disable alpha-to-coverage if sampler mask is exported\n- Fix format feature reports for `DXGI_FORMAT_UNKNOWN`\n- Relax root signature compatibility rules when compiling Ray Tracing pipelines.\n  Fixes GPU hang on NV in Warhammer: Darktide\n- Fix GPU hang on NV in UE5 Lyra demo\n- Explicitly validate stage IO signatures in PSO creation similar to native D3D12 runtime.\n  Fixes some scenarios where a game attempts to create an invalid pipeline that should have failed creation\n  on native D3D12\n\n### Workarounds\n\n- Workaround crash in Resident Evil 4 RT mode when tessellation is enabled\n- Workaround mesh shader glitches on NV",
+    "assetNames": [
+     "vkd3d-proton-2.12.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.11.1",
+    "name": "Version 2.11.1",
+    "publishedAt": "2023-12-15T15:51:56Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.11.1",
+    "notes": "This release is a minor bug-fix release before the holidays.\n\n- Implement COLOR -> STENCIL fallback copy on NVIDIA\n- Implement SM 6.6 ResourceDescriptorHeap[] + UAV counters correctly on RADV\n- Fix bugged implementation of DXBC resinfo instruction, affecting Avatar: Frontiers of Pandora\n- Fix memory type used for DGC preprocess memory on NVIDIA (~5% performance, YMMV)\n- Fix crash in Callisto Protocol when booting game with DXR support\n \n#### More complete MSAA resolve implementation\n\n- Add depth-stencil resolve\n- Support typeless formats\n- Add MIN/MAX resolve modes\n- Implement missing code paths on NVIDIA\n \n#### Workarounds\n\n- Update workaround for GPU hang in CP77 when using DXR for patch 2.1.\n- Remove workaround for NO_DGCC in Halo Infinite on NVIDIA.\n- Workaround game bug in Pioneers of Pagonia causing GPU hangs on RADV.",
+    "assetNames": [
+     "vkd3d-proton-2.11.1.tar.zst"
+    ]
+   },
+   {
+    "tag": "v2.11",
+    "name": "Version 2.11",
+    "publishedAt": "2023-11-24T16:18:08Z",
+    "prerelease": false,
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.11",
+    "notes": "This release rolls up a bunch of features, perf improvements and bug fixes / workarounds as usual.\n\n### Features\n\n#### DXR enabled by default\n\n`VKD3D_CONFIG=dxr` is default now, and no longer needed.\nThere are some special cases where DXR is not enabled by default. The only such current example is\n\"Hellblade: Senua's Sacrifice\" on Deck which force-enables DXR if it is supported, even on Deck.\nNew semantics are:\n\n- `dxr`: Force-enable DXR, even when it is considered unsafe\n- `nodxr`: Disable DXR\n- `dxr11`: Removed. `dxr` already implied DXR 1.1 anyway\n\n#### Sampler feedback\n\nThis feature was the last feature required for FL 12.2 and is implemented through emulation.\nAs demonstrated in the [implementation docs](https://github.com/HansKristian-Work/vkd3d-proton/blob/master/docs/sampler_feedback.md), all\nnative implementations of this feature are fundamentally broken in some way.\nThere's also no known game that ships requiring this feature, so we just consider this a checkbox feature.\n\n#### DX Ultimate (FL 12.2) now exposed by default\n\nOn RDNA2+ and Turing+ we can finally expose the DX Ultimate feature set!\n\n#### Misc\n\n- Implement a bunch of missing \"Vulkan-on-D3D12\" features\n  - IndependentFrontAndBackStencilRefMaskSupported\n  - TriangleFanSupported\n  - DynamicIndexBufferStripCutSupported\n  - DynamicDepthBiasSupported\n  - NonNormalizedCoordinateSamplersSupported\n  - MismatchingOutputDimensionsSupported\n  - PointSamplingAddressesNeverRoundUp\n  - RasterizerDesc2Supported\n    - Explicit line rasterization mode\n  - NarrowQuadrilateralLinesSupported\n  - AnisoFilterWithPointMipSupported\n- Implement missing MSAD instruction in DXIL, allowing FSR3 to run\n- Implement some esoteric DXR features\n  - Implement support for multiple mismatching global root signatures in DXR\n    - Fixes ",
+    "assetNames": [
+     "vkd3d-proton-2.11.tar.zst"
+    ]
+   }
+  ],
+  "changelog": [
+   {
+    "tag": "v3.2",
+    "publishedAt": "2026-12-04T15:07:28Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.2",
+    "notes": "This version marks some major changes to the backend and is light on features and performance changes.\n\n### Descriptor heap now default\n\nThis is now default across the board. The older descriptor buffer path is still well supported,\nand will be supported for the foreseeable future behind a `VKD3D_CONFIG=no_descriptor_heap` flag.\nDescriptor heap robustness is also enabled by default. This is intended to reduce the amount of game issues\nwe have to debug related to random GPU hangs in the wild due to broken game code.\n\n### dxil-spirv overhaul\n\nA major source of bugs in new games were related to the control flow structurizer in dxil-spirv.\nThis has been completely rewritten and is far more robust now.\nIt is loosely based on Mesa's implementation and has been fuzzed quite hard.\nThe legacy structurizer has been removed entirely as well.\nAs a result, new games are far more likely to \"just work\" on release.\n\n### Fixes and workarounds\n\n- Change how precise FMA is handled. DXIL docs were wrong all these years.\n  Works around some invariance issues in the wild that we used to have to app-opt.\n- Change how `WRITE_BACK` memory is allocated. Docs were misleading for years here as well.\n  NOTE: This may slow down certain ancient iGPUs that don't support cached-coherent memory.\n  This is intentional since these GPUs would not be compliant with D3D12 spec requirements anyway.\n- Rewrite some details around ClearUAV to better deal with application bugs.\n- Fix a regression in copy barrier batching.\n- Add various workarounds for games.\n- Deal with sparse feedback raw buffers in more cases.\n- Deal with some edge cases in tessellation shaders.\n- Fix some details around multiple viewports causing issues in Assetto Corza.\n- Fix how per-sample shading is enabled. Massively improved performance o"
+   },
+   {
+    "tag": "v3.1",
+    "publishedAt": "2026-10-28T10:19:54Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.1",
+    "notes": "This release is mostly just tagged now to facilitate bumping the build version shortly after to 3.2.\nA ton of important changes will happen for 3.2, so this marks the last \"stable\" release before plunging into\nuncharted territory.\n\n### Features\n\n- Add `VK_EXT_descriptor_heap` support. This has been supported as an opt-in feature for many months now and has been battle tested quite a lot on NVIDIA.\n  It is unfortunately not enabled by default in this release due to driver quality concerns.\n  (This will change imminently on master however, which is one of the reasons this release is happening now.)\n- Add support for `KHR_opacity_micromap` and remove old and broken `EXT` path. Expose DXR 1.2 when supported.\n- Add support for Shader Model 6.9 which includes Shader Execution Reordering and long vector.\n  Currently only lights up on NVIDIA since SM 6.9 is a very RT/ML-centric update.\n- Add support for various NVAPI intrinsics in dxil-spirv.\n- Expose AgilitySDK 619 features.\n- Expose view instancing by default as more games rely on this.\n  It's not a fully conformant implementation (but let's be real, no implementation even on Windows is ...),\n  so we have an opt-out for certain games that try to push the feature to its outer limits.\n\n### Performance\n\n- Implement an optimized path for ClearUAV. It now goes through `vkCmdClearColorImage` or `vkCmdFillBuffer` when possible.\n  This allows implementations to optimize the clear in some cases.\n- Optimize some pathological COPY -> RESOURCE -> COPY barrier patterns. Cannot trust applications to write competent code :')\n- Avoid some compositor roundtrips in `IDXGISwapChain::Present()` related to occlusion checks. Should improve performance\n  when CPU bound on the main rendering thread.\n- Batch more RTAS build commands before inserting "
+   },
+   {
+    "tag": "v3.0.1",
+    "publishedAt": "2026-05-06T11:35:27Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0.1",
+    "notes": "This is likely the last release before `VK_EXT_descriptor_heap` lands.\nThere are some practical reasons why this is 3.0.1 instead of 3.1,\nbut numbers don't really matter that much anyway.\n\nA ton of work on descriptor heaps have been happening in the background as well,\nbut that is not included in this release.\n\n### Features\n\n- D3D12 view instancing is now experimentally supported.\n  It is enabled for the one known game that requires it, Crimson Desert (1.04+).\n- Implement `VK_EXT_present_timing`, allowing for smooth frame pacing for SyncInterval > 1 when supported.\n- Support Independent Devices feature.\n- Add support for new AGS WMMA ops required for FSR4 Ray Reconstruction and Denoiser, as used in Crimson Desert.\n- Expose new interfaces for more up-to-date NVAPI and expose some support for NVAPI shader intrinsics.\n  With up-to-date dxvk-nvapi, the vendor extensions for Shader Execution Reordering should work for example.\n- Expose new interfaces for AMD AGS and expose some support for AGS shader intrinsics, as used in Crimson Desert.\n\n### Fixes\n\n- Allow `SV_PrimitiveID` to be read in more shader stages as expected.\n- Various fixes for NVIDIA Reflex to improve performance in some cases. [NVIDIA contrib]\n  - Rather than trying to lock NVAPI present ID to our present ID, these can now be decoupled.\n    This helps frame-gen in particular, since we can now signal this situation properly.\n- Various fixes to make Turnip pass vkd3d-proton test suite.\n- Various fixes in dxil-spirv to make new games not crash in shader compiler.\n- Fix regression in F1 2019/2020 where old workaround in old compiler was not retained in new code.\n- Misc other bug fixes.\n\n### Performance\n\nMost of the performance work for this release revolved around giving some love to mobile chips which rely\non tili"
+   },
+   {
+    "tag": "v3.0b",
+    "publishedAt": "2025-12-10T09:49:00Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0b",
+    "notes": "Another tiny bugfix release:\n\n- Fix silly regression in synchronization when VK_KHR_unified_image_layouts is not supported.\n- Update shader workaround hash for Wuthering Waves"
+   },
+   {
+    "tag": "v3.0a",
+    "publishedAt": "2025-11-18T16:58:49Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0a",
+    "notes": "Tiny bugfix release that addresses a silly performance regression in the new unified image layout path."
+   },
+   {
+    "tag": "v3.0",
+    "publishedAt": "2025-11-17T15:54:20Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.0",
+    "notes": "A new major release, yay!\nA few milestones have been reached over the last year, warranting a new major bump.\nIt's been quite a while since the last release due to new things coming up constantly.\nThese tags are mostly arbitrary anyway, and tend to be done when islands of calm and stability emerge.\n\n### Major items\n\n#### DXBC shader backend rewrite\n\n@doitsujin rewrote the entire DXBC backend, replacing our legacy vkd3d-shader path.\nDXVK and vkd3d-proton now share the same DXBC frontend which gives us clean,\n\"readable\" (as readable as DXBC can be) and lean IR to work with.\ndxil-spirv standalone project now supports DXBC as well as a result.\n\nLots of games which used to be completely broken before due to bugs and missing features\nin the legacy vkd3d-shader backend are now fixed. E.g. Red Dead Redemption 2 runs just fine now in D3D12 mode.\nSome recently released DXBC based games also only work on the new path.\nThe amount of regressions found the last months in DXBC games has been very minor,\nbut it's possible there are still bugs in this area.\nHowever, given that DXVK uses it now as well, it's been battle tested quite extensively already.\n\n#### FSR4 support\n\nWe added support for AGS WMMA intrinsics through `VK_KHR_cooperative_matrix` and `VK_KHR_shader_float8`,\nwhich is enough to support FSR4.\nNote that these shaders are tightly coded for AMD GPUs with some implementation defined behavior\n(particularly around matrix layouts), and they will not necessarily work on other GPU vendors.\n\nThere is also a quite hacky emulation path of this which relies on int8 and float16 cooperative matrix support,\nwhich can run on older GPUs at significant performance cost (and some cost to theoretical correctness).\n\nNote that the default \"official\" build of vkd3d-proton only exposes this featu"
+   },
+   {
+    "tag": "v2.14.1",
+    "publishedAt": "2025-01-10T13:55:32Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.14.1",
+    "notes": "This is a bug-fix release which resolves some regressions introduced in 2.14.\n\n- Fix a crash on start-up which affected GPUs without sparse support. E.g. Intel iGPU or Turnip.\n  Crash could happen even if that GPU was the secondary GPU on the system.\n- Fix a memory allocation issue affecting NVK.\n- Fix a CPU performance regression issue affecting Horizon Zero Dawn Remastered on NVIDIA GPUs.\n  This fix might improve CPU performance in other games too, but unverified.\n- Not a regression fix, but add a `no_upload_hvv` workaround for Arma Reforger to workaround weird asset loading behavior."
+   },
+   {
+    "tag": "v2.14",
+    "publishedAt": "2024-12-13T13:57:12Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.14",
+    "notes": "Rolls up the usual collection of new features, performance improvements, bug fixes and the copious amount of game workarounds,\njust in time for the holidays.\n\n### Features\n\n- Implement DXGI frame statistics (exposed by DXVK DXGI).\n- Implement a global frame rate limiter (see `VKD3D_FRAME_RATE` or `DXVK_FRAME_RATE`).\n  Also improves behavior of presentation with swap interval > 1 since we use frame limiter instead\n  of duplicated presents now. Also allows support for full-screen frame rate targets in DXGI which normally would imply a mode change.\n- Implement support for planar video formats such as NV12.\n- Implement D24 depth bias correctly now on AMD when `VK_EXT_depth_bias_control` is supported.\n- Expose a new command interop interface that allows e.g. dxvk-nvapi to implement DLSS3 frame generation.\n- Use VK_KHR_compute_shader_derivatives when available.\n- Use VK_EXT_device_generated_commands when available. Expose execute indirect tier 1.1.\n- Implement GPU upload heap from latest AgilitySDKs. Allows explicit control over ReBAR instead of heuristic based hacks in games that use the new API.\n- Implement ID3DDestructionNotifier. Fixes some particular games that expect this to be supported.\n\n### Performance\n\n- Reduce some VRAM bloat on RDNA2 and 3 GPUs when `VK_MESA_image_alignment_control` is exposed.\n- Improve CPU overhead for games that query swapchain format support over and over.\n- Remove old heuristic that preferred 2 frames of latency depending on BufferCount used.\n  The default on DXGI is 3, and using 2 caused some performance issues in various games with GPU starvation,\n  especially on Deck. `VKD3D_SWAPCHAIN_LATENCY_FRAMES` is still available as an override to force a tighter default.\n- Rewrite queue submission logic to deal better with difficult submission patte"
+   },
+   {
+    "tag": "v2.13",
+    "publishedAt": "2024-06-21T15:03:33Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.13",
+    "notes": "### Features\n\n- Implement Shader Model 6.8 min-spec\n  - `SV_StartInstanceLocation`\n  - `SV_StartVertexLocation`\n  - WaveSize range\n  - Implement Vulkan texturing catch-up features (esoteric comparison sampling functions)\n- Implement interop for OpenVR / OpenXR on Proton\n- Correctly support `NULL` index buffers with `VK_KHR_maintenance6`.\n- Implement `VK_MESA_image_alignment_control`. Reduces memory bloat on AMD cards in particular.\n\n### Fixes\n\n- Reimplement `VK_NV_low_latency2` to fix some issues with heavy stuttering caused by non-monotonic frame IDs.\n  Relies on a more recent dxvk-nvapi which can paper over API design issues in Reflex API.\n  Requires a more recent NVIDIA driver which fixes some bugs exposed in this new code.\n  On older NVIDIA drivers, it should *run*, but low-latency will not kick in as expected.\n- Explicitly disable variable-rate shading when depth-stencil is written in shader.\n  Fixes glitched hair rendering in Hellblade 2.\n- Correctly expose MSAA features for depth-stencil. Fixes Arma Reforger.\n- Fix bugs in MSAA resolve implementation when dealing with custom resolve formats. Fixes Arma Reforger.\n- Fix validation error in internal query resolve shader.\n- Fix some bugs in wave-ops where helper lanes participated where they were not supposed to.\n  Fixes some WaveMatch / WaveMultiPrefix use-cases in the wild.\n- Various dxil-spirv fixes to fix invalid control-flow as always.\n\n### Performance\n\n- Tweak how we opt-in to ReBAR for UPLOAD heaps. Now, only > 8 GB cards will get it.\n  On 8 GB cards, we were regularly hitting the upper limits of what the GPU could hold in VRAM,\n  and using ReBAR would be detrimental to performance since there was risk of more important\n  memory being demoted to system memory. Works well together with `VK_MESA_image_alignment_"
+   },
+   {
+    "tag": "v2.12",
+    "publishedAt": "2024-03-15T16:57:08Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.12",
+    "notes": "### Features\n\n- Implement support for NVIDIA Reflex through `VK_NV_low_latency2`. Thanks to NVIDIA for contributing implementation\n- Implement D3D12 render pass API (tier 0)\n- Implement ID3D12DeviceRemovedExtendedDataSettings stubs. Fixes some games that rely on this existing\n- Implement `VK_EXT_device_fault`. Makes it possible to grab fault information and vendor binary if supported\n- Implement `VK_EXT_swapchain_maintenance1`\n  - Allows seamless transition between V-Sync and tearing present modes without stutter\n  - Implemented on both Mesa and NV drivers\n- Expose Shader Model 6.7 by default if\n  `VK_KHR_shader_maximal_reconvergence` and `VK_KHR_shader_quad_control` are supported\n- Add optimized descriptor copy path on Intel Arc GPUs that support `VK_EXT_descriptor_buffer`\n- Implement fallback for compute shader derivatives on NVIDIA Pascal and older GPUs.\n  Allows exposing Shader Model 6.7 by default on Pascal as well (albeit with some known cases where it does not work).\n  The workaround is expected to work with any known use of SM 6.6 compute derivatives in the wild\n\n### Fixes\n\n- Fix Atlas Fallen black screen due to edge case with MinLODClamp\n- Correctly disable alpha-to-coverage if sampler mask is exported\n- Fix format feature reports for `DXGI_FORMAT_UNKNOWN`\n- Relax root signature compatibility rules when compiling Ray Tracing pipelines.\n  Fixes GPU hang on NV in Warhammer: Darktide\n- Fix GPU hang on NV in UE5 Lyra demo\n- Explicitly validate stage IO signatures in PSO creation similar to native D3D12 runtime.\n  Fixes some scenarios where a game attempts to create an invalid pipeline that should have failed creation\n  on native D3D12\n\n### Workarounds\n\n- Workaround crash in Resident Evil 4 RT mode when tessellation is enabled\n- Workaround mesh shader glitches on NV"
+   },
+   {
+    "tag": "v2.11.1",
+    "publishedAt": "2023-12-15T15:51:56Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.11.1",
+    "notes": "This release is a minor bug-fix release before the holidays.\n\n- Implement COLOR -> STENCIL fallback copy on NVIDIA\n- Implement SM 6.6 ResourceDescriptorHeap[] + UAV counters correctly on RADV\n- Fix bugged implementation of DXBC resinfo instruction, affecting Avatar: Frontiers of Pandora\n- Fix memory type used for DGC preprocess memory on NVIDIA (~5% performance, YMMV)\n- Fix crash in Callisto Protocol when booting game with DXR support\n \n#### More complete MSAA resolve implementation\n\n- Add depth-stencil resolve\n- Support typeless formats\n- Add MIN/MAX resolve modes\n- Implement missing code paths on NVIDIA\n \n#### Workarounds\n\n- Update workaround for GPU hang in CP77 when using DXR for patch 2.1.\n- Remove workaround for NO_DGCC in Halo Infinite on NVIDIA.\n- Workaround game bug in Pioneers of Pagonia causing GPU hangs on RADV."
+   },
+   {
+    "tag": "v2.11",
+    "publishedAt": "2023-11-24T16:18:08Z",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v2.11",
+    "notes": "This release rolls up a bunch of features, perf improvements and bug fixes / workarounds as usual.\n\n### Features\n\n#### DXR enabled by default\n\n`VKD3D_CONFIG=dxr` is default now, and no longer needed.\nThere are some special cases where DXR is not enabled by default. The only such current example is\n\"Hellblade: Senua's Sacrifice\" on Deck which force-enables DXR if it is supported, even on Deck.\nNew semantics are:\n\n- `dxr`: Force-enable DXR, even when it is considered unsafe\n- `nodxr`: Disable DXR\n- `dxr11`: Removed. `dxr` already implied DXR 1.1 anyway\n\n#### Sampler feedback\n\nThis feature was the last feature required for FL 12.2 and is implemented through emulation.\nAs demonstrated in the [implementation docs](https://github.com/HansKristian-Work/vkd3d-proton/blob/master/docs/sampler_feedback.md), all\nnative implementations of this feature are fundamentally broken in some way.\nThere's also no known game that ships requiring this feature, so we just consider this a checkbox feature.\n\n#### DX Ultimate (FL 12.2) now exposed by default\n\nOn RDNA2+ and Turing+ we can finally expose the DX Ultimate feature set!\n\n#### Misc\n\n- Implement a bunch of missing \"Vulkan-on-D3D12\" features\n  - IndependentFrontAndBackStencilRefMaskSupported\n  - TriangleFanSupported\n  - DynamicIndexBufferStripCutSupported\n  - DynamicDepthBiasSupported\n  - NonNormalizedCoordinateSamplersSupported\n  - MismatchingOutputDimensionsSupported\n  - PointSamplingAddressesNeverRoundUp\n  - RasterizerDesc2Supported\n    - Explicit line rasterization mode\n  - NarrowQuadrilateralLinesSupported\n  - AnisoFilterWithPointMipSupported\n- Implement missing MSAD instruction in DXIL, allowing FSR3 to run\n- Implement some esoteric DXR features\n  - Implement support for multiple mismatching global root signatures in DXR\n    - Fixes "
+   }
+  ],
+  "stability": "stable",
+  "syncedAt": "2026-12-19T13:28:28.572Z",
+  "source": "seed",
+  "syncError": null,
+  "currentVersion": "v3.2",
+  "currentVersionDate": "2026-12-04T15:07:28Z",
+  "repoInfo": {
+   "stars": 3112,
+   "license": "LGPL-2.1",
+   "pushedAt": "2026-12-16T17:44:26Z",
+   "archived": false,
+   "description": "Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation."
+  },
+  "maintenance": {
+   "state": "active",
+   "label": "Ativo",
+   "detail": "última release há 14 dia(s)."
+  },
+  "updatedAt": "2026-12-19T13:28:28.572Z"
+ },
+ {
+  "id": "system-adreno",
+  "name": "Driver do sistema — Qualcomm Adreno",
+  "type": "system",
+  "category": "Driver proprietário do fabricante",
+  "vendors": [
+   "Qualcomm Adreno"
+  ],
+  "families": null,
+  "apps": [],
+  "developer": "Qualcomm",
+  "repo": null,
+  "site": "https://www.qualcomm.com/products/technology/graphics",
+  "originalSource": "https://www.qualcomm.com/products/technology/graphics",
+  "description": "Driver gráfico incluído no firmware do aparelho. É atualizado pelo fabricante via atualização de sistema.",
+  "requirements": [],
+  "tutorial": [
+   "Mantenha o sistema atualizado. Não há instalação manual."
+  ],
+  "stabilityOverride": "stable",
+  "notice": "Atualizado apenas pelo fabricante do aparelho.",
+  "versions": [],
+  "changelog": [],
+  "stability": "stable",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "system-mali",
+  "name": "Driver do sistema — ARM Mali",
+  "type": "system",
+  "category": "Driver proprietário do fabricante",
+  "vendors": [
+   "ARM Mali"
+  ],
+  "families": null,
+  "apps": [],
+  "developer": "ARM (integrado pelo fabricante do aparelho)",
+  "repo": null,
+  "site": "https://developer.arm.com/Processors#Mali",
+  "originalSource": "https://developer.arm.com/Processors#Mali",
+  "description": "Driver gráfico incluído no firmware. Para jogos de PC via Winlator, a camada Vortek costuma ser a rota mais usada em Mali.",
+  "requirements": [],
+  "tutorial": [
+   "Mantenha o sistema atualizado. Para Windows-on-Android em Mali, veja Vortek e wrappers DirectX."
+  ],
+  "stabilityOverride": "stable",
+  "notice": "Não há drivers Turnip para Mali.",
+  "versions": [],
+  "changelog": [],
+  "stability": "stable",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "system-xclipse",
+  "name": "Driver do sistema — Samsung Xclipse",
+  "type": "system",
+  "category": "Driver proprietário do fabricante",
+  "vendors": [
+   "Samsung Xclipse"
+  ],
+  "families": null,
+  "apps": [],
+  "developer": "Samsung (arquitetura AMD RDNA)",
+  "repo": null,
+  "site": "https://semiconductor.samsung.com/processor/mobile-processor/",
+  "originalSource": "https://semiconductor.samsung.com/processor/mobile-processor/",
+  "description": "Driver gráfico incluído no firmware dos Galaxy com Exynos/Xclipse. Atualizado pela Samsung.",
+  "requirements": [],
+  "tutorial": [
+   "Mantenha o One UI atualizado. Para Winlator, a rota usual é a camada Vortek/Zink, conforme suporte do app."
+  ],
+  "stabilityOverride": "stable",
+  "notice": "Não há drivers Turnip para Xclipse.",
+  "versions": [],
+  "changelog": [],
+  "stability": "stable",
+  "syncedAt": null,
+  "source": "seed"
+ },
+ {
+  "id": "system-powervr",
+  "name": "Driver do sistema — Imagination PowerVR",
+  "type": "system",
+  "category": "Driver proprietário do fabricante",
+  "vendors": [
+   "Imagination PowerVR"
+  ],
+  "families": null,
+  "apps": [],
+  "developer": "Imagination Technologies (integrado pelo fabricante do aparelho)",
+  "repo": null,
+  "site": "https://www.imaginationtech.com/products/gpu/",
+  "originalSource": "https://www.imaginationtech.com/products/gpu/",
+  "description": "Driver gráfico incluído no firmware. GPUs PowerVR de entrada têm suporte Vulkan limitado; jogos pesados de PC não são esperados.",
+  "requirements": [],
+  "tutorial": [
+   "Mantenha o sistema atualizado."
+  ],
+  "stabilityOverride": "stable",
+  "notice": "Desempenho limitado para Windows-on-Android.",
+  "versions": [],
+  "changelog": [],
+  "stability": "stable",
+  "syncedAt": null,
+  "source": "seed"
+ }
+]
