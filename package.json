@@ -11,6 +11,7 @@
     "start": "node server/index.mjs",
     "discovery": "node server/run-discovery-cli.mjs",
     "cf:prepare": "node scripts/cf-prepare.mjs",
+    "cf:prepare:pages": "node scripts/cf-prepare.mjs --pages",
     "cf:deploy": "node scripts/cf-prepare.mjs && npx wrangler deploy"
   }
 }
