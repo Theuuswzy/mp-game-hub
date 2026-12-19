@@ -16,7 +16,9 @@ data/hub/sync-meta.json
 uploads/*
 !uploads/.gitkeep
 
-# Dependências e sistema
+# Dependências, build Cloudflare e sistema
+cloudflare/public/
+.wrangler/
 node_modules/
 .DS_Store
 Thumbs.db
