@@ -10,6 +10,9 @@
       "enabled": true
     }
   },
+  "build": {
+    "command": "node scripts/cf-prepare.mjs"
+  },
   "assets": {
     "directory": "cloudflare/public",
     "binding": "ASSETS",
