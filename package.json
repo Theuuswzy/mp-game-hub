@@ -9,6 +9,8 @@
   },
   "scripts": {
     "start": "node server/index.mjs",
-    "discovery": "node server/run-discovery-cli.mjs"
+    "discovery": "node server/run-discovery-cli.mjs",
+    "cf:prepare": "node scripts/cf-prepare.mjs",
+    "cf:deploy": "node scripts/cf-prepare.mjs && npx wrangler deploy"
   }
 }
