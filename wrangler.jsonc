@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mp-game-hub",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-19",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "cloudflare/public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/data/games.json", "/uploads/*", "/_seed/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "MP_HUB_KV",
+      "id": "901161def5974bfc86ce2057f5831dc7"
+    }
+  ],
+  "vars": {
+    "GEMINI_MODEL": "gemini-3.5-flash-lite"
+  }
+}
