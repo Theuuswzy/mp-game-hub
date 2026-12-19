@@ -60,4 +60,9 @@ for (const col of ["socs", "devices", "emulators", "drivers"]) {
   }
 }
 
+if (process.argv.includes("--pages")) {
+  await copyIfExists(path.join(ROOT, "cloudflare", "worker.mjs"), path.join(PUB, "_worker.js"));
+  console.log("[cf-prepare] _worker.js copiado para Cloudflare Pages");
+}
+
 console.log("[cf-prepare] Assets públicos + seeds preparados em cloudflare/public");
