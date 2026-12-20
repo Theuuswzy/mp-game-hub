@@ -259,10 +259,25 @@ function renderDownloadCenter(game) {
           <div class="dl-center__credits">
             <span>Créditos do desenvolvedor: <strong>${escapeHtml(devCredit || "Não informado")}</strong></span>
             ${game.version ? `<span>• Versão catalogada: <strong>${escapeHtml(game.version)}</strong></span>` : ""}
+            ${game.updatedAt || game.date ? `<span>• Atualizado em: <strong>${escapeHtml(formatDatePtBr(game.updatedAt || game.date))}</strong></span>` : ""}
           </div>
         </div>
         <span class="badge badge--purple">${items.filter((x) => x.available).length} link(s) disponível(is)</span>
       </div>
+
+      ${
+        game.dataRequirement
+          ? `
+        <div style="margin:0 0 14px;padding:12px 14px;border-radius:12px;border:1px solid ${game.requiresFiles ? "rgba(245,158,11,0.38)" : "rgba(16,185,129,0.35)"};background:${game.requiresFiles ? "rgba(245,158,11,0.09)" : "rgba(16,185,129,0.09)"};font-size:13px;line-height:1.5;">
+          <div style="font-weight:700;color:${game.requiresFiles ? "#fcd34d" : "#6ee7b7"};margin-bottom:4px;">
+            ${game.requiresFiles ? "📦 Dados do Jogo (DATA / OBB / ISO necessários)" : "✅ APK Completo (sem DATA/OBB ou ISO externo)"}
+          </div>
+          <div style="color:var(--text-muted);">${escapeHtml(game.dataRequirement)}</div>
+          ${game.dataPath ? `<div style="margin-top:4px;color:var(--text-primary);font-size:12px;"><strong>📁 Onde colocar no Android:</strong> <code>${escapeHtml(game.dataPath)}</code></div>` : ""}
+        </div>
+      `
+          : ""
+      }
 
       ${
         items.length === 0
