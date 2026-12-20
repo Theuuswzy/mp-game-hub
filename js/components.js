@@ -191,6 +191,11 @@ export function renderGameCard(game, isFavorite = false, showQuickInfo = false) 
   const shots = game.media?.screenshots?.length || game.gallery?.length || 0;
   const videos = game.media?.videos?.length || 0;
   const devLabel = (game.developers && game.developers[0]) || game.author || "Comunidade";
+  const hasDirectApk = Boolean(
+    game.hasDirectApk ||
+    (Array.isArray(game.downloads) && game.downloads.some((d) => d.available !== false && (/\.apk(\?|$)/i.test(String(d.url || "")) || /\/releases\/download\//i.test(String(d.url || "")))))
+  );
+  const dateLabel = formatDatePtBr(game.updatedAt || game.date);
 
   const quickInfoHtml = showQuickInfo
     ? `
@@ -218,6 +223,7 @@ export function renderGameCard(game, isFavorite = false, showQuickInfo = false) 
         <div class="game-card__overlay-top">
           <div style="display:flex;gap:5px;flex-wrap:wrap;">
             ${game.isNew ? '<span class="badge badge-new">NOVO</span>' : ""}
+            ${hasDirectApk ? '<span class="badge badge--ok" style="background:rgba(16,185,129,0.22);border-color:rgba(16,185,129,0.45);color:#6ee7b7;">⚡ APK Direto</span>' : ""}
             <span class="badge">${escapeHtml(platformLabel)}</span>
             ${renderReleaseKindBadge(game)}
           </div>
@@ -260,7 +266,7 @@ export function renderGameCard(game, isFavorite = false, showQuickInfo = false) 
 
         <div class="game-card__compat-row">
           ${renderCompatBadge(game.compatibility)}
-          <span class="game-card__meta">${escapeHtml(game.status || "Disponível")}</span>
+          <span class="game-card__meta">📅 ${escapeHtml(dateLabel)}</span>
         </div>
 
         <p class="game-card__summary">${escapeHtml(game.summary)}</p>
