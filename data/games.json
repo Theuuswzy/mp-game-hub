@@ -848,17 +848,6 @@
         "isShortener": false,
         "primary": true,
         "updatedAt": "2021-07-18"
-      },
-      {
-        "id": "dl_official_data",
-        "type": "data",
-        "label": "Obter Arquivos Originais do Jogo (Steam)",
-        "url": "https://store.steampowered.com/app/22320/",
-        "origin": "official",
-        "originLabel": "Loja Oficial (Arquivos Originais)",
-        "available": true,
-        "isShortener": false,
-        "updatedAt": "2021-07-18"
       }
     ],
     "sources": [
@@ -3924,14 +3913,14 @@
         "origin": "official"
       },
       {
-        "category": "data",
+        "id": "dl_free_data",
         "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/2320/",
+        "label": "Dados Demo / Shareware Oficial (Yamagi Quake II)",
+        "url": "https://www.yamagi.org/quake2/",
+        "origin": "official",
+        "originLabel": "Yamagi Oficial (Shareware Gratuito)",
         "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
+        "isShortener": false,
         "updatedAt": "2026-12-20"
       }
     ],
@@ -4245,14 +4234,14 @@
         "origin": "official"
       },
       {
-        "category": "data",
+        "id": "dl_free_data",
         "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/2280/",
+        "label": "Baixar Freedoom (IWAD Gratuito Open-Source)",
+        "url": "https://github.com/freedoom/freedoom/releases",
+        "origin": "official",
+        "originLabel": "Freedoom Oficial (Gratuito / Open-Source)",
         "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
+        "isShortener": false,
         "updatedAt": "2026-08-10"
       }
     ],
@@ -4621,17 +4610,6 @@
         "sourceName": "GitHub — arx/ArxLibertatis",
         "updatedAt": "2024-08-22",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/1700/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2024-08-22"
       }
     ],
     "sources": [
@@ -4947,14 +4925,14 @@
         "origin": "official"
       },
       {
-        "category": "data",
+        "id": "dl_free_data",
         "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/1812390/",
+        "label": "Daggerfall Game Files (Freeware Oficial Bethesda)",
+        "url": "https://github.com/Interkarma/daggerfall-unity/wiki/Installing-Daggerfall-Unity",
+        "origin": "official",
+        "originLabel": "Guia Oficial (Arquivos Freeware Gratuitos)",
         "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
+        "isShortener": false,
         "updatedAt": "2026-12-18"
       }
     ],
@@ -5850,17 +5828,6 @@
         "sourceName": "GitHub — gemrb/gemrb",
         "updatedAt": "2026-12-18",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/228280/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-18"
       }
     ],
     "sources": [
@@ -6166,17 +6133,6 @@
         "sourceName": "GitHub — TerryCavanagh/VVVVVV",
         "updatedAt": "2026-11-29",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/70300/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-11-29"
       }
     ],
     "sources": [
@@ -6912,17 +6868,6 @@
         "sourceName": "GitHub — ja2-stracciatella/ja2-stracciatella",
         "updatedAt": "2026-12-19",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/1620/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-19"
       }
     ],
     "sources": [
@@ -7185,17 +7130,6 @@
         "sourceName": "GitHub — OpenXcom/OpenXcom",
         "updatedAt": "2026-09-28",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/7760/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-09-28"
       }
     ],
     "sources": [
@@ -7558,17 +7492,6 @@
         "sourceName": "GitHub — ihhub/fheroes2",
         "updatedAt": "2026-12-07",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/297000/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-07"
       }
     ],
     "sources": [
@@ -7983,17 +7906,6 @@
         "sourceName": "GitHub — bvschaik/julius",
         "updatedAt": "2026-12-19",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/517790/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-19"
       }
     ],
     "sources": [
@@ -8289,17 +8201,6 @@
         "sourceName": "GitHub — XProger/OpenLara",
         "updatedAt": "2026-07-26",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/224960/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-07-26"
       }
     ],
     "sources": [
@@ -8614,17 +8515,6 @@
         "sourceName": "GitHub — alexbatalov/fallout1-ce",
         "updatedAt": "2025-01-15",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/38400/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2025-01-15"
       }
     ],
     "sources": [
@@ -8870,17 +8760,6 @@
         "sourceName": "GitHub — nillerusr/source-engine",
         "updatedAt": "2026-11-21",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/220/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-11-21"
       }
     ],
     "sources": [
@@ -9717,13 +9596,6 @@
         "primary": true,
         "updatedAt": "2026-12-17",
         "origin": "official"
-      },
-      {
-        "type": "data",
-        "label": "Data.rsdk (Steam)",
-        "url": "https://store.steampowered.com/app/584400/Sonic_Mania/",
-        "primary": false,
-        "updatedAt": "2026-12-17"
       },
       {
         "id": "dl_direct_data",
@@ -11102,13 +10974,6 @@
         "available": true,
         "isShortener": false,
         "updatedAt": "2026-12-20"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/70/HalfLife/",
-        "primary": false,
-        "updatedAt": "2026-12-20"
       }
     ],
     "tutorial": [
@@ -11635,13 +11500,6 @@
         "available": true,
         "isShortener": false,
         "updatedAt": "2026-06-27"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/",
-        "primary": false,
-        "updatedAt": "2026-12-10"
       }
     ],
     "tutorial": [
@@ -12002,13 +11860,6 @@
         "available": true,
         "isShortener": false,
         "updatedAt": "2024-04-21"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/38410/Fallout_2_A_Post_Nuclear_Role_Playing_Game/",
-        "primary": false,
-        "updatedAt": "2026-12-09"
       }
     ],
     "tutorial": [
@@ -12318,13 +12169,6 @@
         "available": true,
         "isShortener": false,
         "updatedAt": "2026-12-17"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/208200/DOOM_3/",
-        "primary": false,
-        "updatedAt": "2026-12-17"
       }
     ],
     "tutorial": [
@@ -12593,13 +12437,6 @@
         "originLabel": "Download Direto (GitHub Releases)",
         "available": true,
         "isShortener": false,
-        "updatedAt": "2026-12-17"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/6020/STAR_WARS_Jedi_Knight__Jedi_Academy/",
-        "primary": false,
         "updatedAt": "2026-12-17"
       }
     ],
@@ -12923,13 +12760,6 @@
         "originLabel": "Download Direto (GitHub Releases)",
         "available": true,
         "isShortener": false,
-        "updatedAt": "2026-12-17"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos (Steam)",
-        "url": "https://store.steampowered.com/app/9010/Return_to_Castle_Wolfenstein/",
-        "primary": false,
         "updatedAt": "2026-12-17"
       }
     ],
@@ -29688,13 +29518,6 @@
         "available": true,
         "isShortener": false,
         "updatedAt": "2026-12-06"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/285330/",
-        "primary": false,
-        "updatedAt": "2026-12-06"
       }
     ],
     "sources": [
@@ -29966,13 +29789,6 @@
         "originLabel": "Download Direto (GitHub Releases)",
         "available": true,
         "isShortener": false,
-        "updatedAt": "2026-08-15"
-      },
-      {
-        "type": "data",
-        "label": "Data / Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/297000/",
-        "primary": false,
         "updatedAt": "2026-08-15"
       }
     ],
@@ -33645,17 +33461,6 @@
         "sourceName": "GitHub — nillerusr/source-engine",
         "updatedAt": "2026-11-21",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/400/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-11-21"
       }
     ],
     "sources": [
@@ -33990,17 +33795,6 @@
         "sourceName": "GitHub — FWGS/cs16-client",
         "updatedAt": "2026-12-16",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/10/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-16"
       }
     ],
     "sources": [
@@ -34392,17 +34186,6 @@
         "sourceName": "GitHub — FWGS/xash3d-fwgs",
         "updatedAt": "2026-12-20",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/50/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-20"
       }
     ],
     "sources": [
@@ -34660,17 +34443,6 @@
         "sourceName": "GitHub — Novum/vkQuake",
         "updatedAt": "2026-12-19",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/2310/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-19"
       }
     ],
     "sources": [
@@ -35035,17 +34807,6 @@
         "sourceName": "GitHub — ioquake/ioq3",
         "updatedAt": "2026-12-15",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/2200/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-15"
       }
     ],
     "sources": [
@@ -35276,17 +35037,6 @@
         "sourceName": "GitHub — ZDoom/Raze",
         "updatedAt": "2026-11-01",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/434050/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-11-01"
       }
     ],
     "sources": [
@@ -35582,17 +35332,6 @@
         "sourceName": "GitHub — Interrupt/systemshock",
         "updatedAt": "2026-10-18",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/410710/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-10-18"
       }
     ],
     "sources": [
@@ -35959,17 +35698,6 @@
         "sourceName": "GitHub — luciusDXL/TheForceEngine",
         "updatedAt": "2026-12-13",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/32400/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-13"
       }
     ],
     "sources": [
@@ -36303,17 +36031,6 @@
         "sourceName": "GitHub — cyxx/rawgl",
         "updatedAt": "2025-06-28",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/233550/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2025-06-28"
       }
     ],
     "sources": [
@@ -36575,17 +36292,6 @@
         "sourceName": "GitHub — cyxx/REminiscence",
         "updatedAt": "2026-07-22",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/961620/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-07-22"
       }
     ],
     "sources": [
@@ -38074,17 +37780,6 @@
         "sourceName": "GitHub — dxx-rebirth/dxx-rebirth",
         "updatedAt": "2026-12-14",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/273570/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-14"
       }
     ],
     "sources": [
@@ -38384,17 +38079,6 @@
         "sourceName": "GitHub — scp-fs2open/fs2open.github.com",
         "updatedAt": "2026-12-19",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/273620/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-19"
       }
     ],
     "sources": [
@@ -39087,17 +38771,6 @@
         "sourceName": "GitHub — NRTnarathip/SMAPI-Android-1.6",
         "updatedAt": "2026-12-16",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/413150/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-12-16"
       }
     ],
     "sources": [
@@ -40782,17 +40455,6 @@
         "sourceName": "GitHub — xoreos/xoreos",
         "updatedAt": "2026-09-04",
         "origin": "official"
-      },
-      {
-        "category": "data",
-        "type": "data",
-        "primary": false,
-        "label": "Arquivos Originais (Steam)",
-        "url": "https://store.steampowered.com/app/32370/",
-        "available": true,
-        "originType": "official",
-        "sourceName": "Steam Store Oficial",
-        "updatedAt": "2026-09-04"
       }
     ],
     "sources": [
