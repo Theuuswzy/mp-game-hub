@@ -863,9 +863,250 @@ export async function discoverFromPortsRecompsPortal() {
   return items;
 }
 
+/* 8. IzzyOnDroid Official F-Droid Repository (100% links diretos .apk + data real) */
+export async function discoverFromIzzyOnDroid() {
+  const data = await fetchJson("https://apt.izzysoft.de/fdroid/repo/index-v1.json", {}, 20000);
+  const apps = Array.isArray(data.apps) ? data.apps : [];
+  const packages = data.packages || {};
+  const results = [];
+
+  for (const app of apps) {
+    const cats = Array.isArray(app.categories) ? app.categories : [];
+    if (!cats.includes("Games")) continue;
+    const pkgList = packages[app.packageName];
+    if (!Array.isArray(pkgList) || !pkgList.length) continue;
+    const latest = pkgList[0];
+    if (!latest?.apkName || !/\.apk$/i.test(latest.apkName)) continue;
+
+    const directUrl = `https://apt.izzysoft.de/fdroid/repo/${latest.apkName}`;
+    const updatedDate = new Date(latest.added || app.lastUpdated || Date.now()).toISOString().slice(0, 10);
+    const sizeMb = latest.size ? Number((latest.size / (1024 * 1024)).toFixed(1)) : 0;
+    const title = app.localized?.en?.name || app.localized?.["en-US"]?.name || app.name || app.packageName;
+    const summary = (
+      app.localized?.pt?.summary ||
+      app.localized?.["pt-BR"]?.summary ||
+      app.localized?.en?.summary ||
+      app.localized?.["en-US"]?.summary ||
+      app.summary ||
+      ""
+    ).slice(0, 300);
+    if (!title || summary.length < 10) continue;
+
+    const iconUrl = app.icon ? `https://apt.izzysoft.de/fdroid/repo/icons-640/${app.icon}` : "";
+    const cover = await resolveRealGameCover(title, iconUrl);
+
+    results.push({
+      id: `izzy-${slugify(app.packageName)}`,
+      title,
+      originalTitle: title,
+      origin: "Android",
+      platform: "Android",
+      platformFamily: "Android",
+      portType: "APK Direto (IzzyOnDroid)",
+      isPort: /port|recomp|engine|open/i.test(`${title} ${summary}`),
+      genre: "Indie",
+      genres: ["Indie", "Ação"],
+      gameTypes: ["Jogos Android", "Jogos open source"],
+      engine: "Open Source",
+      author: app.authorName || "Comunidade Open Source",
+      version: latest.versionName || "Oficial",
+      size: sizeMb ? `${sizeMb} MB` : "Ver APK",
+      sizeMb: Math.round(sizeMb || 25),
+      androidMin: latest.minSdkVersion ? `Android SDK ${latest.minSdkVersion}+` : "Android 8.0+",
+      architecture: Array.isArray(latest.nativecode) && latest.nativecode.length ? latest.nativecode.join(", ") : "Universal",
+      requiresFiles: false,
+      hasPublicApk: true,
+      hasDirectApk: true,
+      gamepad: true,
+      fps60: true,
+      featured: false,
+      isNew: true,
+      autoPublished: true,
+      compatibility: "otima",
+      compatVerifiedByTests: false,
+      maliCompat: "Excelente",
+      adrenoCompat: "Excelente",
+      gpus: ["Adreno", "Mali"],
+      minTier: "entry",
+      projectStatus: "Disponível",
+      devState: "Ativo",
+      popularity: 68,
+      date: updatedDate,
+      discoveredAt: new Date().toISOString().slice(0, 10),
+      updatedAt: updatedDate,
+      cover,
+      accent: "#8B5CF6",
+      summary,
+      repoUrl: app.sourceCode || app.webSite || directUrl,
+      distributionType: "Download Direto APK (IzzyOnDroid)",
+      downloads: [
+        {
+          id: "dl_direct_apk",
+          type: "apk",
+          label: `Download Direto APK (${latest.apkName})`,
+          url: directUrl,
+          version: latest.versionName || "",
+          size: sizeMb ? `${sizeMb} MB` : "",
+          arch: Array.isArray(latest.nativecode) && latest.nativecode.length ? latest.nativecode.join(", ") : "Universal",
+          origin: "direct",
+          originLabel: "Download Direto (IzzyOnDroid)",
+          available: true,
+          isShortener: false,
+          primary: true,
+          updatedAt: updatedDate,
+        },
+      ],
+      sources: [
+        { name: "IzzyOnDroid Official Repo", url: `https://apt.izzysoft.de/fdroid/index/apk/${app.packageName}`, type: "Repositório Direto APK" },
+        ...(app.sourceCode ? [{ name: "Código-fonte oficial", url: app.sourceCode, type: "Repositório Oficial" }] : []),
+      ],
+      tutorial: [
+        "Clique no botão Download Direto APK acima para baixar o instalador oficial diretamente do repositório IzzyOnDroid.",
+        "Instale o APK no seu Android (habilite fontes desconhecidas se solicitado).",
+      ],
+    });
+    if (results.length >= 25) break;
+  }
+  return results;
+}
+
+/* 9. GitHub Direct-APK Ports Scanner (APENAS repositórios com asset .apk direto no Release) */
+export async function discoverFromGitHubDirectPorts({ githubToken = "" } = {}) {
+  const token = githubToken || process.env.GITHUB_TOKEN || "";
+  const headers = {
+    Accept: "application/vnd.github+json",
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  };
+  const queries = [
+    '"android" "port" game in:readme,description stars:>40',
+    '"recomp" OR "decomp" android game stars:>30',
+    'topic:android-game stars:>80',
+    'topic:game-port android stars:>20',
+  ];
+  const seen = new Set();
+  const results = [];
+
+  for (const q of queries) {
+    let data;
+    try {
+      data = await fetchJson(
+        `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=updated&order=desc&per_page=10`,
+        headers,
+        12000
+      );
+    } catch {
+      continue;
+    }
+    for (const repo of data.items || []) {
+      if (!repo.full_name || seen.has(repo.full_name) || repo.archived) continue;
+      seen.add(repo.full_name);
+
+      let releases;
+      try {
+        releases = await fetchJson(
+          `https://api.github.com/repos/${repo.full_name}/releases?per_page=3`,
+          headers,
+          9000
+        );
+      } catch {
+        continue;
+      }
+      if (!Array.isArray(releases) || !releases.length) continue;
+
+      let chosenRelease = null;
+      let apkAsset = null;
+      for (const rel of releases) {
+        const found = (rel.assets || []).find((a) => /\.apk$/i.test(a.name || "") && a.browser_download_url);
+        if (found) {
+          chosenRelease = rel;
+          apkAsset = found;
+          break;
+        }
+      }
+      if (!apkAsset) continue; // REGRA ESTRITA: somente projetos com link direto .apk!
+
+      const relDate = (chosenRelease.published_at || chosenRelease.created_at || repo.pushed_at || new Date().toISOString()).slice(0, 10);
+      const sizeMb = apkAsset.size ? Number((apkAsset.size / (1024 * 1024)).toFixed(1)) : 0;
+      const title = repo.name.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+      const cover = await resolveRealGameCover(title);
+
+      results.push({
+        id: `ghd-${slugify(repo.full_name)}`,
+        title,
+        originalTitle: title,
+        origin: /recomp|decomp|port/i.test(`${repo.name} ${repo.description || ""}`) ? "PC / Console" : "Android",
+        platform: "Android",
+        platformFamily: "PC",
+        portType: /recomp|decomp/i.test(`${repo.name} ${repo.description || ""}`) ? "Decomp / Recomp" : "Port Android (APK Direto)",
+        isPort: true,
+        genre: "Ação",
+        genres: ["Ação", "Indie"],
+        gameTypes: ["Ports Android", "Jogos open source"],
+        engine: repo.language || "Open Source",
+        author: repo.owner?.login || "Desenvolvedor",
+        version: chosenRelease.tag_name || "Release",
+        size: sizeMb ? `${sizeMb} MB` : "Ver APK",
+        sizeMb: Math.round(sizeMb || 40),
+        androidMin: "Android 8.0+",
+        architecture: /arm64|aarch64|v8a/i.test(apkAsset.name) ? "ARM64-v8a" : "Universal",
+        requiresFiles: /port|recomp|decomp|engine/i.test(`${repo.name} ${repo.description || ""}`),
+        hasPublicApk: true,
+        hasDirectApk: true,
+        gamepad: true,
+        fps60: true,
+        featured: false,
+        isNew: true,
+        autoPublished: true,
+        compatibility: "boa",
+        compatVerifiedByTests: false,
+        maliCompat: "Boa",
+        adrenoCompat: "Excelente",
+        gpus: ["Adreno", "Mali"],
+        minTier: "entry",
+        projectStatus: "Disponível",
+        devState: "Ativo",
+        popularity: Math.min(95, 60 + Math.round(Math.log10((repo.stargazers_count || 10) + 1) * 12)),
+        date: relDate,
+        discoveredAt: new Date().toISOString().slice(0, 10),
+        updatedAt: relDate,
+        cover,
+        accent: "#8B5CF6",
+        summary: (repo.description || `Port Android com APK direto oficial no GitHub (${repo.full_name}).`).slice(0, 300),
+        repoUrl: repo.html_url,
+        distributionType: "Download Direto APK (GitHub Releases)",
+        downloads: [
+          {
+            id: "dl_direct_apk",
+            type: "apk",
+            label: `Download Direto APK (${apkAsset.name})`,
+            url: apkAsset.browser_download_url,
+            version: chosenRelease.tag_name || "",
+            size: sizeMb ? `${sizeMb} MB` : "",
+            arch: /arm64|aarch64|v8a/i.test(apkAsset.name) ? "ARM64-v8a" : "Universal",
+            origin: "direct",
+            originLabel: "Download Direto (GitHub Releases)",
+            available: true,
+            isShortener: false,
+            primary: true,
+            updatedAt: relDate,
+          },
+        ],
+        sources: [{ name: `GitHub — ${repo.full_name}`, url: repo.html_url, type: "GitHub Oficial (APK Direto)" }],
+        tutorial: [
+          "Clique em Download Direto APK acima para baixar o arquivo .apk diretamente do GitHub Releases oficial.",
+          "Instale o APK no Android e siga as instruções do repositório se o port exigir arquivos originais do jogo.",
+        ],
+      });
+    }
+  }
+  return results;
+}
+
 export const CONNECTORS = {
   ports_recomps_android: discoverFromPortsRecompsPortal,
   github: discoverFromGitHub,
+  github_direct_ports: discoverFromGitHubDirectPorts,
+  izzyondroid: discoverFromIzzyOnDroid,
   fdroid: discoverFromFDroid,
   gitlab: discoverFromGitLab,
   codeberg: discoverFromCodeberg,
