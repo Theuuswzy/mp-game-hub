@@ -37,7 +37,7 @@ import {
 const FAVORITES_KEY = "mp_game_hub_favorites_v1";
 const DEVICES_KEY = "mp_game_hub_custom_devices_v1";
 const SELECTED_DEVICE_KEY = "mp_game_hub_selected_device_v1";
-const CACHE_KEY = "mp_game_hub_catalog_cache_v10";
+const CACHE_KEY = "mp_game_hub_catalog_cache_v11";
 const CACHE_TTL_MS = 5 * 60 * 1000;
 const PAGE_SIZE = 16;
 
