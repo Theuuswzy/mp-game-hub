@@ -1,5 +1,1136 @@
 [
   {
+    "id": "port-luanti-org-luanti",
+    "title": "Luanti (ex-Minetest)",
+    "originalTitle": "Minetest",
+    "origin": "PC",
+    "platform": "PC / Android",
+    "platformFamily": "PC",
+    "portType": "Jogo Open Source",
+    "isPort": true,
+    "genre": "Sandbox",
+    "genres": [
+      "Sandbox",
+      "Aventura"
+    ],
+    "gameTypes": [
+      "Ports Android",
+      "Jogos open source"
+    ],
+    "engine": "C++",
+    "author": "luanti-org",
+    "version": "5.18.1",
+    "size": "17.0 MB",
+    "sizeMb": 17,
+    "androidMin": "Android 8.0+",
+    "architecture": "ARM64-v8a",
+    "requiresFiles": false,
+    "dataRequirement": "Nenhum — APK completo com loja integrada de jogos e mods gratuitos",
+    "dataPath": "",
+    "hasPublicApk": true,
+    "hasDirectApk": true,
+    "gamepad": true,
+    "fps60": true,
+    "featured": false,
+    "isNew": true,
+    "approved": true,
+    "catalogBucket": "available",
+    "compatibility": "boa",
+    "maliCompat": "Boa",
+    "adrenoCompat": "Excelente",
+    "gpus": [
+      "Adreno",
+      "Mali"
+    ],
+    "minTier": "entry",
+    "projectStatus": "Disponível",
+    "status": "Disponível",
+    "popularity": 96,
+    "date": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "discoveredAt": "2026-12-20",
+    "repoUrl": "https://github.com/luanti-org/luanti",
+    "summary": "Engine e jogo sandbox voxel open-source estilo Minecraft com servidores online, mods e APK oficial direto.",
+    "distributionType": "Download Direto APK (GitHub Releases)",
+    "downloads": [
+      {
+        "id": "dl_direct_apk",
+        "type": "apk",
+        "label": "Download Direto APK (luanti-5.18.1-arm64-v8a.apk)",
+        "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-arm64-v8a.apk",
+        "version": "5.18.1",
+        "size": "17.0 MB",
+        "arch": "ARM64-v8a",
+        "origin": "direct",
+        "originLabel": "Download Direto (GitHub Releases)",
+        "available": true,
+        "isShortener": false,
+        "primary": true,
+        "updatedAt": "2026-12-01"
+      }
+    ],
+    "sources": [
+      {
+        "name": "GitHub — luanti-org/luanti",
+        "url": "https://github.com/luanti-org/luanti",
+        "type": "GitHub Oficial (APK Direto)"
+      }
+    ],
+    "versionHistory": [
+      {
+        "version": "5.18.1",
+        "date": "2026-12-01",
+        "notes": "Luanti 5.18.1",
+        "url": "https://github.com/luanti-org/luanti/releases/tag/5.18.1"
+      },
+      {
+        "version": "5.18.0",
+        "date": "2026-10-29",
+        "notes": "Luanti 5.18.0",
+        "url": "https://github.com/luanti-org/luanti/releases/tag/5.18.0"
+      },
+      {
+        "version": "5.18.0-rc1",
+        "date": "2026-10-18",
+        "notes": "Luanti 5.18.0-rc1",
+        "url": "https://github.com/luanti-org/luanti/releases/tag/5.18.0-rc1"
+      },
+      {
+        "version": "5.17.0",
+        "date": "2026-08-20",
+        "notes": "Luanti 5.17.0",
+        "url": "https://github.com/luanti-org/luanti/releases/tag/5.17.0"
+      },
+      {
+        "version": "5.17.0-rc1",
+        "date": "2026-08-13",
+        "notes": "Luanti 5.17.0-rc1",
+        "url": "https://github.com/luanti-org/luanti/releases/tag/5.17.0-rc1"
+      }
+    ],
+    "tutorial": [
+      "Baixe o APK direto (luanti-5.18.1-arm64-v8a.apk) na Central de Downloads acima e instale no Android.",
+      "Não precisa de DATA/OBB externo — basta instalar o APK e jogar!"
+    ],
+    "media": {
+      "steamAppId": null,
+      "igdbId": null,
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Minetest_logo.svg/960px-Minetest_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikipedia / Wikimedia (Luanti)",
+        "trust": "official",
+        "kind": "wikipedia-boxart",
+        "type": "cover",
+        "gameId": "port-luanti-org-luanti",
+        "checkedAt": "2026-12-20T18:05:16.244Z",
+        "validationStatus": "verified"
+      },
+      "poster": null,
+      "banner": null,
+      "logo": null,
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/textures/base/pack/logo.png",
+          "source": "README do repositório do port — luanti-org/luanti",
+          "trust": "developer"
+        }
+      ],
+      "videos": [],
+      "developers": [],
+      "publishers": [],
+      "genres": [],
+      "releaseDate": null,
+      "storeUrl": null,
+      "officialDescription": null,
+      "status": "partial",
+      "missing": [
+        "screenshots"
+      ],
+      "optionalMissing": [
+        "banner",
+        "logo",
+        "video"
+      ],
+      "fetchedAt": "2026-12-20T18:05:16.579Z",
+      "sourcesTried": [
+        "Wikipedia",
+        "README do port"
+      ]
+    },
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Minetest_logo.svg/960px-Minetest_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      {
+        "src": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/textures/base/pack/logo.png",
+        "caption": "Screenshot 1 — README do repositório do port — luanti-org/luanti"
+      }
+    ]
+  },
+  {
+    "id": "port-the-powder-toy-the-powder-toy",
+    "title": "The Powder Toy",
+    "originalTitle": "The Powder Toy",
+    "origin": "PC",
+    "platform": "PC / Android",
+    "platformFamily": "PC",
+    "portType": "Jogo Open Source",
+    "isPort": true,
+    "genre": "Simulação",
+    "genres": [
+      "Simulação",
+      "Indie"
+    ],
+    "gameTypes": [
+      "Ports Android",
+      "Jogos open source"
+    ],
+    "engine": "C++",
+    "author": "The-Powder-Toy",
+    "version": "snapshot-402",
+    "size": "3.6 MB",
+    "sizeMb": 4,
+    "androidMin": "Android 8.0+",
+    "architecture": "ARM64-v8a",
+    "requiresFiles": false,
+    "dataRequirement": "Nenhum — APK completo pronto para jogar",
+    "dataPath": "",
+    "hasPublicApk": true,
+    "hasDirectApk": true,
+    "gamepad": true,
+    "fps60": true,
+    "featured": false,
+    "isNew": true,
+    "approved": true,
+    "catalogBucket": "available",
+    "compatibility": "boa",
+    "maliCompat": "Boa",
+    "adrenoCompat": "Excelente",
+    "gpus": [
+      "Adreno",
+      "Mali"
+    ],
+    "minTier": "entry",
+    "projectStatus": "Disponível",
+    "status": "Disponível",
+    "popularity": 96,
+    "date": "2026-11-21",
+    "updatedAt": "2026-11-21",
+    "discoveredAt": "2026-12-20",
+    "steamAppId": 1148350,
+    "repoUrl": "https://github.com/The-Powder-Toy/The-Powder-Toy",
+    "summary": "Sandbox de física e química 2D gratuito e open-source com milhares de criações da comunidade e APK oficial.",
+    "distributionType": "Download Direto APK (GitHub Releases)",
+    "downloads": [
+      {
+        "id": "dl_direct_apk",
+        "type": "apk",
+        "label": "Download Direto APK (powdersnapshot-snapshot-402-aarch64-android-bionic.apk)",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/download/snapshot-402/powdersnapshot-snapshot-402-aarch64-android-bionic.apk",
+        "version": "snapshot-402",
+        "size": "3.6 MB",
+        "arch": "ARM64-v8a",
+        "origin": "direct",
+        "originLabel": "Download Direto (GitHub Releases)",
+        "available": true,
+        "isShortener": false,
+        "primary": true,
+        "updatedAt": "2026-11-21"
+      }
+    ],
+    "sources": [
+      {
+        "name": "GitHub — The-Powder-Toy/The-Powder-Toy",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy",
+        "type": "GitHub Oficial (APK Direto)"
+      }
+    ],
+    "versionHistory": [
+      {
+        "version": "snapshot-402",
+        "date": "2026-11-21",
+        "notes": "snapshot-402",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/tag/snapshot-402"
+      },
+      {
+        "version": "snapshot-401",
+        "date": "2026-10-04",
+        "notes": "Snapshot 401",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/tag/snapshot-401"
+      },
+      {
+        "version": "v100.1.400",
+        "date": "2026-08-08",
+        "notes": "v100.1.400",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/tag/v100.1.400"
+      },
+      {
+        "version": "v100.0.399",
+        "date": "2026-06-23",
+        "notes": "v100.0.399",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/tag/v100.0.399"
+      },
+      {
+        "version": "v100.0.398b",
+        "date": "2026-06-04",
+        "notes": "v100.0.398b",
+        "url": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/tag/v100.0.398b"
+      }
+    ],
+    "tutorial": [
+      "Baixe o APK direto (powdersnapshot-snapshot-402-aarch64-android-bionic.apk) na Central de Downloads acima e instale no Android.",
+      "Não precisa de DATA/OBB externo — basta instalar o APK e jogar!"
+    ],
+    "media": {
+      "steamAppId": 1148350,
+      "igdbId": null,
+      "cover": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/header.jpg",
+        "source": "Steam Store — The Powder Toy (AppID 1148350)",
+        "trust": "official",
+        "kind": "header",
+        "type": "cover",
+        "gameId": "port-the-powder-toy-the-powder-toy",
+        "checkedAt": "2026-12-20T18:05:14.744Z",
+        "validationStatus": "verified"
+      },
+      "poster": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1148350/library_600x900.jpg",
+        "source": "Steam Store — The Powder Toy (AppID 1148350)",
+        "trust": "official",
+        "kind": "poster-600x900",
+        "type": "poster",
+        "gameId": "port-the-powder-toy-the-powder-toy",
+        "checkedAt": "2026-12-20T18:05:14.744Z",
+        "validationStatus": "verified"
+      },
+      "banner": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1148350/library_hero.jpg",
+        "source": "Steam Store — The Powder Toy (AppID 1148350)",
+        "trust": "official",
+        "kind": "library-hero",
+        "type": "banner",
+        "gameId": "port-the-powder-toy-the-powder-toy",
+        "checkedAt": "2026-12-20T18:05:14.744Z",
+        "validationStatus": "verified"
+      },
+      "logo": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1148350/logo.png",
+        "source": "Steam Store — The Powder Toy (AppID 1148350)",
+        "trust": "official",
+        "kind": "logo",
+        "type": "logo",
+        "gameId": "port-the-powder-toy-the-powder-toy",
+        "checkedAt": "2026-12-20T18:05:14.744Z",
+        "validationStatus": "verified"
+      },
+      "screenshots": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_c3ad7397721bfe5d27c40fb9e1cf50ffc3040bef.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_c3ad7397721bfe5d27c40fb9e1cf50ffc3040bef.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_7fbd391e20b92ad738204d2b1d12a9951909e0ac.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_7fbd391e20b92ad738204d2b1d12a9951909e0ac.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_20455443d19f991838a8d2862938942b2200c7c0.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_20455443d19f991838a8d2862938942b2200c7c0.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_2a3832627ea7c67057d44dcb2cdcb879d1554bde.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_2a3832627ea7c67057d44dcb2cdcb879d1554bde.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_4ef3053530f041636c6448f897e710d9211428fa.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_4ef3053530f041636c6448f897e710d9211428fa.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_1300535fbdc71b63b79fda6a67b4d4e6573483ac.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_1300535fbdc71b63b79fda6a67b4d4e6573483ac.600x338.jpg",
+          "source": "Steam Store — The Powder Toy (AppID 1148350)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-the-powder-toy-the-powder-toy",
+          "checkedAt": "2026-12-20T18:05:14.744Z",
+          "validationStatus": "verified"
+        }
+      ],
+      "videos": [],
+      "developers": [
+        "The Powder Toy Team"
+      ],
+      "publishers": [
+        "The Powder Toy Team"
+      ],
+      "genres": [
+        "Simulação"
+      ],
+      "releaseDate": "14/jun./2024",
+      "storeUrl": "https://store.steampowered.com/app/1148350/",
+      "officialDescription": "The Powder Toy is a classic physics sandbox game, which simulates air pressure and velocity, heat, gravity and a countless number of interactions between different substances",
+      "status": "complete",
+      "missing": [],
+      "optionalMissing": [
+        "video"
+      ],
+      "fetchedAt": "2026-12-20T18:05:14.744Z",
+      "sourcesTried": [
+        "Steam"
+      ]
+    },
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/header.jpg",
+    "gallery": [
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_c3ad7397721bfe5d27c40fb9e1cf50ffc3040bef.1920x1080.jpg",
+        "caption": "Screenshot 1 — Steam Store — The Powder Toy (AppID 1148350)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_7fbd391e20b92ad738204d2b1d12a9951909e0ac.1920x1080.jpg",
+        "caption": "Screenshot 2 — Steam Store — The Powder Toy (AppID 1148350)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_20455443d19f991838a8d2862938942b2200c7c0.1920x1080.jpg",
+        "caption": "Screenshot 3 — Steam Store — The Powder Toy (AppID 1148350)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_2a3832627ea7c67057d44dcb2cdcb879d1554bde.1920x1080.jpg",
+        "caption": "Screenshot 4 — Steam Store — The Powder Toy (AppID 1148350)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_4ef3053530f041636c6448f897e710d9211428fa.1920x1080.jpg",
+        "caption": "Screenshot 5 — Steam Store — The Powder Toy (AppID 1148350)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148350/ss_1300535fbdc71b63b79fda6a67b4d4e6573483ac.1920x1080.jpg",
+        "caption": "Screenshot 6 — Steam Store — The Powder Toy (AppID 1148350)"
+      }
+    ]
+  },
+  {
+    "id": "port-pelya-openttd-android",
+    "title": "OpenTTD Android",
+    "originalTitle": "OpenTTD",
+    "origin": "PC",
+    "platform": "PC / Android",
+    "platformFamily": "PC",
+    "portType": "Port Open Source",
+    "isPort": true,
+    "genre": "Simulação",
+    "genres": [
+      "Simulação",
+      "Estratégia"
+    ],
+    "gameTypes": [
+      "Ports Android",
+      "Jogos open source"
+    ],
+    "engine": "C++",
+    "author": "pelya",
+    "version": "1.9.1.77",
+    "size": "52.5 MB",
+    "sizeMb": 52,
+    "androidMin": "Android 8.0+",
+    "architecture": "Universal",
+    "requiresFiles": false,
+    "dataRequirement": "Nenhum — baixa automaticamente os gráficos livres OpenGFX na primeira execução",
+    "dataPath": "",
+    "hasPublicApk": true,
+    "hasDirectApk": true,
+    "gamepad": true,
+    "fps60": true,
+    "featured": false,
+    "isNew": true,
+    "approved": true,
+    "catalogBucket": "available",
+    "compatibility": "boa",
+    "maliCompat": "Boa",
+    "adrenoCompat": "Excelente",
+    "gpus": [
+      "Adreno",
+      "Mali"
+    ],
+    "minTier": "entry",
+    "projectStatus": "Disponível",
+    "status": "Disponível",
+    "popularity": 87,
+    "date": "2019-04-26",
+    "updatedAt": "2019-04-26",
+    "discoveredAt": "2026-12-20",
+    "steamAppId": 1536610,
+    "repoUrl": "https://github.com/pelya/openttd-android",
+    "summary": "Simulador clássico de transportes e ferrovias totalmente gratuito e open-source com APK direto para Android.",
+    "distributionType": "Download Direto APK (GitHub Releases)",
+    "downloads": [
+      {
+        "id": "dl_direct_apk",
+        "type": "apk",
+        "label": "Download Direto APK (OpenTTD-1.9.1.77.apk)",
+        "url": "https://github.com/pelya/openttd-android/releases/download/1.9.1.77/OpenTTD-1.9.1.77.apk",
+        "version": "1.9.1.77",
+        "size": "52.5 MB",
+        "arch": "Universal",
+        "origin": "direct",
+        "originLabel": "Download Direto (GitHub Releases)",
+        "available": true,
+        "isShortener": false,
+        "primary": true,
+        "updatedAt": "2019-04-26"
+      }
+    ],
+    "sources": [
+      {
+        "name": "GitHub — pelya/openttd-android",
+        "url": "https://github.com/pelya/openttd-android",
+        "type": "GitHub Oficial (APK Direto)"
+      }
+    ],
+    "versionHistory": [
+      {
+        "version": "1.9.1.77",
+        "date": "2019-04-26",
+        "notes": "1.9.1.77",
+        "url": "https://github.com/pelya/openttd-android/releases/tag/1.9.1.77"
+      },
+      {
+        "version": "1.6.0.56",
+        "date": "2016-05-15",
+        "notes": "1.6.0.56",
+        "url": "https://github.com/pelya/openttd-android/releases/tag/1.6.0.56"
+      },
+      {
+        "version": "1.6.0.55",
+        "date": "2016-05-14",
+        "notes": "1.6.0.55",
+        "url": "https://github.com/pelya/openttd-android/releases/tag/1.6.0.55"
+      }
+    ],
+    "tutorial": [
+      "Baixe o APK direto (OpenTTD-1.9.1.77.apk) na Central de Downloads acima e instale no Android.",
+      "Não precisa de DATA/OBB externo — basta instalar o APK e jogar!"
+    ],
+    "media": {
+      "steamAppId": 1536610,
+      "igdbId": null,
+      "cover": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/header.jpg",
+        "source": "Steam Store — OpenTTD (AppID 1536610)",
+        "trust": "official",
+        "kind": "header",
+        "type": "cover",
+        "gameId": "port-pelya-openttd-android",
+        "checkedAt": "2026-12-20T18:05:12.427Z",
+        "validationStatus": "verified"
+      },
+      "poster": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/library_600x900.jpg",
+        "source": "Steam Store — OpenTTD (AppID 1536610)",
+        "trust": "official",
+        "kind": "poster-600x900",
+        "type": "poster",
+        "gameId": "port-pelya-openttd-android",
+        "checkedAt": "2026-12-20T18:05:12.427Z",
+        "validationStatus": "verified"
+      },
+      "banner": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/library_hero.jpg",
+        "source": "Steam Store — OpenTTD (AppID 1536610)",
+        "trust": "official",
+        "kind": "library-hero",
+        "type": "banner",
+        "gameId": "port-pelya-openttd-android",
+        "checkedAt": "2026-12-20T18:05:12.427Z",
+        "validationStatus": "verified"
+      },
+      "logo": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/logo.png",
+        "source": "Steam Store — OpenTTD (AppID 1536610)",
+        "trust": "official",
+        "kind": "logo",
+        "type": "logo",
+        "gameId": "port-pelya-openttd-android",
+        "checkedAt": "2026-12-20T18:05:12.427Z",
+        "validationStatus": "verified"
+      },
+      "screenshots": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_c9a92a42367f9a8d9b753db033ed4e9936e8c5f8.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_c9a92a42367f9a8d9b753db033ed4e9936e8c5f8.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8ca5fbab351d4b8c0aa448e74e20a8eb9c1ef6ba.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8ca5fbab351d4b8c0aa448e74e20a8eb9c1ef6ba.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7aa0cf0c2a0d8815956fc1f89aebcb417feae2e3.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7aa0cf0c2a0d8815956fc1f89aebcb417feae2e3.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8994cb799dfad2e4ba93b9f29943ceb6aeaacaf3.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8994cb799dfad2e4ba93b9f29943ceb6aeaacaf3.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7ed31f573f29f898608a0f60e9002008e20a1107.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7ed31f573f29f898608a0f60e9002008e20a1107.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_9655380a197475b9e6297be0e17b514e0b13deb1.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_9655380a197475b9e6297be0e17b514e0b13deb1.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_14e97388c5fbec7ef4e034e8583569e6ab74c0ef.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_14e97388c5fbec7ef4e034e8583569e6ab74c0ef.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7deaff26919ced80cb5a603fa0f62d4f4e923fc8.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7deaff26919ced80cb5a603fa0f62d4f4e923fc8.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_70963ca8cd5c36a1578b0ac7b3eef6441dc23e96.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_70963ca8cd5c36a1578b0ac7b3eef6441dc23e96.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_cbe1ebf0b24f9b68125e08a4585db604c336656a.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_cbe1ebf0b24f9b68125e08a4585db604c336656a.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_e8c77680dcf455a8ff9a0afb913f87d129104ce2.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_e8c77680dcf455a8ff9a0afb913f87d129104ce2.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_b3f65474b6282ea1d3e5f3fc9dbeecb245766078.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_b3f65474b6282ea1d3e5f3fc9dbeecb245766078.600x338.jpg",
+          "source": "Steam Store — OpenTTD (AppID 1536610)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-pelya-openttd-android",
+          "checkedAt": "2026-12-20T18:05:12.427Z",
+          "validationStatus": "verified"
+        }
+      ],
+      "videos": [],
+      "developers": [
+        "OpenTTD"
+      ],
+      "publishers": [
+        "OpenTTD"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulação"
+      ],
+      "releaseDate": "1/abr./2021",
+      "storeUrl": "https://store.steampowered.com/app/1536610/",
+      "officialDescription": "OpenTTD é um jogo de simulação de negócios onde os jogadores ganham dinheiro transportando passageiros e cargas por via rodoviária, ferroviária, marítima e aérea. É um remake de código aberto e uma expansão do videogame Transport Tycoon Deluxe de 1995, de Chris Sawyer.",
+      "status": "complete",
+      "missing": [],
+      "optionalMissing": [
+        "video"
+      ],
+      "fetchedAt": "2026-12-20T18:05:12.427Z",
+      "sourcesTried": [
+        "Steam"
+      ]
+    },
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/header.jpg",
+    "gallery": [
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_c9a92a42367f9a8d9b753db033ed4e9936e8c5f8.1920x1080.jpg",
+        "caption": "Screenshot 1 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8ca5fbab351d4b8c0aa448e74e20a8eb9c1ef6ba.1920x1080.jpg",
+        "caption": "Screenshot 2 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7aa0cf0c2a0d8815956fc1f89aebcb417feae2e3.1920x1080.jpg",
+        "caption": "Screenshot 3 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8994cb799dfad2e4ba93b9f29943ceb6aeaacaf3.1920x1080.jpg",
+        "caption": "Screenshot 4 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7ed31f573f29f898608a0f60e9002008e20a1107.1920x1080.jpg",
+        "caption": "Screenshot 5 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_9655380a197475b9e6297be0e17b514e0b13deb1.1920x1080.jpg",
+        "caption": "Screenshot 6 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_14e97388c5fbec7ef4e034e8583569e6ab74c0ef.1920x1080.jpg",
+        "caption": "Screenshot 7 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7deaff26919ced80cb5a603fa0f62d4f4e923fc8.1920x1080.jpg",
+        "caption": "Screenshot 8 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_70963ca8cd5c36a1578b0ac7b3eef6441dc23e96.1920x1080.jpg",
+        "caption": "Screenshot 9 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_cbe1ebf0b24f9b68125e08a4585db604c336656a.1920x1080.jpg",
+        "caption": "Screenshot 10 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_e8c77680dcf455a8ff9a0afb913f87d129104ce2.1920x1080.jpg",
+        "caption": "Screenshot 11 — Steam Store — OpenTTD (AppID 1536610)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_b3f65474b6282ea1d3e5f3fc9dbeecb245766078.1920x1080.jpg",
+        "caption": "Screenshot 12 — Steam Store — OpenTTD (AppID 1536610)"
+      }
+    ]
+  },
+  {
+    "id": "port-xyzz-openmw-android",
+    "title": "The Elder Scrolls III: Morrowind (OpenMW)",
+    "originalTitle": "The Elder Scrolls III: Morrowind",
+    "origin": "PC",
+    "platform": "PC / Android",
+    "platformFamily": "PC",
+    "portType": "Engine Open Source",
+    "isPort": true,
+    "genre": "RPG",
+    "genres": [
+      "RPG",
+      "Aventura"
+    ],
+    "gameTypes": [
+      "Ports Android",
+      "Jogos open source"
+    ],
+    "engine": "Java",
+    "author": "xyzz",
+    "version": "0.48.0-46-nightly",
+    "size": "52.9 MB",
+    "sizeMb": 53,
+    "androidMin": "Android 8.0+",
+    "architecture": "Universal",
+    "requiresFiles": true,
+    "dataRequirement": "Pasta Data Files da sua cópia original de Morrowind (Steam/GOG)",
+    "dataPath": "Pasta selecionada no launcher do OpenMW (ex: /storage/emulated/0/Morrowind/)",
+    "hasPublicApk": true,
+    "hasDirectApk": true,
+    "gamepad": true,
+    "fps60": true,
+    "featured": false,
+    "isNew": true,
+    "approved": true,
+    "catalogBucket": "available",
+    "compatibility": "boa",
+    "maliCompat": "Boa",
+    "adrenoCompat": "Excelente",
+    "gpus": [
+      "Adreno",
+      "Mali"
+    ],
+    "minTier": "entry",
+    "projectStatus": "Disponível",
+    "status": "Disponível",
+    "popularity": 90,
+    "date": "2021-07-18",
+    "updatedAt": "2021-07-18",
+    "discoveredAt": "2026-12-20",
+    "steamAppId": 22320,
+    "repoUrl": "https://github.com/xyzz/openmw-android",
+    "summary": "Engine open-source completa de Morrowind rodando nativamente no Android com suporte a expansões Tribunal/Bloodmoon e mods.",
+    "distributionType": "Download Direto APK (GitHub Releases)",
+    "downloads": [
+      {
+        "id": "dl_direct_apk",
+        "type": "apk",
+        "label": "Download Direto APK (omw_release_0.48.0-46.apk)",
+        "url": "https://github.com/xyzz/openmw-android/releases/download/0.48.0-46-nightly/omw_release_0.48.0-46.apk",
+        "version": "0.48.0-46-nightly",
+        "size": "52.9 MB",
+        "arch": "Universal",
+        "origin": "direct",
+        "originLabel": "Download Direto (GitHub Releases)",
+        "available": true,
+        "isShortener": false,
+        "primary": true,
+        "updatedAt": "2021-07-18"
+      },
+      {
+        "id": "dl_official_data",
+        "type": "data",
+        "label": "Obter Arquivos Originais do Jogo (Steam)",
+        "url": "https://store.steampowered.com/app/22320/",
+        "origin": "official",
+        "originLabel": "Loja Oficial (Arquivos Originais)",
+        "available": true,
+        "isShortener": false,
+        "updatedAt": "2021-07-18"
+      }
+    ],
+    "sources": [
+      {
+        "name": "GitHub — xyzz/openmw-android",
+        "url": "https://github.com/xyzz/openmw-android",
+        "type": "GitHub Oficial (APK Direto)"
+      }
+    ],
+    "versionHistory": [
+      {
+        "version": "0.48.0-46-nightly",
+        "date": "2021-07-18",
+        "notes": "0.48.0-46-nightly",
+        "url": "https://github.com/xyzz/openmw-android/releases/tag/0.48.0-46-nightly"
+      },
+      {
+        "version": "0.47.0-45-nightly",
+        "date": "2021-05-21",
+        "notes": "0.47.0-45-nightly",
+        "url": "https://github.com/xyzz/openmw-android/releases/tag/0.47.0-45-nightly"
+      },
+      {
+        "version": "0.46.0-40",
+        "date": "2021-05-09",
+        "notes": "0.46.0-40",
+        "url": "https://github.com/xyzz/openmw-android/releases/tag/0.46.0-40"
+      },
+      {
+        "version": "0.47.0-43-nightly",
+        "date": "2021-02-27",
+        "notes": "0.47.0-43-nightly",
+        "url": "https://github.com/xyzz/openmw-android/releases/tag/0.47.0-43-nightly"
+      },
+      {
+        "version": "0.46.0-39",
+        "date": "2021-02-27",
+        "notes": "0.46.0-39",
+        "url": "https://github.com/xyzz/openmw-android/releases/tag/0.46.0-39"
+      }
+    ],
+    "tutorial": [
+      "Baixe o APK direto (omw_release_0.48.0-46.apk) na Central de Downloads acima e instale no Android.",
+      "Arquivos necessários (DATA/ISO): Pasta Data Files da sua cópia original de Morrowind (Steam/GOG) Local: Pasta selecionada no launcher do OpenMW (ex: /storage/emulated/0/Morrowind/)"
+    ],
+    "media": {
+      "steamAppId": 22320,
+      "igdbId": null,
+      "cover": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/header.jpg",
+        "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+        "trust": "official",
+        "kind": "header",
+        "type": "cover",
+        "gameId": "port-xyzz-openmw-android",
+        "checkedAt": "2026-12-20T18:05:09.100Z",
+        "validationStatus": "verified"
+      },
+      "poster": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/22320/library_600x900.jpg",
+        "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+        "trust": "official",
+        "kind": "poster-600x900",
+        "type": "poster",
+        "gameId": "port-xyzz-openmw-android",
+        "checkedAt": "2026-12-20T18:05:09.100Z",
+        "validationStatus": "verified"
+      },
+      "banner": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/22320/library_hero.jpg",
+        "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+        "trust": "official",
+        "kind": "library-hero",
+        "type": "banner",
+        "gameId": "port-xyzz-openmw-android",
+        "checkedAt": "2026-12-20T18:05:09.100Z",
+        "validationStatus": "verified"
+      },
+      "logo": {
+        "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/22320/logo.png",
+        "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+        "trust": "official",
+        "kind": "logo",
+        "type": "logo",
+        "gameId": "port-xyzz-openmw-android",
+        "checkedAt": "2026-12-20T18:05:09.100Z",
+        "validationStatus": "verified"
+      },
+      "screenshots": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009069.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009069.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.099Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009070.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009070.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009071.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009071.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009072.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009072.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009073.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009073.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009074.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009074.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009075.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009075.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009076.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009076.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009077.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009077.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009078.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009078.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009079.1920x1080.jpg",
+          "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009079.600x338.jpg",
+          "source": "Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)",
+          "trust": "official",
+          "type": "screenshot",
+          "gameId": "port-xyzz-openmw-android",
+          "checkedAt": "2026-12-20T18:05:09.100Z",
+          "validationStatus": "verified"
+        }
+      ],
+      "videos": [],
+      "developers": [
+        "Bethesda Game Studios"
+      ],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "genres": [
+        "RPG"
+      ],
+      "releaseDate": "16/jun./2009",
+      "storeUrl": "https://store.steampowered.com/app/22320/",
+      "officialDescription": "The Elder Scrolls III: Morrowind® Game of the Year Edition includes Morrowind plus all of the content from the Bloodmoon and Tribunal expansions. The original Mod Construction Set is not included in this package. An epic, open-ended single-player RPG, Morrowind allows you to create and play any kind of character imaginable.",
+      "status": "complete",
+      "missing": [],
+      "optionalMissing": [
+        "video"
+      ],
+      "fetchedAt": "2026-12-20T18:05:09.101Z",
+      "sourcesTried": [
+        "Steam"
+      ]
+    },
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/header.jpg",
+    "gallery": [
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009069.1920x1080.jpg",
+        "caption": "Screenshot 1 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009070.1920x1080.jpg",
+        "caption": "Screenshot 2 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009071.1920x1080.jpg",
+        "caption": "Screenshot 3 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009072.1920x1080.jpg",
+        "caption": "Screenshot 4 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009073.1920x1080.jpg",
+        "caption": "Screenshot 5 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009074.1920x1080.jpg",
+        "caption": "Screenshot 6 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009075.1920x1080.jpg",
+        "caption": "Screenshot 7 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009076.1920x1080.jpg",
+        "caption": "Screenshot 8 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009077.1920x1080.jpg",
+        "caption": "Screenshot 9 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009078.1920x1080.jpg",
+        "caption": "Screenshot 10 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      },
+      {
+        "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/0000009079.1920x1080.jpg",
+        "caption": "Screenshot 11 — Steam Store — The Elder Scrolls III: Morrowind® Game of the Year Edition (AppID 22320)"
+      }
+    ]
+  },
+  {
     "id": "gh-phys-winner-pc-decomp-pr-2k17",
     "title": "Pc Decomp Pr 2k17",
     "originalTitle": "Prey",
@@ -436,7 +1567,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-dalves408-halo2-recomp",
@@ -724,7 +1857,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-phys-winner-pc-decomp-strhld",
@@ -1010,7 +2145,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-zloikiller-nfs3recompiled-android",
@@ -1351,7 +2488,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-evilnathan-gow2-android-build-kit",
@@ -1556,7 +2695,9 @@
         "url": "https://github.com/EvilNathan/gow2-android-build-kit/releases/tag/v0.1.0"
       }
     ],
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "gh-dguillot-gh-phantom-tracks",
@@ -1842,7 +2983,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-ogdanimal-ffdimensions-recomp",
@@ -2133,7 +3276,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-contatg-def-jam-android-native-port",
@@ -2420,7 +3565,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-phys-winner-pc-decomp-homm5",
@@ -2706,7 +3853,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "quake2-yamagi",
@@ -3025,7 +4174,9 @@
     ],
     "steamAppId": 2320,
     "releaseDate": "2012-04-29",
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "doom-gzdoom",
@@ -3401,7 +4552,9 @@
         "url": "https://github.com/ZDoom/gzdoom/releases/tag/g4.13.1"
       }
     ],
-    "date": "2025-05-03"
+    "date": "2025-05-03",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "arx-libertatis",
@@ -3724,7 +4877,9 @@
         "url": "https://github.com/arx/ArxLibertatis/releases/tag/1.2"
       }
     ],
-    "date": "2022-04-10"
+    "date": "2022-04-10",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "daggerfall-unity",
@@ -4009,7 +5164,9 @@
         "url": "https://github.com/Interkarma/daggerfall-unity/releases/tag/v0.16.3-rc"
       }
     ],
-    "date": "2025-10-05"
+    "date": "2025-10-05",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "commander-genius",
@@ -4265,7 +5422,8 @@
     ],
     "steamAppId": 9180,
     "releaseDate": "2011-12-30",
-    "date": "2026-09-30"
+    "date": "2026-09-30",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "openttd-android",
@@ -4625,7 +5783,8 @@
         "url": "https://github.com/OpenTTD/OpenTTD/releases/tag/16.0-beta5"
       }
     ],
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gemrb-baldursgate",
@@ -4938,7 +6097,9 @@
         "url": "https://github.com/gemrb/gemrb/releases/tag/v0.9.1"
       }
     ],
-    "date": "2026-03-23"
+    "date": "2026-03-23",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "vvvvvv-android",
@@ -5266,7 +6427,9 @@
         "url": "https://github.com/TerryCavanagh/VVVVVV/releases/tag/2.4"
       }
     ],
-    "date": "2026-04-21"
+    "date": "2026-04-21",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "nxengine-cavestory",
@@ -5628,7 +6791,8 @@
         "url": "https://github.com/nxengine/nxengine-evo/releases/tag/v2.6.3"
       }
     ],
-    "date": "2021-07-08"
+    "date": "2021-07-08",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "ja2-stracciatella",
@@ -5953,7 +7117,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2025-10-05"
+    "date": "2025-10-05",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "openxcom-ufo",
@@ -6275,7 +7441,9 @@
     ],
     "steamAppId": 7760,
     "releaseDate": "2011-02-06",
-    "date": "2026-09-28"
+    "date": "2026-09-28",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "fheroes2-homm2",
@@ -6693,7 +7861,9 @@
         "url": "https://github.com/ihhub/fheroes2/releases/tag/1.1.14"
       }
     ],
-    "date": "2026-11-08"
+    "date": "2026-11-08",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "julius-caesar3",
@@ -7002,7 +8172,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2025-07-31"
+    "date": "2025-07-31",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "openlara-tr1",
@@ -7337,7 +8509,9 @@
         "url": "https://github.com/XProger/OpenLara/releases/tag/20180531"
       }
     ],
-    "date": "2019-01-11"
+    "date": "2019-01-11",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "fallout1-ce",
@@ -7627,7 +8801,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2024-03-03"
+    "date": "2024-03-03",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "source-hl2-android",
@@ -7965,7 +9141,9 @@
     "steamAppId": 220,
     "weeklyTag": "Destaque",
     "releaseDate": "2020-10-22",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "sm64-android",
@@ -8117,7 +9295,9 @@
       "sourcesTried": []
     },
     "releaseDate": "2020-08-08",
-    "date": "2023-01-01"
+    "date": "2023-01-01",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "ship-of-harkinian",
@@ -8310,7 +9490,9 @@
     "releaseDate": "2023-10-15",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2025-07-11"
+    "date": "2025-07-11",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "2ship2harkinian",
@@ -8503,7 +9685,9 @@
     "releaseDate": "2024-05-27",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2025-06-14"
+    "date": "2025-06-14",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "sonic-mania-rsdkv5",
@@ -8766,7 +9950,8 @@
     ],
     "steamAppId": 584400,
     "releaseDate": "2022-06-06",
-    "date": "2025-11-01"
+    "date": "2025-11-01",
+    "dataRequirement": "Pacote DATA/OBB oficial disponível diretamente na Central de Downloads acima."
   },
   {
     "id": "sonic-3-air",
@@ -9081,7 +10266,8 @@
     "releaseDate": "2021-10-21",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-03-28"
+    "date": "2026-03-28",
+    "dataRequirement": "Pacote DATA/OBB oficial disponível diretamente na Central de Downloads acima."
   },
   {
     "id": "sonic-cd-rsdkv3",
@@ -9393,7 +10579,9 @@
     "releaseDate": "2020-04-15",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2023-09-18"
+    "date": "2023-09-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "zelda3-alttp",
@@ -9546,7 +10734,9 @@
       "sourcesTried": []
     },
     "releaseDate": "2022-08-11",
-    "date": "2023-08-17"
+    "date": "2023-08-17",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "starship-starfox64",
@@ -9718,7 +10908,9 @@
       }
     ],
     "releaseDate": "2024-05-21",
-    "date": "2025-05-25"
+    "date": "2025-05-25",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "perfect-dark-port",
@@ -9871,7 +11063,9 @@
       "sourcesTried": []
     },
     "releaseDate": "2023-07-21",
-    "date": "2024-05-14"
+    "date": "2024-05-14",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "xash3d-halflife",
@@ -10190,7 +11384,9 @@
     "releaseDate": "2018-04-02",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "devilutionx-diablo",
@@ -10400,7 +11596,9 @@
     "releaseDate": "2018-08-02",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2025-10-30"
+    "date": "2025-10-30",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "openmw-morrowind",
@@ -10765,7 +11963,9 @@
     "releaseDate": "2021-03-05",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-06-27"
+    "date": "2026-06-27",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "fallout2-ce",
@@ -11079,7 +12279,9 @@
     "releaseDate": "2022-05-19",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2024-04-21"
+    "date": "2024-04-21",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "doom3-idtech4a",
@@ -11353,7 +12555,9 @@
     "releaseDate": "2020-04-27",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "jedi-academy-openjk",
@@ -11681,7 +12885,9 @@
     "releaseDate": "2020-04-27",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "rtcw-android",
@@ -11974,7 +13180,9 @@
     "releaseDate": "2020-04-27",
     "hasDirectApk": true,
     "hasPublicApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "gh-reinisch-darkest-dungeon-unity",
@@ -12253,7 +13461,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2016-11-22"
+    "date": "2016-11-22",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-uberspot-2048-android",
@@ -12451,7 +13661,9 @@
     ],
     "steamAppId": 942050,
     "releaseDate": "2014-03-14",
-    "date": "2024-08-11"
+    "date": "2024-08-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-nathanialf-ico-pc",
@@ -12609,7 +13821,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Requer ISO original de PlayStation 2 da sua cópia do jogo.",
+    "dataPath": "Selecionada na pasta de dados do port"
   },
   {
     "id": "gh-nycolazs-projectdodo",
@@ -12757,7 +13971,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-zinexda-sonic-r-android",
@@ -13124,7 +14340,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gl-exl-gish",
@@ -13388,7 +14606,9 @@
       "Chronic Logic"
     ],
     "steamAppId": 9500,
-    "date": "2024-08-15"
+    "date": "2024-08-15",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gl-sexcurrybeats-asphalt8-vita",
@@ -13498,7 +14718,9 @@
       "fetchedAt": "2026-12-19T12:25:51.546Z",
       "sourcesTried": []
     },
-    "date": "2026-09-22"
+    "date": "2026-09-22",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "gl-austadlu-clash-royale",
@@ -13609,7 +14831,9 @@
       "fetchedAt": "2026-12-19T12:25:52.158Z",
       "sourcesTried": []
     },
-    "date": "2025-10-04"
+    "date": "2025-10-04",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gl-spk-android-score4",
@@ -13719,7 +14943,9 @@
       "fetchedAt": "2026-12-19T12:25:52.779Z",
       "sourcesTried": []
     },
-    "date": "2024-02-12"
+    "date": "2024-02-12",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gl-daniel-hanrahan-tools-and-games-snap64recomp",
@@ -13879,7 +15105,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-30"
+    "date": "2026-11-30",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   },
   {
     "id": "pr-conker-live-reloaded-android",
@@ -14034,7 +15262,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-04"
+    "date": "2026-11-04",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-elden-ring",
@@ -14326,7 +15556,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-shadow-of-the-tomb-raider",
@@ -14492,7 +15724,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dmc-devil-may-cry",
@@ -14803,7 +16037,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-rise-of-the-tomb-raider",
@@ -15074,7 +16310,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-alice-madness-returns",
@@ -15236,7 +16474,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dark-souls-remastered-port-android-switch-version",
@@ -15403,7 +16643,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-gta-san-andreas-android-ps2-version",
@@ -15569,7 +16811,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Requer ISO original de PlayStation 2 da sua cópia do jogo.",
+    "dataPath": "Selecionada na pasta de dados do port"
   },
   {
     "id": "pr-assassin-s-creed-1-director-s-cut",
@@ -15695,7 +16939,9 @@
       "fetchedAt": "2026-12-19T12:45:21.512Z",
       "sourcesTried": []
     },
-    "date": "2026-12-13"
+    "date": "2026-12-13",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-tokyo-xanadu-ex",
@@ -15944,7 +17190,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-13"
+    "date": "2026-12-13",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-flatout-2-new-port-vinterus-derby-racing",
@@ -16110,7 +17358,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-need-for-speed-hot-pursuit-remastered",
@@ -16386,7 +17636,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-assassin-s-creed-brotherhood",
@@ -16662,7 +17914,9 @@
       "Ubisoft"
     ],
     "steamAppId": 48190,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-assassin-s-creed-revelations",
@@ -16869,7 +18123,9 @@
       "Ubisoft"
     ],
     "steamAppId": 201870,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-forza-motorsport-4",
@@ -17035,7 +18291,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-burnout-paradise-remastered",
@@ -17278,7 +18536,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-gta-san-andreas-pc-recomp-para-android",
@@ -17444,7 +18704,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-12"
+    "date": "2026-12-12",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "pr-god-eater-3",
@@ -17740,7 +19002,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-bully-scholarship-edition-recomp",
@@ -17894,7 +19158,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "pr-dark-souls-3-recomp-ps4-to-android",
@@ -18048,7 +19314,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-resident-evil-7-biohazard-new-port",
@@ -18208,7 +19476,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-the-forest",
@@ -18509,7 +19779,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-resident-evil-2-remake-ver-requisitos-minimos-na-descricao",
@@ -18635,7 +19907,9 @@
       "fetchedAt": "2026-12-19T12:45:37.498Z",
       "sourcesTried": []
     },
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-call-of-duty-modern-warfare-3-recomp-xbox360-update",
@@ -18801,7 +20075,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-madagascar",
@@ -18937,7 +20213,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-18"
+    "date": "2026-11-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-x-men-origins-wolverine",
@@ -19079,7 +20357,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-01"
+    "date": "2026-12-01",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dark-souls-1-e-2-bonfire",
@@ -19240,7 +20520,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dead-or-alive-xtreme-2",
@@ -19391,7 +20673,9 @@
         "url": "https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation/releases/tag/v1.2.0"
       }
     ],
-    "date": "2026-12-01"
+    "date": "2026-12-01",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-cyberpunk-2077",
@@ -19783,7 +21067,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "dataRequirement": "Pacote DATA/OBB oficial disponível diretamente na Central de Downloads acima."
   },
   {
     "id": "pr-call-of-duty-black-ops-3-lll",
@@ -19949,7 +21234,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "pr-call-of-duty-ghosts",
@@ -20231,7 +21518,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "pr-call-of-duty-world-at-war",
@@ -20610,7 +21899,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "pr-far-cry-2",
@@ -20950,7 +22241,9 @@
     ],
     "steamAppId": 19900,
     "releaseDate": "2026-10-26",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "pr-resident-evil-6",
@@ -21323,7 +22616,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-ssx3",
@@ -21483,7 +22778,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-call-of-duty-advanced-warfare",
@@ -21864,7 +23161,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-drakengard-3",
@@ -22034,7 +23333,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "pr-flatout-2",
@@ -22364,7 +23665,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-crash-of-the-titans",
@@ -22524,7 +23827,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-31"
+    "date": "2026-10-31",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-j-stars-victory-vs",
@@ -22660,7 +23965,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-mafia-2",
@@ -22819,7 +24126,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-the-elder-scrolls-iv-oblivion",
@@ -23076,7 +24385,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "pr-asura-s-wrath",
@@ -23236,7 +24547,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-monster-hunter-portable-3rd",
@@ -23403,7 +24716,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-13"
+    "date": "2026-10-13",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-mx-unleashed",
@@ -23569,7 +24884,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Requer ISO original de PlayStation 2 da sua cópia do jogo.",
+    "dataPath": "Selecionada na pasta de dados do port"
   },
   {
     "id": "pr-shrek-2-the-game",
@@ -23688,7 +25005,9 @@
       "fetchedAt": "2026-12-19T13:20:47.804Z",
       "sourcesTried": []
     },
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-bmx-xxx",
@@ -23831,7 +25150,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "pr-darkwatch",
@@ -24133,7 +25454,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-19"
+    "date": "2026-11-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-naruto-ultimate-ninja-5",
@@ -24300,7 +25623,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-27"
+    "date": "2026-11-27",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-shadow-the-hedgehog",
@@ -24419,7 +25744,9 @@
       "fetchedAt": "2026-12-19T13:20:51.795Z",
       "sourcesTried": []
     },
-    "date": "2026-11-14"
+    "date": "2026-11-14",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "pr-lego-marvel-super-heroes",
@@ -24562,7 +25889,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "pr-baldo-the-guardian-owls",
@@ -24921,7 +26250,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-11"
+    "date": "2026-11-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-resident-evil-4-dublado-brazilian-pt-br-port",
@@ -25087,7 +26418,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "pr-doom-2016",
@@ -25267,7 +26600,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "pr-dark-souls-2-em-breve",
@@ -25386,7 +26721,9 @@
       "sourcesTried": []
     },
     "releaseDate": "2026-10-21",
-    "date": "2026-10-23"
+    "date": "2026-10-23",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-crash-team-racing-em-breve",
@@ -25531,7 +26868,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-23"
+    "date": "2026-10-23",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "pr-bornout-revenger",
@@ -25697,7 +27036,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-gran-turismo-3-recomp",
@@ -25856,7 +27197,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-mortal-kombat-shaolin-monks",
@@ -26033,7 +27376,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-01"
+    "date": "2026-11-01",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-blue-dragon",
@@ -26200,7 +27545,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-black",
@@ -26366,7 +27713,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dragon-ball-z-burst-limit",
@@ -26533,7 +27882,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-dragon-ball-budokai-tenkaichi-3",
@@ -26700,7 +28051,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-grand-theft-auto-iv",
@@ -26866,7 +28219,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-14"
+    "date": "2026-10-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-need-for-speed-underground",
@@ -27024,7 +28379,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-naruto-storm-generations",
@@ -27191,7 +28548,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-03"
+    "date": "2026-11-03",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "pr-control-ultimate-edition-recomp-macos",
@@ -27358,7 +28717,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-anuken-mindustry",
@@ -27689,7 +29050,8 @@
         "url": "https://github.com/Anuken/Mindustry/releases/tag/v160.4"
       }
     ],
-    "date": "2026-11-18"
+    "date": "2026-11-18",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-00-evan-shattered-pixel-dungeon",
@@ -27976,7 +29338,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-yairm210-unciv",
@@ -28254,7 +29617,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-openrct2-openrct2",
@@ -28531,7 +29895,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "gh-vcmi-vcmi",
@@ -28834,7 +30200,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-08-15"
+    "date": "2026-08-15",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "gh-supertuxkart-stk-code",
@@ -29003,7 +30371,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2025-10-20"
+    "date": "2025-10-20",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-cleverraven-cataclysm-dda",
@@ -29373,7 +30742,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-sidhant947-puzzle",
@@ -29885,7 +31255,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-rayan-xoo-horizon",
@@ -30330,7 +31702,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-dalves408-halo2-recomp",
@@ -30619,7 +31993,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-zloikiller-nfs3recompiled-android",
@@ -30961,7 +32337,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-phys-winner-pc-decomp-pr-2k17",
@@ -31401,7 +32779,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-phys-winner-pc-decomp-strhld",
@@ -31894,7 +33274,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-imjustadudegamer-provenance-elite-force-ii-decomp-android-linux",
@@ -32194,7 +33576,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-19"
+    "date": "2026-11-19",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "source-portal-android",
@@ -32517,7 +33901,9 @@
     ],
     "steamAppId": 400,
     "releaseDate": "2020-10-22",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "xash3d-cs16",
@@ -32883,7 +34269,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "xash3d-opfor",
@@ -33203,7 +34591,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "quake1-vkquake",
@@ -33576,7 +34966,9 @@
         "url": "https://github.com/Novum/vkQuake/releases/tag/1.34.1"
       }
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "quake3-ioq3",
@@ -33815,7 +35207,9 @@
     ],
     "steamAppId": 2200,
     "releaseDate": "2012-12-31",
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "raze-duke3d",
@@ -34119,7 +35513,9 @@
         "url": "https://github.com/ZDoom/Raze/releases/tag/1.9.1"
       }
     ],
-    "date": "2025-02-22"
+    "date": "2025-02-22",
+    "dataRequirement": "Requer arquivos WAD / PAK originais (Steam/GOG) ou versão Shareware/Freedoom.",
+    "dataPath": "/Android/data/ ou pasta configurada na engine"
   },
   {
     "id": "shockolate-ss1",
@@ -34494,7 +35890,9 @@
         "url": "https://github.com/Interrupt/systemshock/releases/tag/v0.7.6"
       }
     ],
-    "date": "2020-01-18"
+    "date": "2020-01-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "tfe-darkforces",
@@ -34836,7 +36234,9 @@
         "url": "https://github.com/TheForceEngine/TheForceEngine/releases/tag/v1.22.300"
       }
     ],
-    "date": "2026-11-03"
+    "date": "2026-11-03",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "rawgl-anotherworld",
@@ -35106,7 +36506,9 @@
     ],
     "steamAppId": 233550,
     "releaseDate": "2014-02-27",
-    "date": "2025-06-28"
+    "date": "2025-06-28",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "reminiscence-flashback",
@@ -35360,7 +36762,9 @@
     ],
     "steamAppId": 961620,
     "releaseDate": "2019-10-14",
-    "date": "2026-07-22"
+    "date": "2026-07-22",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "wesnoth-android",
@@ -35618,7 +37022,8 @@
     ],
     "steamAppId": 599390,
     "releaseDate": "2013-04-14",
-    "date": "2026-12-20"
+    "date": "2026-12-20",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "warzone2100",
@@ -35911,7 +37316,8 @@
         "url": "https://github.com/Warzone2100/warzone2100/releases/tag/4.6.2"
       }
     ],
-    "date": "2026-04-07"
+    "date": "2026-04-07",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "supertux-android",
@@ -36300,7 +37706,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-22"
+    "date": "2026-11-22",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "remixed-dungeon",
@@ -36599,7 +38006,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-13"
+    "date": "2026-12-13",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "dxx-descent",
@@ -36908,7 +38316,9 @@
         "url": "https://github.com/dxx-rebirth/dxx-rebirth/releases/tag/0.59.100"
       }
     ],
-    "date": "2018-04-16"
+    "date": "2018-04-16",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "freespace2-open",
@@ -37192,7 +38602,9 @@
         "url": "https://github.com/scp-fs2open/fs2open.github.com/releases/tag/release_26_0_1"
       }
     ],
-    "date": "2026-11-03"
+    "date": "2026-11-03",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "spelunky-classic-hd",
@@ -37607,7 +39019,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2025-09-03"
+    "date": "2025-09-03",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "smapi-stardew",
@@ -37978,7 +39391,9 @@
         "url": "https://github.com/NRTnarathip/SMAPI-Android/releases/tag/4.1.7.6"
       }
     ],
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "naev-space",
@@ -38341,7 +39756,8 @@
         "url": "https://github.com/naev/naev/releases/tag/v0.12.3"
       }
     ],
-    "date": "2025-08-31"
+    "date": "2025-08-31",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "opengoal-jak",
@@ -38520,7 +39936,9 @@
         "url": "https://github.com/open-goal/jak-project/releases/tag/v0.3.4"
       }
     ],
-    "date": "2026-10-15"
+    "date": "2026-10-15",
+    "dataRequirement": "Requer ISO original de PlayStation 2 da sua cópia do jogo.",
+    "dataPath": "Selecionada na pasta de dados do port"
   },
   {
     "id": "wargus-wc2",
@@ -38671,7 +40089,9 @@
         "url": "https://github.com/Wargus/wargus/releases/tag/v3.1.2"
       }
     ],
-    "date": "2022-08-10"
+    "date": "2022-08-10",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "opendune-dune2",
@@ -38822,7 +40242,9 @@
         "url": "https://github.com/OpenDUNE/OpenDUNE/releases/tag/0.5"
       }
     ],
-    "date": "2018-05-25"
+    "date": "2018-05-25",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "openjazz-jj",
@@ -39021,7 +40443,9 @@
         "url": "https://github.com/AlisterT/openjazz/releases/tag/20231028"
       }
     ],
-    "date": "2026-09-01"
+    "date": "2026-09-01",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "dcss-crawl",
@@ -39172,7 +40596,8 @@
         "url": "https://github.com/crawl/crawl/releases/tag/0.33.0"
       }
     ],
-    "date": "2026-12-04"
+    "date": "2026-12-04",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "freeciv-android",
@@ -39290,7 +40715,8 @@
       ]
     },
     "releaseDate": "2017-04-16",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "kotor-xoreos",
@@ -39583,7 +41009,9 @@
         "url": "https://github.com/xoreos/xoreos/releases/tag/v0.0.2"
       }
     ],
-    "date": "2020-08-03"
+    "date": "2020-08-03",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "gh-khorne-hub-gu-native",
@@ -39978,7 +41406,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-13"
+    "date": "2026-12-13",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-brandon04gonzalez-p5r-android",
@@ -40428,7 +41858,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-witherblitz-nsmb-wii-recompilation",
@@ -40759,7 +42191,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-08"
+    "date": "2026-11-08",
+    "dataRequirement": "Requer ISO original de GameCube/Wii fornecida pelo usuário.",
+    "dataPath": "Importada pelo próprio aplicativo na primeira execução"
   },
   {
     "id": "gh-sansnope-unleashedrecomp-android",
@@ -41039,7 +42473,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-10"
+    "date": "2026-10-10",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-codepdbh-nfsmwpc-recompiled",
@@ -41402,7 +42838,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-batinium-gta-stories-recompiled",
@@ -41744,7 +43182,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-03"
+    "date": "2026-12-03",
+    "dataRequirement": "Requer arquivos DATA originais da sua cópia de PC (Steam/GOG/Epic).",
+    "dataPath": "/Android/data/ ou pasta indicada no tutorial do repositório"
   },
   {
     "id": "gh-yuutatsubasa-free-riders-recompiled",
@@ -42091,7 +43531,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-josiahg2502-glitch-mother3recomp",
@@ -42433,7 +43875,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-28"
+    "date": "2026-10-28",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-codepdbh-nfsu2-recompiled",
@@ -42788,7 +44232,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-peiikai-lasrecomp",
@@ -43058,7 +44504,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-harmonyhoney-rota",
@@ -43362,7 +44810,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-03-12"
+    "date": "2026-03-12",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-harmonyhoney-tiny-crate",
@@ -43736,7 +45185,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-03-12"
+    "date": "2026-03-12",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-mykola-dev-tetris",
@@ -44102,7 +45552,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2022-09-07"
+    "date": "2022-09-07",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-pubdeer-astro-loop",
@@ -44565,7 +46016,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-23"
+    "date": "2026-10-23",
+    "dataRequirement": "APK completo — não precisa baixar DATA/OBB ou ISO separado."
   },
   {
     "id": "gh-slickamogus-sh1pc",
@@ -44788,7 +46240,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Requer arquivos/BIN/ISO da cópia original de PlayStation 1.",
+    "dataPath": "Pasta de dados configurada no aplicativo"
   },
   {
     "id": "gh-nautilusbits-mdk-sdl",
@@ -45233,7 +46687,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-mooncellar-team-glassline",
@@ -45726,7 +47182,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-12"
+    "date": "2026-12-12",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-thebardockgames-precursor",
@@ -46018,7 +47476,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-10-25"
+    "date": "2026-10-25",
+    "dataRequirement": "Requer ISO original de PlayStation 2 da sua cópia do jogo.",
+    "dataPath": "Selecionada na pasta de dados do port"
   },
   {
     "id": "gh-yassinsolim-cod4-recomp",
@@ -46510,7 +47970,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-yassinsolim-mw2-recomp",
@@ -47002,7 +48464,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-sindufha-devil-may-cry-3-recomp",
@@ -47376,7 +48840,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-03"
+    "date": "2026-11-03",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-brandon04gonzalez-nier-android",
@@ -47843,7 +49309,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-brandon04gonzalez-p4au-android",
@@ -48281,7 +49749,9 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "dataRequirement": "Port/Engine: requer os arquivos originais (DATA/OBB/ISO) da sua cópia legal do jogo — veja o guia oficial no repositório.",
+    "dataPath": "Ver instruções oficiais do desenvolvedor"
   },
   {
     "id": "gh-mikesemicolond-roguesquadron64recomp",
@@ -48628,6 +50098,8 @@
       }
     ],
     "hasDirectApk": true,
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "dataRequirement": "Requer ROM original de Nintendo 64 (.z64/.n64) para extrair os assets do jogo.",
+    "dataPath": "Selecionada dentro do aplicativo ou pasta /Android/data/"
   }
 ]
