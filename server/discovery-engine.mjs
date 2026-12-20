@@ -56,6 +56,8 @@ const DEFAULT_STATE = {
   sources: [
     { id: "ports_recomps_android", name: "PORTS & RECOMPS ANDROID", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
     { id: "github", name: "GitHub (Official Game Ports & Releases)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
+    { id: "github_direct_ports", name: "GitHub Direct APK Ports (Somente APK Direto)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
+    { id: "izzyondroid", name: "IzzyOnDroid Repo (Somente APK Direto)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
     { id: "fdroid", name: "F-Droid (Open-Source Android Games)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
     { id: "gitlab", name: "GitLab (Public API)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
     { id: "codeberg", name: "Codeberg (Forgejo API)", enabled: true, requiresCredential: false, status: "idle", lastCount: 0, lastError: null },
